@@ -1,0 +1,19 @@
+# Index authored code, not private files, content exports, vendors or generated bundles.
+# Legacy .gitignore hides some already tracked theme files; explicitly include the source tree.
+!wp-content/
+!wp-content/themes/
+!wp-content/themes/educadotheme/
+!wp-content/themes/educadotheme/**
+wp-config.php
+ssh.txt
+translations/
+docs/
+**/node_modules/
+**/vendor/
+**/uploads/
+**/cache/
+**/logs/
+**/__pycache__/
+**/*.min.js
+**/*.min.css
+wp-content/themes/educadotheme/assets/

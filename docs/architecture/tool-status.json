@@ -3,15 +3,17 @@
   "languages": {
     "PHP": 7635,
     "HTML": 87,
-    "Python": 3,
+    "Python": 4,
+    "PowerShell": 1,
     "CSS": 993,
     "JavaScript": 726,
     "SQL": 6,
     "Shell": 4,
     "TypeScript": 1
   },
-  "files": 9455,
+  "files": 9457,
   "created": [],
   "inventory_truncated": false,
-  "index": "failed; inspect local index log, use native tools"
+  "index": "passed",
+  "index_node": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
 }

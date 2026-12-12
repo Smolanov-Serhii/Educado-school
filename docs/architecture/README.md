@@ -18,7 +18,7 @@
 - [Change impact](IMPACT_MAP.md)
 - FILE_INDEX.json: detected source files, languages and SHA256; not a semantic graph.
 
-Current index limitation (2026-12-12): a refresh was attempted after the multilingual release. Shared GitNexus failed in its launcher with a Node syntax error (`??=`). No toolchain or global settings were changed. Runtime links are verified against PHP/WordPress source and scoped checks; tool-status.json records the failed semantic indexing attempt.
+GitNexus is working and indexes the current authored sources (2026-12-12). The old Node 14 launcher was replaced with compatible-runtime selection; the project's Node version was preserved. See [GitNexus coverage and refresh](GITNEXUS.md). Refresh: `./scripts/refresh-architecture.ps1`; read-only verification: `python scripts/verify-architecture-index.py`.
 - [SEO release](../SEO-RELEASE-2026-11-06.md)
 - [Production-to-local sync](../LOCAL-PRODUCTION-SYNC-2026-11-06.md)
 

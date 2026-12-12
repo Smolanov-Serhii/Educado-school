@@ -1,6 +1,6 @@
 # Архітектура мультимовності
 
-Стан: локальна реалізація й переклад у роботі, 12 грудня 2026. Production не змінений. Редакторські правила, резервні копії та стан перевірок описані в [MULTILINGUAL.md](../MULTILINGUAL.md).
+Стан на 12 грудня 2026: мультимовність перенесена на production; EN доступна авторизованим для перевірки й глобально прихована від гостей. Поля початкового інвентарю перекладені; написи всередині деяких растрових обкладинок і семантичне SEO залишаються окремою роботою. Актуальні результати — [звіт релізу](../MULTILINGUAL-PRODUCTION-RELEASE-2026-12-12.md), [GitNexus](GITNEXUS.md), [правила редакторів](../instructions/README.md).
 
 ```mermaid
 flowchart LR
@@ -21,7 +21,7 @@ flowchart LR
 
 `functions.php` спочатку підключає `inc/multilingual.php`, потім наявні setup/enqueue/SEO/pricing/market/blog-модулі. Це необхідно, бо шаблони й власні SEO-функції використовують `educado_text()` та `educado_language_value()`.
 
-Публічні root-шаблони, `parts/*.php` і `template/*.php` отримують статичні фрази з каталогу замість вбудованих рядків. `header.php` викликає `educado_language_switcher()`. Вертикальні desktop-кнопки та mobile details dropdown з активних мов qTranslate, праворуч від SVG-кнопки зв’язку, ведуть на поточну сторінку відповідною мовою через qTranslate URL API. Видимі коди — UA / EN, 18 px; єдине джерело підписів — short_labels, внутрішній код української лишається uk.
+Публічні root-шаблони, `parts/*.php` і `template/*.php` отримують статичні фрази з каталогу замість вбудованих рядків. `header.php` викликає `educado_language_switcher()`. Вертикальні desktop-кнопки та mobile details dropdown показують доступні цьому відвідувачу мови праворуч від SVG-кнопки зв’язку. Видимі коди — UK / EN, 18 px; внутрішній код української — uk. `educado_language_switcher_languages()` використовується і перемикачем, і шаблоном телефону: без перемикача мобільний телефон у шапці, з ним — fixed поза шапкою.
 
 `assets/css/multilingual.css` підключається після `ed-main` із версією за mtime. `src/js/utils/form.js` отримує перекладені повідомлення через `educadoI18n`; відповідний `assets/js/main.min.js` зібрано production-конфігурацією Webpack без перезбирання старого CSS. educado_use_legacy_english() зберігає старий прапорець англомовних форм на початковому UK URL для іноземців, як на production. EN/RU читають спільні локалізовані поля.
 
