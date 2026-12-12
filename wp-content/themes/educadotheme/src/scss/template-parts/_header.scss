@@ -207,6 +207,11 @@
     }
 
     .ed-header-burger {
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: inherit;
+        &:focus-visible {outline: 2px solid #8f8f2d; outline-offset: 4px}
         display: none;
         position: relative;
         width: 60px;
@@ -325,4 +330,33 @@
         }
     }
 
+}
+
+// Match the served multilingual override; promo height must never be hardcoded.
+@media (max-width: 1080px) {
+    body.noscroll:has(.ed-header.--menu-open) {overflow: visible !important}
+    .ed-header.--menu-open {background: #fff}
+    .ed-header .ed-menu {
+        position: fixed;
+        top: var(--ed-menu-top, 120px);
+        display: block;
+        height: 0;
+        padding: 0;
+        box-sizing: border-box;
+        visibility: hidden;
+        pointer-events: none;
+        transition: none;
+    }
+    .ed-header.--menu-open .ed-menu {
+        height: max(0px, calc(100vh - var(--ed-menu-top, 120px)));
+        height: max(0px, calc(100dvh - var(--ed-menu-top, 120px)));
+        padding: 16px 16px calc(88px + env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        visibility: visible;
+        pointer-events: auto;
+    }
+    .ed-header.--menu-open .ed-menu > ul {height: auto; overflow: visible}
+    .ed-header .ed-menu #main-menu a {white-space: normal; overflow-wrap: anywhere}
+    .ed-header .ed-menu a {max-width: 100%}
 }

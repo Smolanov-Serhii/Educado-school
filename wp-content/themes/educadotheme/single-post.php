@@ -20,7 +20,7 @@
         <article <?php post_class('ed-article__inner'); ?>>
             <header class="ed-article__header">
                 <p class="ed-article__byline">
-                    <a href="<?= esc_url(home_url('/blog/')); ?>"><?= esc_html__('Блог', 'ed'); ?></a>
+                    <a href="<?= esc_url(home_url('/blog/')); ?>"><?= esc_html__(educado_text('text_c31cdbd07e6c'), 'ed'); ?></a>
                     <span aria-hidden="true">·</span>
                     <time datetime="<?= esc_attr(get_the_date(DATE_W3C)); ?>"><?= esc_html(get_the_date('j F Y')); ?></time>
                 </p>
@@ -78,8 +78,8 @@
             <?php if ($faq) : ?>
                 <section class="ed-article__faq" aria-labelledby="ed-blog-faq-title">
                     <h2 id="ed-blog-faq-title">
-                        <span><?= esc_html__('Часті', 'ed'); ?></span>
-                        <span class="ed-article__faq-accent"><?= esc_html__('питання', 'ed'); ?></span>
+                        <span><?= esc_html__(educado_text('text_23f0fcc78ce8'), 'ed'); ?></span>
+                        <span class="ed-article__faq-accent"><?= esc_html__(educado_text('text_2b2439931c3c'), 'ed'); ?></span>
                     </h2>
                     <?php foreach ($faq as $index => $row) : ?>
                         <details name="ed-blog-faq" <?= $index === 0 ? 'open' : ''; ?>>

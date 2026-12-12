@@ -14,10 +14,14 @@ if ($item_id) {
     $teacher_photo = wp_get_attachment_image_src(get_post_thumbnail_id($item_id), 'medium_large') ?? '';
     $teacher_video_url = get_field('posilannya_na_yutub', $item_id);
     $teacher_desc = get_field('opis_vikladacha_na_stornku_movi_slajder', $item_id);
-    $matches = array();
-    $pattern = '/watch\?v=([^\&\?\/]+)/';
-    preg_match($pattern, $teacher_video_url, $matches);
-    $video_id = $matches[1];
+    $video_parts = wp_parse_url((string) $teacher_video_url) ?: [];
+    $video_query = [];
+    parse_str($video_parts['query'] ?? '', $video_query);
+    $video_id = $video_query['v'] ?? '';
+    if (!$video_id && preg_match('~/(?:embed/|shorts/)?([A-Za-z0-9_-]{11})/?$~', $video_parts['path'] ?? '', $video_match)) {
+        $video_id = $video_match[1];
+    }
+    if (!is_string($video_id) || !preg_match('/^[A-Za-z0-9_-]{11}$/D', $video_id)) { $video_id = ''; }
     ?>
     <div class="swiper-slide">
         <div class="teacher-card">
@@ -53,7 +57,7 @@ if ($item_id) {
         </div>
         <div class="teacher-card__popup button callpopup" data-popup="trial" data-item="<?= $teacher_pib . ' - ' . $teacher_lang; ?>">
             <?php
-                if ($en_set === true){
+                if (educado_use_legacy_english($en_set)){
                     echo get_field('tekst_zapisatisya_en', 'option');
                 } else {
                     echo get_field('tekst_zapisatisya', 'option');

@@ -1,0 +1,650 @@
+{
+  "text_6bd686a24526": {
+    "source": "Ничего не найдено.",
+    "uk": "Ничего не найдено.",
+    "ru": "Ничего не найдено.",
+    "en": "Nothing found."
+  },
+  "text_4f6e49fddaea": {
+    "source": "Переваги",
+    "uk": "Переваги",
+    "ru": "Преимущества",
+    "en": "Benefits"
+  },
+  "text_193d3522bbf3": {
+    "source": "Курси",
+    "uk": "Курси",
+    "ru": "Курсы",
+    "en": "Courses"
+  },
+  "text_4fa933413c55": {
+    "source": "Логотип Educado",
+    "uk": "Логотип Educado",
+    "ru": "Логотип Educado",
+    "en": "Educado logo"
+  },
+  "text_28650604094d": {
+    "source": "Відгуки",
+    "uk": "Відгуки",
+    "ru": "Отзывы",
+    "en": "Reviews"
+  },
+  "text_a6eda2da333d": {
+    "source": "Вчителі",
+    "uk": "Вчителі",
+    "ru": "Преподаватели",
+    "en": "Teachers"
+  },
+  "text_c9316bb59891": {
+    "source": "Оферта",
+    "uk": "Оферта",
+    "ru": "Оферта",
+    "en": "Terms of service"
+  },
+  "text_c3ab2d15d10b": {
+    "source": "Дізнатися більше",
+    "uk": "Дізнатися більше",
+    "ru": "Узнать больше",
+    "en": "Learn more"
+  },
+  "text_594d4a34a11d": {
+    "source": "Логотип школи Educado",
+    "uk": "Логотип школи Educado",
+    "ru": "Логотип школы Educado",
+    "en": "Educado school logo"
+  },
+  "text_9eb92d8b20e7": {
+    "source": "Наш телефон",
+    "uk": "Наш телефон",
+    "ru": "Наш телефон",
+    "en": "Our phone number"
+  },
+  "text_b05a9de525fa": {
+    "source": "Розділи за мовами:",
+    "uk": "Розділи за мовами:",
+    "ru": "Разделы по языкам:",
+    "en": "Browse by language:"
+  },
+  "text_1dd70833e1a0": {
+    "source": "Популярно:",
+    "uk": "Популярно:",
+    "ru": "Популярное:",
+    "en": "Popular:"
+  },
+  "text_9782cf8e15af": {
+    "source": "Всі статті:",
+    "uk": "Всі статті:",
+    "ru": "Все статьи:",
+    "en": "All articles:"
+  },
+  "text_ce2171c30acd": {
+    "source": "Немає записів.",
+    "uk": "Немає записів.",
+    "ru": "Записей пока нет.",
+    "en": "No posts yet."
+  },
+  "text_370ec2c09b6d": {
+    "source": "Хочеш нарешті вивчити іноземну?",
+    "uk": "Хочеш нарешті вивчити іноземну?",
+    "ru": "Хочешь наконец выучить иностранный язык?",
+    "en": "Ready to finally learn a foreign language?"
+  },
+  "text_ea85d726795b": {
+    "source": "Заповни форму і ми зв'яжемося з тобою:",
+    "uk": "Заповни форму і ми зв'яжемося з тобою:",
+    "ru": "Заполни форму, и мы свяжемся с тобой:",
+    "en": "Fill in the form and we'll get in touch:"
+  },
+  "text_cb930afe39cd": {
+    "source": "Сесію форми завершено. Оновіть сторінку та спробуйте ще раз.",
+    "uk": "Сесію форми завершено. Оновіть сторінку та спробуйте ще раз.",
+    "ru": "Сессия формы завершена. Обновите страницу и попробуйте ещё раз.",
+    "en": "Your form session has expired. Refresh the page and try again."
+  },
+  "text_67b6d5c5152f": {
+    "source": "Дякуємо! Заявку прийнято.",
+    "uk": "Дякуємо! Заявку прийнято.",
+    "ru": "Спасибо! Заявка принята.",
+    "en": "Thank you! We have received your request."
+  },
+  "text_3ba652ff8a32": {
+    "source": "Загальна заявка",
+    "uk": "Загальна заявка",
+    "ru": "Общая заявка",
+    "en": "General application"
+  },
+  "text_1d828d101f59": {
+    "source": "Телефонний дзвінок",
+    "uk": "Телефонний дзвінок",
+    "ru": "Телефонный звонок",
+    "en": "Phone call"
+  },
+  "text_93f1556a997d": {
+    "source": "Вкажіть, будь ласка, ваше ім’я.",
+    "uk": "Вкажіть, будь ласка, ваше ім’я.",
+    "ru": "Укажите, пожалуйста, ваше имя.",
+    "en": "Please enter your name."
+  },
+  "text_566ca2705f23": {
+    "source": "Вкажіть коректний номер телефону.",
+    "uk": "Вкажіть коректний номер телефону.",
+    "ru": "Укажите корректный номер телефона.",
+    "en": "Please enter a valid phone number."
+  },
+  "text_b2fe916c6b17": {
+    "source": "Не обрано",
+    "uk": "Не обрано",
+    "ru": "Не выбрано",
+    "en": "Not selected"
+  },
+  "text_e1a46fcab332": {
+    "source": "Не налаштовано адресу для отримання заявок.",
+    "uk": "Не налаштовано адресу для отримання заявок.",
+    "ru": "Не настроен адрес для получения заявок.",
+    "en": "The email address for receiving applications has not been configured."
+  },
+  "text_8b3c68283c3b": {
+    "source": "[%s] Нова заявка на вакансію: %s",
+    "uk": "[%s] Нова заявка на вакансію: %s",
+    "ru": "[%s] Новая заявка на вакансию: %s",
+    "en": "[%s] New job application: %s"
+  },
+  "text_e1920caf631d": {
+    "source": "<hr><h3>Аналітика</h3>",
+    "uk": "<hr><h3>Аналітика</h3>",
+    "ru": "<hr><h3>Аналитика</h3>",
+    "en": "<hr><h3>Analytics</h3>"
+  },
+  "text_14c739b78b0a": {
+    "source": "<h2>Нова заявка зі сторінки вакансій</h2>",
+    "uk": "<h2>Нова заявка зі сторінки вакансій</h2>",
+    "ru": "<h2>Новая заявка со страницы вакансий</h2>",
+    "en": "<h2>New application from the careers page</h2>"
+  },
+  "text_d2b2e7728d91": {
+    "source": "<p><strong>Ім’я:</strong> ",
+    "uk": "<p><strong>Ім’я:</strong> ",
+    "ru": "<p><strong>Имя:</strong> ",
+    "en": "<p><strong>Name:</strong> "
+  },
+  "text_8dca694e5361": {
+    "source": "<p><strong>Телефон:</strong> ",
+    "uk": "<p><strong>Телефон:</strong> ",
+    "ru": "<p><strong>Телефон:</strong> ",
+    "en": "<p><strong>Phone:</strong> "
+  },
+  "text_6030c2b52108": {
+    "source": "не вказано",
+    "uk": "не вказано",
+    "ru": "не указано",
+    "en": "not provided"
+  },
+  "text_04052824a0ac": {
+    "source": "<p><strong>Зручний зв’язок:</strong> ",
+    "uk": "<p><strong>Зручний зв’язок:</strong> ",
+    "ru": "<p><strong>Удобный способ связи:</strong> ",
+    "en": "<p><strong>Preferred contact method:</strong> "
+  },
+  "text_b6249d351457": {
+    "source": "<p><strong>Вакансія:</strong> ",
+    "uk": "<p><strong>Вакансія:</strong> ",
+    "ru": "<p><strong>Вакансия:</strong> ",
+    "en": "<p><strong>Position:</strong> "
+  },
+  "text_0a53cff5f9af": {
+    "source": "<p><strong>Країна:</strong> ",
+    "uk": "<p><strong>Країна:</strong> ",
+    "ru": "<p><strong>Страна:</strong> ",
+    "en": "<p><strong>Country:</strong> "
+  },
+  "text_497920301c5a": {
+    "source": "<p><strong>Сторінка:</strong> Вакансії</p>",
+    "uk": "<p><strong>Сторінка:</strong> Вакансії</p>",
+    "ru": "<p><strong>Страница:</strong> Вакансии</p>",
+    "en": "<p><strong>Page:</strong> Careers</p>"
+  },
+  "text_9ad1101041a5": {
+    "source": "Не вдалося відправити заявку. Спробуйте ще раз трохи пізніше.",
+    "uk": "Не вдалося відправити заявку. Спробуйте ще раз трохи пізніше.",
+    "ru": "Не удалось отправить заявку. Попробуйте ещё раз немного позже.",
+    "en": "We couldn't send your request. Please try again a little later."
+  },
+  "text_c26f32be9da0": {
+    "source": "Дякуємо! Наш HR зв’яжеться з вами.",
+    "uk": "Дякуємо! Наш HR зв’яжеться з вами.",
+    "ru": "Спасибо! Наш HR свяжется с вами.",
+    "en": "Thank you! Our HR team will contact you."
+  },
+  "text_53f96d22f71b": {
+    "source": "Заповнити анкету",
+    "uk": "Заповнити анкету",
+    "ru": "Заполнить анкету",
+    "en": "Fill in the application"
+  },
+  "text_86af19a125a4": {
+    "source": "Детальніше",
+    "uk": "Детальніше",
+    "ru": "Подробнее",
+    "en": "Learn more"
+  },
+  "text_9fd51d317c09": {
+    "source": "Виберіть мову",
+    "uk": "Виберіть мову",
+    "ru": "Выберите язык",
+    "en": "Choose a language"
+  },
+  "text_e662ac14c785": {
+    "source": "Оберіть курс за рівнем та напрямом",
+    "uk": "Оберіть курс за рівнем та напрямом",
+    "ru": "Выберите курс по уровню и направлению",
+    "en": "Choose a course by level and focus"
+  },
+  "text_75dbf2680e52": {
+    "source": "Сторінка програми, мова ",
+    "uk": "Сторінка програми, мова ",
+    "ru": "Страница программы, язык ",
+    "en": "Course page, language: "
+  },
+  "text_f82f5e17ea43": {
+    "source": ", рівень ",
+    "uk": ", рівень ",
+    "ru": ", уровень ",
+    "en": ", level: "
+  },
+  "text_5b2bb7532d52": {
+    "source": "програма ",
+    "uk": "програма ",
+    "ru": "программа ",
+    "en": "course "
+  },
+  "text_9e0ed9c7b311": {
+    "source": "Залишити заявку",
+    "uk": "Залишити заявку",
+    "ru": "Оставить заявку",
+    "en": "Leave a request"
+  },
+  "text_651f004302c0": {
+    "source": "Нічого не знайдено",
+    "uk": "Нічого не знайдено",
+    "ru": "Ничего не найдено",
+    "en": "Nothing found"
+  },
+  "text_c31cdbd07e6c": {
+    "source": "Блог",
+    "uk": "Блог",
+    "ru": "Блог",
+    "en": "Blog"
+  },
+  "text_23f0fcc78ce8": {
+    "source": "Часті",
+    "uk": "Часті",
+    "ru": "Частые",
+    "en": "Frequently asked"
+  },
+  "text_2b2439931c3c": {
+    "source": "питання",
+    "uk": "питання",
+    "ru": "вопросы",
+    "en": "questions"
+  },
+  "text_6bcc69360033": {
+    "source": "Заповни форму - ми зв'яжемося з тобою:",
+    "uk": "Заповни форму - ми зв'яжемося з тобою:",
+    "ru": "Заполни форму — мы свяжемся с тобой:",
+    "en": "Fill in the form — we'll get in touch:"
+  },
+  "text_85b3daf35db0": {
+    "source": "Ціна",
+    "uk": "Ціна",
+    "ru": "Цена",
+    "en": "Price"
+  },
+  "text_2fb4bcc3d49b": {
+    "source": "Формат занять",
+    "uk": "Формат занять",
+    "ru": "Формат занятий",
+    "en": "Lesson format"
+  },
+  "text_a30d8db9805f": {
+    "source": "Тип курсу",
+    "uk": "Тип курсу",
+    "ru": "Тип курса",
+    "en": "Course type"
+  },
+  "text_95cdbdb748f5": {
+    "source": "Тривалість уроку",
+    "uk": "Тривалість уроку",
+    "ru": "Продолжительность урока",
+    "en": "Lesson length"
+  },
+  "text_da6f759989aa": {
+    "source": "Рівень",
+    "uk": "Рівень",
+    "ru": "Уровень",
+    "en": "Level"
+  },
+  "text_0cc81a9ec64c": {
+    "source": "Ця комбінація поки недоступна. Залиште номер телефону — менеджер допоможе підібрати навчання.",
+    "uk": "Ця комбінація поки недоступна. Залиште номер телефону — менеджер допоможе підібрати навчання.",
+    "ru": "Эта комбинация пока недоступна. Оставьте номер телефона — менеджер поможет подобрать обучение.",
+    "en": "This combination is not available yet. Leave your phone number and our manager will help you find a suitable option."
+  },
+  "text_669e2c215142": {
+    "source": "8 уроків",
+    "uk": "8 уроків",
+    "ru": "8 уроков",
+    "en": "8 lessons"
+  },
+  "text_295edd26c4fd": {
+    "source": "24 уроки",
+    "uk": "24 уроки",
+    "ru": "24 урока",
+    "en": "24 lessons"
+  },
+  "text_93687bbff033": {
+    "source": "48 уроків",
+    "uk": "48 уроків",
+    "ru": "48 уроков",
+    "en": "48 lessons"
+  },
+  "text_ceddb14e12dc": {
+    "source": "грн / урок",
+    "uk": "грн / урок",
+    "ru": "грн / урок",
+    "en": "UAH / lesson"
+  },
+  "text_8b9e76d612c9": {
+    "source": "Номер телефону",
+    "uk": "Номер телефону",
+    "ru": "Номер телефона",
+    "en": "Phone number"
+  },
+  "text_4ceb0a7e5580": {
+    "source": "Ваш номер телефону",
+    "uk": "Ваш номер телефону",
+    "ru": "Ваш номер телефона",
+    "en": "Your phone number"
+  },
+  "text_f5647f960633": {
+    "source": "Хочу на безкоштовний урок",
+    "uk": "Хочу на безкоштовний урок",
+    "ru": "Хочу на бесплатный урок",
+    "en": "Book a free lesson"
+  },
+  "text_bd78b51815e8": {
+    "source": "Корпоративне навчання",
+    "uk": "Корпоративне навчання",
+    "ru": "Корпоративное обучение",
+    "en": "Corporate training"
+  },
+  "text_0ee6a6cd2db5": {
+    "source": "Вакансії",
+    "uk": "Вакансії",
+    "ru": "Вакансии",
+    "en": "Careers"
+  },
+  "text_75afa10d3c85": {
+    "source": "Залиш заявку",
+    "uk": "Залиш заявку",
+    "ru": "Оставь заявку",
+    "en": "Leave a request"
+  },
+  "text_00db4800b1cb": {
+    "source": "Наш HR зв’яжеться з тобою",
+    "uk": "Наш HR зв’яжеться з тобою",
+    "ru": "Наш HR свяжется с тобой",
+    "en": "Our HR team will contact you"
+  },
+  "text_97076d58abf3": {
+    "source": "Заявка зі сторінки вакансій",
+    "uk": "Заявка зі сторінки вакансій",
+    "ru": "Заявка со страницы вакансий",
+    "en": "Application from the careers page"
+  },
+  "text_54bbd2211434": {
+    "source": "Записатися на пробний урок",
+    "uk": "Записатися на пробний урок",
+    "ru": "Записаться на пробный урок",
+    "en": "Book a trial lesson"
+  },
+  "text_6fa586ca64b4": {
+    "source": "Введи свій нік в телеграмі (необов’язково)",
+    "uk": "Введи свій нік в телеграмі (необов’язково)",
+    "ru": "Введи свой ник в Telegram (необязательно)",
+    "en": "Enter your Telegram username (optional)"
+  },
+  "text_0b7110174b7a": {
+    "source": "Залишилися питання",
+    "uk": "Залишилися питання",
+    "ru": "Остались вопросы",
+    "en": "Any questions?"
+  },
+  "text_f348f34e0d87": {
+    "source": "Ім’я",
+    "uk": "Ім’я",
+    "ru": "Имя",
+    "en": "Name"
+  },
+  "text_782bd1b4e89a": {
+    "source": "Введіть номер телефону",
+    "uk": "Введіть номер телефону",
+    "ru": "Введите номер телефона",
+    "en": "Enter your phone number"
+  },
+  "text_6f4c9d24d963": {
+    "source": "Наш Instagram",
+    "uk": "Наш Instagram",
+    "ru": "Наш Instagram",
+    "en": "Our Instagram"
+  },
+  "text_11f3399d560a": {
+    "source": "Наш Facebook",
+    "uk": "Наш Facebook",
+    "ru": "Наш Facebook",
+    "en": "Our Facebook"
+  },
+  "text_1c302d94184d": {
+    "source": "Наш телеграм",
+    "uk": "Наш телеграм",
+    "ru": "Наш Telegram",
+    "en": "Our Telegram"
+  },
+  "text_97beba27f937": {
+    "source": "Наш linkedin",
+    "uk": "Наш linkedin",
+    "ru": "Наш LinkedIn",
+    "en": "Our LinkedIn"
+  },
+  "text_ef1f120657dc": {
+    "source": "Рівень групових занять",
+    "uk": "Рівень групових занять",
+    "ru": "Уровень групповых занятий",
+    "en": "Group lesson level"
+  },
+  "text_92bb14d30904": {
+    "source": "грн / модуль",
+    "uk": "грн / модуль",
+    "ru": "грн / модуль",
+    "en": "UAH / module"
+  },
+  "text_42340b92fd2f": {
+    "source": "грн",
+    "uk": "грн",
+    "ru": "грн",
+    "en": "UAH"
+  },
+  "text_ed2e28839765": {
+    "source": "Розтермінування від школи",
+    "uk": "Розтермінування від школи",
+    "ru": "Рассрочка от школы",
+    "en": "School instalment plan"
+  },
+  "text_7a47c48fb972": {
+    "source": "Або «Оплата частинами» від банку",
+    "uk": "Або «Оплата частинами» від банку",
+    "ru": "Или «Оплата частями» от банка",
+    "en": "Or a bank instalment plan"
+  },
+  "text_4ab3fd28c5f2": {
+    "source": "Банки-партнери розтермінування",
+    "uk": "Банки-партнери розтермінування",
+    "ru": "Банки-партнёры по рассрочке",
+    "en": "Partner banks offering instalment plans"
+  },
+  "text_0028ae6d23f6": {
+    "source": "* Вартість одного уроку за умови придбання максимального пакета",
+    "uk": "* Вартість одного уроку за умови придбання максимального пакета",
+    "ru": "* Стоимость одного урока при покупке максимального пакета",
+    "en": "* Price per lesson when purchasing the largest package"
+  },
+  "text_4b4d77adc0b6": {
+    "source": "Обирай курс за потребою:",
+    "uk": "Обирай курс за потребою:",
+    "ru": "Выбирай курс под свои задачи:",
+    "en": "Choose a course for your needs:"
+  },
+  "text_344bccb5cfda": {
+    "source": "Групи курсів",
+    "uk": "Групи курсів",
+    "ru": "Группы курсов",
+    "en": "Course groups"
+  },
+  "text_423cefab5732": {
+    "source": "Курс",
+    "uk": "Курс",
+    "ru": "Курс",
+    "en": "Course"
+  },
+  "text_e5da7c891999": {
+    "source": " грн",
+    "uk": " грн",
+    "ru": " грн",
+    "en": " UAH"
+  },
+  "text_3cda521ed2f1": {
+    "source": "грн/місяць",
+    "uk": "грн/місяць",
+    "ru": "грн/месяц",
+    "en": "UAH/month"
+  },
+  "text_348e5569c533": {
+    "source": "грн/міс",
+    "uk": "грн/міс",
+    "ru": "грн/мес",
+    "en": "UAH/mo"
+  },
+  "text_f481238eee97": {
+    "source": "Детальніше: ",
+    "uk": "Детальніше: ",
+    "ru": "Подробнее: ",
+    "en": "Learn more: "
+  },
+  "text_ffd0cfb013be": {
+    "source": "Уточніть вартість",
+    "uk": "Уточніть вартість",
+    "ru": "Уточните стоимость",
+    "en": "Ask about the price"
+  },
+  "text_1afd72f691d1": {
+    "source": "Часті питання",
+    "uk": "Часті питання",
+    "ru": "Частые вопросы",
+    "en": "Frequently asked questions"
+  },
+  "text_883b7a67c57d": {
+    "source": "Часті <mark>питання</mark>",
+    "uk": "Часті <mark>питання</mark>",
+    "ru": "Частые <mark>вопросы</mark>",
+    "en": "Frequently asked <mark>questions</mark>"
+  },
+  "text_63e53e360b01": {
+    "source": "Заявка на навчання з вчителем",
+    "uk": "Заявка на навчання з вчителем",
+    "ru": "Заявка на обучение с преподавателем",
+    "en": "Request for teacher-led lessons"
+  },
+  "text_2a5a51a4ea3c": {
+    "source": "+ Розтермінування від школи",
+    "uk": "+ Розтермінування від школи",
+    "ru": "+ Рассрочка от школы",
+    "en": "+ School instalment plan"
+  },
+  "text_3bfb6eefad3d": {
+    "source": "Не вдалося відправити заявку. Спробуйте ще раз.",
+    "uk": "Не вдалося відправити заявку. Спробуйте ще раз.",
+    "ru": "Не удалось отправить заявку. Попробуйте ещё раз.",
+    "en": "We couldn't send your request. Please try again."
+  },
+  "text_286114009f40": {
+    "source": "Обрано: <br>",
+    "uk": "Обрано: <br>",
+    "ru": "Выбрано: <br>",
+    "en": "Selected: <br>"
+  },
+  "text_e7320bdc18f3": {
+    "source": "Зв’язатися зі школою",
+    "uk": "Зв’язатися зі школою",
+    "ru": "Связаться со школой",
+    "en": "Contact the school"
+  },
+  "text_dd7864fda1b5": {
+    "source": "Доступна покупка частинами від monobank",
+    "uk": "Доступна покупка частинами від monobank",
+    "ru": "Доступна покупка частями от monobank",
+    "en": "Instalment payments are available through monobank"
+  },
+  "text_4e9b699a145a": {
+    "source": "Всі мови",
+    "uk": "Всі мови",
+    "ru": "Все языки",
+    "en": "All languages"
+  },
+  "text_02562b3e4356": {
+    "source": "Всі напрямки",
+    "uk": "Всі напрямки",
+    "ru": "Все направления",
+    "en": "All course types"
+  },
+  "text_306eb6c17e28": {
+    "source": "Всі рівні",
+    "uk": "Всі рівні",
+    "ru": "Все уровни",
+    "en": "All levels"
+  },
+  "text_5c2fbc335f7c": {
+    "source": "Мова",
+    "uk": "Мова",
+    "ru": "Язык",
+    "en": "Language"
+  },
+  "text_3d52be62d018": {
+    "source": "Напрям",
+    "uk": "Напрям",
+    "ru": "Направление",
+    "en": "Course type"
+  },
+  "text_1b07536951d8": {
+    "source": "Всі вчителі",
+    "uk": "Всі вчителі",
+    "ru": "Все преподаватели",
+    "en": "All teachers"
+  },
+  "text_c84ab5527813": {
+    "source": "Вчитель",
+    "uk": "Вчитель",
+    "ru": "Преподаватель",
+    "en": "Teacher"
+  },
+  "navigation_menu": {
+    "source": "Меню",
+    "uk": "Меню",
+    "ru": "Меню",
+    "en": "Menu"
+  },
+  "text_092000b04bc7": {
+    "source": "Оберіть мову",
+    "uk": "Оберіть мову",
+    "ru": "Выберите язык",
+    "en": "Choose a language"
+  }
+}

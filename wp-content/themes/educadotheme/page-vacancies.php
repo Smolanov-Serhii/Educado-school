@@ -18,7 +18,7 @@ if (
 
     if (!wp_verify_nonce($nonce, 'submit_vacancies_form')) {
         wp_send_json_error(
-            ['message' => 'Сесію форми завершено. Оновіть сторінку та спробуйте ще раз.'],
+            ['message' => educado_text('text_cb930afe39cd')],
             403
         );
     }
@@ -29,7 +29,7 @@ if (
         : '';
 
     if ('' !== $website) {
-        wp_send_json_success(['message' => 'Дякуємо! Заявку прийнято.']);
+        wp_send_json_success(['message' => educado_text('text_67b6d5c5152f')]);
     }
 
     $candidate_name = isset($_POST['candidate_name'])
@@ -43,10 +43,10 @@ if (
         : '';
     $vacancy_name = isset($_POST['vacancy'])
         ? sanitize_text_field(wp_unslash($_POST['vacancy']))
-        : 'Загальна заявка';
+        : educado_text('text_3ba652ff8a32');
 
     $communication_fields = [
-        'Call' => 'Телефонний дзвінок',
+        'Call' => educado_text('text_1d828d101f59'),
         'Telegram' => 'Telegram',
         'Viber' => 'Viber',
         'Whatsap' => 'WhatsApp',
@@ -62,15 +62,15 @@ if (
     $phone_digits = preg_replace('/\D+/', '', $candidate_phone);
 
     if (strlen(trim($candidate_name)) < 2) {
-        wp_send_json_error(['message' => 'Вкажіть, будь ласка, ваше ім’я.'], 422);
+        wp_send_json_error(['message' => educado_text('text_93f1556a997d')], 422);
     }
 
     if (strlen($phone_digits) < 7) {
-        wp_send_json_error(['message' => 'Вкажіть коректний номер телефону.'], 422);
+        wp_send_json_error(['message' => educado_text('text_566ca2705f23')], 422);
     }
 
     if (!$selected_communication) {
-        $selected_communication[] = 'Не обрано';
+        $selected_communication[] = educado_text('text_b2fe916c6b17');
     }
 
     $tracking_keys = [
@@ -128,14 +128,14 @@ if (
         : get_option('admin_email');
 
     if (!is_email($recipient)) {
-        wp_send_json_error(['message' => 'Не налаштовано адресу для отримання заявок.'], 500);
+        wp_send_json_error(['message' => educado_text('text_e1a46fcab332')], 500);
     }
 
     $site_name = wp_specialchars_decode(get_bloginfo('name'), ENT_QUOTES);
     $mail_subject = sprintf(
-        '[%s] Нова заявка на вакансію: %s',
+        educado_text('text_8b3c68283c3b'),
         $site_name,
-        $vacancy_name ?: 'Загальна заявка'
+        $vacancy_name ?: educado_text('text_3ba652ff8a32')
     );
     $tracking_html = '';
 
@@ -145,19 +145,20 @@ if (
     }
 
     if ($tracking_html) {
-        $tracking_html = '<hr><h3>Аналітика</h3>' . $tracking_html;
+        $tracking_html = educado_text('text_e1920caf631d') . $tracking_html;
     }
 
-    $mail_body = '<h2>Нова заявка зі сторінки вакансій</h2>'
-        . '<p><strong>Ім’я:</strong> ' . esc_html($candidate_name) . '</p>'
-        . '<p><strong>Телефон:</strong> ' . esc_html($candidate_phone) . '</p>'
-        . '<p><strong>Telegram:</strong> ' . esc_html($candidate_telegram ?: 'не вказано') . '</p>'
-        . '<p><strong>Зручний зв’язок:</strong> ' . esc_html(implode(', ', $selected_communication)) . '</p>'
-        . '<p><strong>Вакансія:</strong> ' . esc_html($vacancy_name ?: 'Загальна заявка') . '</p>'
+    $mail_body = educado_lead_locale_html()
+        . educado_text('text_14c739b78b0a')
+        . educado_text('text_d2b2e7728d91') . esc_html($candidate_name) . '</p>'
+        . educado_text('text_8dca694e5361') . esc_html($candidate_phone) . '</p>'
+        . '<p><strong>Telegram:</strong> ' . esc_html($candidate_telegram ?: educado_text('text_6030c2b52108')) . '</p>'
+        . educado_text('text_04052824a0ac') . esc_html(implode(', ', $selected_communication)) . '</p>'
+        . educado_text('text_b6249d351457') . esc_html($vacancy_name ?: educado_text('text_3ba652ff8a32')) . '</p>'
         . ($visitor_ip ? '<p><strong>IP:</strong> ' . esc_html($visitor_ip) . '</p>' : '')
-        . ($visitor_country ? '<p><strong>Країна:</strong> ' . esc_html($visitor_country) . '</p>' : '')
+        . ($visitor_country ? educado_text('text_0a53cff5f9af') . esc_html($visitor_country) . '</p>' : '')
         . $tracking_html
-        . '<p><strong>Сторінка:</strong> Вакансії</p>'
+        . educado_text('text_497920301c5a')
         . '<p><strong>URL:</strong> <a href="' . esc_url(get_permalink()) . '">'
         . esc_html(get_permalink()) . '</a></p>';
 
@@ -170,12 +171,12 @@ if (
 
     if (!$mail_sent) {
         wp_send_json_error(
-            ['message' => 'Не вдалося відправити заявку. Спробуйте ще раз трохи пізніше.'],
+            ['message' => educado_text('text_9ad1101041a5')],
             500
         );
     }
 
-    wp_send_json_success(['message' => 'Дякуємо! Наш HR зв’яжеться з вами.']);
+    wp_send_json_success(['message' => educado_text('text_c26f32be9da0')]);
 }
 
 get_header();
@@ -197,7 +198,7 @@ get_header();
                     data-vacancy="Заявка зі сторінки вакансії"
                     aria-haspopup="dialog"
                 >
-                    Заповнити анкету
+                    <?php echo esc_html(educado_text('text_53f96d22f71b')); ?>
                 </button>
             </div>
             <?php
@@ -329,9 +330,9 @@ get_header();
         </div>
         <div class="container">
             <div class="ed-home-courses-language__title h1">
-                <?= $data['zagolovok_nad_akardeonom']; ?>
+                <?= $data['zagolovok_nad_akardeonom'] ?? ''; ?>
             </div>
-            <?php if ($accardiontab = $data['papki_s_perelkom']) : ?>
+            <?php if ($accardiontab = ($data['papki_s_perelkom'] ?? [])) : ?>
                 <div class="ed-accordions" id="ed-courses">
                     <?php
                     $item_id = $args['id'] ?? '';
@@ -460,7 +461,7 @@ get_header();
                 </div>
                 <div class="page-vacancy-5__desc">
                     <?= $data['kontent_kursi_dlya_vchitelv']; ?>
-                    <div class="button callpopup" data-popup="callback">Детальніше </div>
+                    <div class="button callpopup" data-popup="callback"><?php echo esc_html(educado_text('text_86af19a125a4')); ?> </div>
                 </div>
                 <div class="page-vacancy-5__bg">
                     <img src="<?= $data['zobrazhennya_kursi_dlya_vchitelv']; ?>" alt="<?= $data['zagolovok_kursi_dlya_vchitelv']; ?>" />

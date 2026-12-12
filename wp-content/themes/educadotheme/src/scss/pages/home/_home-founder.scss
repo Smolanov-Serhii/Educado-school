@@ -139,9 +139,18 @@
             }
         }
         .founder-footer{
-            top: calc(100% + 60px);
             position: absolute;
+            top: calc(100% + 60px);
             transform: translatex(40px);
+            // Only translated layouts need extra space; preserve Ukrainian geometry.
+            @media (min-width: 1781px) {
+                html:not([lang^="uk"]) & {
+                    display: flow-root;
+                    position: relative;
+                    top: auto;
+                    margin-top: 60px;
+                }
+            }
             @include screen-xhl {
                 display: none;
             }

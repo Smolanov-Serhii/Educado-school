@@ -56,7 +56,7 @@ $programs_q = new WP_Query($args);
             </div>
         </div>
     </section>
-    <?php if ($sec_languages = $data['lang_movi']) : ?>
+    <?php if ($sec_languages = ($data['lang_movi'] ?? [])) : ?>
         <section class="ed-home-languages ed-home-languages-corporative">
             <div class="languages-ticker">
                 <?php
@@ -136,7 +136,7 @@ $programs_q = new WP_Query($args);
                             <?php if($item['posilannya_na_knopku']){
                                 ?>
                                 <a href="<?= $item['posilannya_na_knopku']; ?>" class="proposition-item__lnk">
-                                    Детальніше
+                                    <?php echo esc_html(educado_text('text_86af19a125a4')); ?>
                                     <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" zoomAndPan="magnify" viewBox="0 0 750 749.999995" height="1000" preserveAspectRatio="xMidYMid meet" version="1.0"><path fill="#d3d360" d="M 373.898438 126.632812 C 246.625 126.632812 129.492188 184.660156 52.542969 285.800781 C 40.539062 301.554688 40.539062 323.554688 52.53125 339.289062 C 129.492188 440.453125 246.625 498.476562 373.898438 498.476562 C 501.171875 498.476562 618.304688 440.453125 695.253906 339.308594 C 707.253906 323.554688 707.253906 301.578125 695.265625 285.824219 C 618.304688 184.65625 501.171875 126.632812 373.898438 126.632812 Z M 660.210938 312.621094 C 591.648438 402.742188 487.289062 454.433594 373.898438 454.433594 C 260.507812 454.433594 156.148438 402.742188 87.585938 312.492188 C 156.148438 222.371094 260.507812 170.679688 373.898438 170.679688 C 487.289062 170.679688 591.648438 222.371094 660.210938 312.492188 C 660.210938 312.5 660.210938 312.609375 660.210938 312.621094 Z M 660.210938 312.621094 " fill-opacity="1" fill-rule="nonzero"/><path fill="#d3d360" d="M 373.898438 183.636719 C 302.808594 183.636719 244.980469 241.46875 244.980469 312.554688 C 244.980469 383.644531 302.808594 441.472656 373.898438 441.472656 C 444.988281 441.472656 502.816406 383.644531 502.816406 312.554688 C 502.816406 241.46875 444.988281 183.636719 373.898438 183.636719 Z M 373.898438 397.429688 C 327.101562 397.429688 289.023438 359.351562 289.023438 312.554688 C 289.023438 265.757812 327.101562 227.679688 373.898438 227.679688 C 420.695312 227.679688 458.773438 265.757812 458.773438 312.554688 C 458.773438 359.351562 420.695312 397.429688 373.898438 397.429688 Z M 373.898438 397.429688 " fill-opacity="1" fill-rule="nonzero"/></svg>
                                 </a>
                                 <?php
@@ -427,7 +427,7 @@ $programs_q = new WP_Query($args);
 
                             <?php wp_reset_postdata(); ?>
                         <?php else: ?>
-                            <p>Нічого не знайдено</p>
+                            <p><?php echo esc_html(educado_text('text_651f004302c0')); ?></p>
                         <?php endif; ?>
 
                     </div>
@@ -599,7 +599,7 @@ $programs_q = new WP_Query($args);
                     <form class="form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="Залишилися питання">
 
                         <div class="form-row">
@@ -609,7 +609,7 @@ $programs_q = new WP_Query($args);
 
                         <div class="form-row">
                             <input class="form-row__input required-phone" type="text" name="phone"
-                                   placeholder="Введіть номер телефону">
+                                   placeholder="<?php echo esc_attr(educado_text('text_782bd1b4e89a')); ?>">
                         </div>
                         <div class="form-row">
                             <div class="form-select">
@@ -757,7 +757,7 @@ $programs_q = new WP_Query($args);
             });
         </script>
     <?php
-    if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+    if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
         ?>
         <script>
             document.addEventListener('DOMContentLoaded', () => {

@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-12-12T10:08:03.190414+00:00",
+  "production_read_only": true,
+  "records_including_drafts_and_media": 659,
+  "compared_data_values": 32822,
+  "content_data_differences": 0,
+  "expected_added_publication_options": [
+    "_options_educado_language_public_en",
+    "options_educado_language_public_en"
+  ],
+  "restored_uk_content_values": 177,
+  "restored_post_columns": 675,
+  "restored_slugs": 3,
+  "media_files_sha256_verified": 4491,
+  "missing_media": 0,
+  "changed_media": 0,
+  "public_routes": 220,
+  "main_copy_differences": 0,
+  "body_copy_differences": 0,
+  "main_link_image_attribute_differences": 0,
+  "seo_title_description_differences": 0,
+  "php_error_routes": 0,
+  "canonical_environment_difference_routes": 156,
+  "translations_preserved": [
+    "en",
+    "ru"
+  ],
+  "remaining_english_source_fields": 69,
+  "all_language_review_complete": false
+}

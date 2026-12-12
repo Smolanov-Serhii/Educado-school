@@ -8,7 +8,7 @@ $group_number = function ($number) {
     <?php if ($group_model['has_levels']) : ?>
     <div class="ed-pricing__filters">
         <fieldset class="ed-pricing__options">
-            <legend>Рівень групових занять</legend>
+            <legend><?php echo esc_html(educado_text('text_ef1f120657dc')); ?></legend>
             <div class="ed-pricing__choices">
                 <?php foreach ($group_model['offers'] as $index => $offer) : ?>
                 <label class="ed-pricing__choice">
@@ -34,14 +34,14 @@ $group_number = function ($number) {
     <div class="ed-pricing__cards ed-pricing__cards--group">
         <div class="ed-pricing__card">
             <div class="ed-pricing__card-top"><span><?php echo esc_html($offer['module_title']); ?></span></div>
-            <p class="ed-pricing__price"><strong><?php echo esc_html($group_number($offer['module_price'])); ?></strong> <span>грн / модуль</span></p>
+            <p class="ed-pricing__price"><strong><?php echo esc_html($group_number($offer['module_price'])); ?></strong> <span><?php echo esc_html(educado_text('text_92bb14d30904')); ?></span></p>
             <p class="ed-pricing__note"><?php echo esc_html($offer['module_note'] ?? ''); ?></p>
         </div>
         <div class="ed-pricing__card ed-pricing__card--best">
             <div class="ed-pricing__card-top"><span><?php echo esc_html($offer['course_title']); ?></span>
                 <?php if ($discount > 0) : ?><span class="ed-pricing__discount">−<?php echo esc_html($group_number($discount)); ?>%</span><?php endif; ?>
             </div>
-            <p class="ed-pricing__price"><strong><?php echo esc_html($group_number($total)); ?></strong> <span>грн</span>
+            <p class="ed-pricing__price"><strong><?php echo esc_html($group_number($total)); ?></strong> <span><?php echo esc_html(educado_text('text_42340b92fd2f')); ?></span>
                 <?php if ($previous > $total) : ?><del><?php echo esc_html($group_number($previous)); ?></del><?php endif; ?>
             </p>
             <p class="ed-pricing__note"><?php echo esc_html($offer['course_note'] ?? ''); ?></p>

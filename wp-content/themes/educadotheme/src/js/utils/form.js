@@ -24,7 +24,7 @@ const formVacanciesSend = (form) => {
             if (!response.ok || !result || !result.success) {
                 const message = result && result.data && result.data.message
                     ? result.data.message
-                    : 'Не вдалося відправити заявку. Спробуйте ще раз.'
+                    : window.educadoI18n.submitError
 
                 throw new Error(message)
             }
@@ -62,7 +62,7 @@ const formAjaxSend = (form) => {
 
         fields && fields.length && fields.forEach(field => {
             if(field.type === 'checkbox' && field.checked == true){
-                data[field.name] = 'Обрано: <br>';
+                data[field.name] = window.educadoI18n.selected;
             } else if(field.type === 'text' || field.type === 'hidden'){
                 data[field.name] =  field.value.replace(/\n/g, '<br/>');
             }

@@ -48,7 +48,7 @@
 <!--                    <form class="form">-->
 <!--                        <input type="hidden" name="action" value="ed_callback">-->
 <!--                        <input type="hidden" name="url" value="--><?php //echo admin_url('admin-ajax.php'); ?><!--">-->
-<!--                        --><?php //wp_nonce_field('ed_callback'); ?>
+<!--                        --><?php //wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
 <!--                        <input type="hidden" name="title" value="Залишилися питання">-->
 <!---->
 <!--                        <div class="form-row">-->

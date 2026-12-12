@@ -216,7 +216,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
         </div>
     </section>
 
-    <?php if ($sec_languages = $data['lang_movi']) : ?>
+    <?php if ($sec_languages = ($data['lang_movi'] ?? [])) : ?>
         <section class="ed-home-languages">
             <div class="languages-ticker">
                 <div class="languages-ticker__wrapper">
@@ -361,7 +361,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
                     <form class="form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="Залишилися питання">
 
                         <div class="form-row">
@@ -371,7 +371,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
 
                         <div class="form-row">
                             <input class="form-row__input required-phone" type="text" name="phone"
-                                   placeholder="Введіть номер телефону">
+                                   placeholder="<?php echo esc_attr(educado_text('text_782bd1b4e89a')); ?>">
                         </div>
                         <div class="form-row">
                             <div class="form-select">
@@ -501,7 +501,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
 </main>
 
 <?php
-    if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+    if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
         ?>
         <script>
             document.addEventListener('DOMContentLoaded', () => {

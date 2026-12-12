@@ -78,7 +78,7 @@ $programs_q = new WP_Query($args);
                     if (!empty($zagolovok_stornki)) {
                         echo $zagolovok_stornki;
                     } else {
-                        echo "Виберіть мову";
+                        echo educado_text('text_9fd51d317c09');
                     }
                     ?>
                 </div>
@@ -87,7 +87,7 @@ $programs_q = new WP_Query($args);
                     if (!empty($pdzagolovok_na_stornku)) {
                         echo wp_kses_post($pdzagolovok_na_stornku);
                     } else {
-                        echo "Оберіть курс за рівнем та напрямом";
+                        echo educado_text('text_e662ac14c785');
                     }
                     ?>
                 </div>
@@ -113,7 +113,7 @@ $programs_q = new WP_Query($args);
                                 if (!is_wp_error($terms) && !empty($terms)) {
                                     $language = $terms[0]->name;
                                 }
-                                $databutton = 'Сторінка програми, мова ' . $language . ', рівень ' . $level . ' - ' . 'програма ' . get_field('nazva_programi');
+                                $databutton = educado_text('text_75dbf2680e52') . $language . educado_text('text_f82f5e17ea43') . $level . ' - ' . educado_text('text_5b2bb7532d52') . get_field('nazva_programi');
                                 ?>
                                 <?php
                                 $data = get_fields();
@@ -141,7 +141,7 @@ $programs_q = new WP_Query($args);
                                         ?>
                                     </div>
                                     <div class="programs__item-btn">
-                                        <div class="button callpopup" data-popup="trial" data-item="<?= $databutton ?>">Залишити заявку</div>
+                                        <div class="button callpopup" data-popup="trial" data-item="<?= $databutton ?>"><?php echo esc_html(educado_text('text_9e0ed9c7b311')); ?></div>
                                     </div>
                                 </div>
                             <?php endwhile; ?>
@@ -162,7 +162,7 @@ $programs_q = new WP_Query($args);
 
                             <?php wp_reset_postdata(); ?>
                         <?php else: ?>
-                            <p>Нічого не знайдено</p>
+                            <p><?php echo esc_html(educado_text('text_651f004302c0')); ?></p>
                         <?php endif; ?>
 
                     </div>

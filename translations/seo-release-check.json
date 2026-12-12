@@ -1,0 +1,15 @@
+{
+  "production_read_only": true,
+  "raw_blog_public_local": 1,
+  "raw_blog_public_production": 1,
+  "production_meta_robots": "index, follow",
+  "production_canonical_present": true,
+  "robots_txt_sha256_identical": true,
+  "google_bing_allowed": true,
+  "production_sitemap_http_status": 200,
+  "local_guard_host_environment_tests": 10,
+  "local_rejected_by_production_preflight": true,
+  "local_frontend_noindex_retained": true,
+  "production_environment": "production",
+  "deployment_performed": false
+}

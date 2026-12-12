@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "source_fields_completed": 69,
+  "applied_values": 74,
+  "authored_text_nodes": 2114,
+  "routes": 220,
+  "http_errors": 0,
+  "php_error_routes": 0,
+  "raw_language_marker_routes": 0,
+  "seo_cyrillic_routes": 0,
+  "lead_locale_error_routes": 0,
+  "intentional_ukrainian_examples": [
+    {
+      "post_id": 1664,
+      "url": "https://educado-school.loc/en/pereklad-z-anglijskoyi-na-ukrayinsku-onlajn/",
+      "fragments": 21
+    },
+    {
+      "post_id": 1523,
+      "url": "https://educado-school.loc/en/falshyvi-druzi-perekladacha-v-polskij-movi-ta-ukrayinskij-movah/",
+      "fragments": 6
+    }
+  ],
+  "raster_cover_text": "Some original covers contain Ukrainian text; English variants not yet created.",
+  "semantic_optimization": "Deferred by user."
+}

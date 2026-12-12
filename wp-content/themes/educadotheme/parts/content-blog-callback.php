@@ -5,18 +5,19 @@ $button_text = get_field('common_form_data_tekst_knopki_vdpravki_formi', 'option
 $agreement_txt = get_field('common_form_data_tekst_poltiki', 'options');
 $agreement_link = get_field('common_form_data_tekst_poltiki_link', 'options');
 $agreement_link_txt = get_field('common_form_data_tekst_poltiki_2', 'options');
+$trial_button_text = $args['trial_button_text'] ?? '';
 ?>
         <section class="ed-home-questions ed-home-questions-language">
             <div class="container">
                 <div class="questions-wrapper">
                     <div class="questions-form">
-                        <div class="questions-title h1">Хочеш нарешті вивчити іноземну? </div>
-                        <div class="questions-subtitle h3">Заповни форму - ми зв'яжемося з тобою:</div>
+                        <div class="questions-title h1"><?php echo esc_html(educado_text('text_370ec2c09b6d')); ?> </div>
+                        <div class="questions-subtitle h3"><?php echo esc_html(educado_text('text_6bcc69360033')); ?></div>
 
                         <form class="form">
                             <input type="hidden" name="action" value="ed_callback">
                             <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                            <?php wp_nonce_field('ed_callback'); ?>
+                            <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                             <input type="hidden" name="title" value="Залишилися питання">
 
                             <div class="form-row">
@@ -135,7 +136,7 @@ $agreement_link_txt = get_field('common_form_data_tekst_poltiki_2', 'options');
 
                     <div class="questions-trial">
                         <div class="questions-trial__button callpopup" data-popup="trial">
-                            <span><?= $data['questions_tekst_knopki']; ?></span>
+                            <span><?= wp_kses_post($trial_button_text); ?></span>
 
                             <svg viewBox="0 0 188 198" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M6.3786 174.642C-11.7504 89.8565 26.0552 40.2692 70.2724 13.4833C92.1599 0.422404 115.816 -2.23406 136.819 5.95669C158.265 14.3688 174.625 33.6281 181.921 58.6431C192.312 94.2839 185.237 133.688 163.792 161.359C145.442 184.825 118.469 197.222 88.4014 196.115C50.1536 193.901 28.4872 185.268 6.3786 174.642Z"

@@ -2,7 +2,7 @@
     <div class="container">
         <div class="ed-footer-top">
             <div class="ed-footer-logo">
-                <a href="<?php echo home_url()?>" title="Логотип Educado">
+                <a href="<?php echo home_url()?>" title="<?php echo esc_attr(educado_text('text_4fa933413c55')); ?>">
                     <svg width="118" height="100" viewBox="0 0 118 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g clip-path="url(#clip0_2113_1535)">
                             <path d="M13.7318 87.0673C12.1276 85.2902 10.1776 84.3872 7.94418 84.3872C5.71079 84.3872 3.80879 85.1509 2.29104 86.659C0.773293 88.1672 0 89.9779 0 92.0432C0 94.1085 0.773307 95.9384 2.30546 97.4898C3.83282 99.0412 5.65792 99.8289 7.72321 99.8289H8.01143C10.2064 99.8289 12.0988 98.9691 13.6405 97.2785L13.6886 97.2256V94.9394L13.3572 95.4293C12.7136 96.3803 11.8922 97.1536 10.9076 97.7203C9.92779 98.2871 8.8039 98.5753 7.56473 98.5753C6.32555 98.5753 5.12961 98.071 3.8424 97.0767L13.8518 87.197L13.7366 87.0673H13.7318ZM2.90584 96.1594C1.89721 94.9538 1.38327 93.5369 1.38327 91.9519C1.38327 90.3669 2.02686 88.8252 3.29485 87.5572C4.56285 86.2892 6.03736 85.6456 7.67038 85.6456C9.3034 85.6456 10.6771 86.1691 11.9258 87.2018L2.90584 96.1594Z" fill="#161616"/>
@@ -26,22 +26,22 @@
 
             <ul class="ed-footer-menu">
                 <li>
-                    <a class="scroll-lnk" href="#ed-benefits">Переваги</a>
+                    <a class="scroll-lnk" href="#ed-benefits"><?php echo esc_html(educado_text('text_4f6e49fddaea')); ?></a>
                 </li>
 
                 <li>
-                    <a class="scroll-lnk" href="#ed-courses">Курси</a>
+                    <a class="scroll-lnk" href="#ed-courses"><?php echo esc_html(educado_text('text_193d3522bbf3')); ?></a>
                 </li>
 
                 <li>
-                    <a class="scroll-lnk" href="<?= esc_url(home_url('/#ed-testimonials')); ?>">Відгуки</a>
+                    <a class="scroll-lnk" href="<?= esc_url(home_url('/#ed-testimonials')); ?>"><?php echo esc_html(educado_text('text_28650604094d')); ?></a>
                 </li>
 
                 <li>
-                    <a class="scroll-lnk" href="<?= esc_url(home_url('/#ed-teachers')); ?>">Вчителі</a>
+                    <a class="scroll-lnk" href="<?= esc_url(home_url('/#ed-teachers')); ?>"><?php echo esc_html(educado_text('text_a6eda2da333d')); ?></a>
                 </li>
                 <li>
-                    <a href="<?php echo get_permalink(338)?>">Оферта</a>
+                    <a href="<?php echo get_permalink(338)?>"><?php echo esc_html(educado_text('text_c9316bb59891')); ?></a>
                 </li>
             </ul>
 
@@ -64,6 +64,7 @@
 <!--            </div>-->
         </div>
 
+        <?php educado_language_switcher('footer'); ?>
         <div class="ed-footer-bottom">
             <div class="ed-footer-copyright">© <?= date('Y'); ?> Educado</div>
 <!--            <a href="http://codevision.agency" target="_blank" class="ed-footer-developer">-->
@@ -99,7 +100,8 @@
 </footer>
 
 <?php
-/** Popups **/
+/** Fixed mobile telephone action and popups. */
+get_template_part('parts/content', 'mobile-call');
 get_template_part('parts/content', 'popups');
 ?>
 

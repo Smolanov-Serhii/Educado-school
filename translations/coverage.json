@@ -1,0 +1,14 @@
+{
+  "unique_english": 2257,
+  "unique_russian": 1111,
+  "unique_translatable": 2257,
+  "pending_english": 0,
+  "reviewed_values": 4383,
+  "english_values": 4383,
+  "inventory_values": 4383,
+  "active_languages": [
+    "uk",
+    "en"
+  ],
+  "status": "en-fields-complete-runtime-audited"
+}

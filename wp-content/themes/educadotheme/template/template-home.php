@@ -302,7 +302,7 @@
     </section>
 
 
-    <?php if ($sec_languages = $data['lang_movi']) : ?>
+    <?php if ($sec_languages = ($data['lang_movi'] ?? [])) : ?>
         <section class="ed-home-languages">
             <div class="languages-ticker">
                 <div class="languages-ticker__wrapper">

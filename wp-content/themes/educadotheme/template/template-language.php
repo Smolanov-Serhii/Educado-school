@@ -176,7 +176,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
                             <?php $counter = 1;?>
                             <?php foreach ($tags as $item) : ?>
                                 <div class="accordion-tags__item tabs-header">
-                                    <?php if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+                                    <?php if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
                                         ?>
                                         <label class="accordion-tags__label">
                                             <input name="select-tags" type="checkbox" value="<?= $item['tekst_tegu']; ?>" data-tab="tab-<?php echo $counter;?>">
@@ -197,7 +197,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
                             <?php endforeach; ?>
                         </div>
                     <?php endif; ?>
-                    <?php if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+                    <?php if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
                         ?>
                         <?php if ($tags = get_field('taba')) : ?>
                             <?php $counter = 1;?>
@@ -228,7 +228,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
                                             <?php endforeach; ?>
                                         </div>
                                     </div>
-                                    <span class="accordion-small-desc">* Вартість одного уроку за умови придбання максимального пакета</span>
+                                    <span class="accordion-small-desc"><?php echo esc_html(educado_text('text_0028ae6d23f6')); ?></span>
                                     <?php
                                     if ($item['mlkij_tekst_opis']){
                                         ?>
@@ -344,7 +344,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
                     <form class="form accordion-form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="<?php the_title(); ?>">
 
                         <div class="form-row">
@@ -445,7 +445,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
         </div>
     </section>
 
-    <?php if ($sec_languages = $data['lang_movi']) : ?>
+    <?php if ($sec_languages = ($data['lang_movi'] ?? [])) : ?>
         <section class="ed-home-languages">
             <div class="languages-ticker">
                 <div class="languages-ticker__wrapper">
@@ -574,7 +574,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
             </<?= $h2 ?>>
             <div class="faq-list">
                 <?php
-                $faqlist = $data['pitannya_vdpovd_bloku'];
+                $faqlist = ($data['pitannya_vdpovd_bloku'] ?? []) ?: [];
                 foreach ($faqlist as $item) { ?>
                     <div class="faq-item">
                         <<?= $h3 ?> class="faq-item__header">
@@ -611,7 +611,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
                     <form class="form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="Залишилися питання">
 
                         <div class="form-row">
@@ -745,7 +745,7 @@ $list_item_tag = $seo_headings ? 'li' : 'div';
 </main>
 
 <?php
-    if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+    if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
         ?>
         <script>
             document.addEventListener('DOMContentLoaded', () => {

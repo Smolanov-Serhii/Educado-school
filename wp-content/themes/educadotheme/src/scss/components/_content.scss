@@ -26,6 +26,10 @@
 
     a {
         display: inline-block;
+        html:not([lang^="uk"]) & {
+            max-width: 100%;
+            overflow-wrap: anywhere;
+        }
         color: $color-green1;
         transition: color .3s;
 

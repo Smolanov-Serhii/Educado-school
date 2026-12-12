@@ -1,0 +1,14 @@
+.educado-publication-toolbar{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin:12px 0}
+.educado-publication-toolbar label{display:flex;flex-direction:column;gap:5px;font-weight:600}
+.educado-publication-toolbar input[type=search]{width:300px;max-width:100%}
+.educado-publication-count{padding-bottom:7px;color:#50575e}
+.educado-publication-list .acf-checkbox-list{max-height:440px;overflow:auto;border:1px solid #c3c4c7;border-radius:4px;padding:0!important}
+.educado-publication-list .acf-checkbox-list li{display:flex;align-items:center;gap:14px;padding:11px 14px;margin:0;border-bottom:1px solid #dcdcde}
+.educado-publication-list .acf-checkbox-list li:last-child{border-bottom:0}
+.educado-publication-list .acf-checkbox-list li[hidden]{display:none}
+.educado-publication-list .acf-checkbox-list label{flex:1;line-height:1.6;overflow-wrap:anywhere}
+.educado-publication-status{color:#646970;white-space:nowrap;min-width:76px}
+.educado-publication-list .is-approved .educado-publication-status{color:#176b35;font-weight:600}
+.educado-publication-list .acf-checkbox-list a{white-space:nowrap}
+@media(max-width:782px){#acf-group_educado_language_publication .acf-field{width:100%!important;min-height:0!important}.educado-publication-toolbar label,.educado-publication-toolbar input[type=search]{width:100%}.educado-publication-list .acf-checkbox-list li{flex-wrap:wrap;gap:8px}.educado-publication-list .acf-checkbox-list label{flex-basis:100%}}
+.educado-publication-list{min-height:0!important}

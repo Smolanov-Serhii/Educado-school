@@ -61,7 +61,7 @@ $shown_post_ids = [];
         <section class="ed-home-languages taxonomy-switcher">
             <div class="container">
                 <div class="taxonomy-language__title">
-                    Розділи за мовами:
+                    <?php echo esc_html(educado_text('text_b05a9de525fa')); ?>
                 </div>
             </div>
             <div class="languages-ticker">
@@ -197,7 +197,7 @@ $shown_post_ids = [];
     if ($popular_q->have_posts()) : ?>
         <section class="popular-posts">
             <div class="container">
-                <h2 class="taxonomy-language__title">Популярно: </h2>
+                <h2 class="taxonomy-language__title"><?php echo esc_html(educado_text('text_1dd70833e1a0')); ?> </h2>
 
                 <div class="popular-posts__list swiper-container">
                     <div class="swiper-wrapper">
@@ -279,7 +279,7 @@ $shown_post_ids = [];
     if ($posts_q->have_posts()) : ?>
         <div class="taxonomy-posts">
             <div class="container">
-                <h2 class="taxonomy-language__title">Всі статті: </h2>
+                <h2 class="taxonomy-language__title"><?php echo esc_html(educado_text('text_9782cf8e15af')); ?> </h2>
 
                 <div class="taxonomy-posts__list">
                     <?php while ($posts_q->have_posts()) : $posts_q->the_post(); ?>
@@ -369,13 +369,13 @@ $shown_post_ids = [];
         <div class="container">
             <div class="questions-wrapper">
                 <div class="questions-form">
-                    <div class="questions-title h1">Хочеш нарешті вивчити іноземну? </div>
-                    <div class="questions-subtitle h3">Заповни форму і ми зв'яжемося з тобою:</div>
+                    <div class="questions-title h1"><?php echo esc_html(educado_text('text_370ec2c09b6d')); ?> </div>
+                    <div class="questions-subtitle h3"><?php echo esc_html(educado_text('text_ea85d726795b')); ?></div>
 
                     <form class="form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="Залишилися питання">
 
                         <div class="form-row">

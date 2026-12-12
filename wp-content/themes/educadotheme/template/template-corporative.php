@@ -82,7 +82,7 @@
                  decoding="async" alt="icon">
         </div>
     </section>
-    <?php if ($sec_languages = $data['lang_movi']) : ?>
+    <?php if ($sec_languages = ($data['lang_movi'] ?? [])) : ?>
         <section class="ed-home-languages ed-home-languages-corporative">
             <div class="languages-ticker">
                 <div class="languages-ticker__container container">
@@ -154,7 +154,7 @@
                             <?php $counter = 1;?>
                             <?php foreach ($tags as $item) : ?>
                                 <div class="accordion-tags__item tabs-header">
-                                    <?php if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+                                    <?php if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
                                         ?>
                                         <label class="accordion-tags__label">
                                             <input name="select-tags" type="checkbox" value="<?= $item['tekst_tegu']; ?>" data-tab="tab-<?php echo $counter;?>">
@@ -175,7 +175,7 @@
                             <?php endforeach; ?>
                         </div>
                     <?php endif; ?>
-                    <?php if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+                    <?php if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
                         ?>
                         <?php if ($tags = get_field('taba')) : ?>
                             <?php $counter = 1;?>
@@ -315,12 +315,12 @@
                     <form class="form accordion-form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="<?php the_title(); ?>">
 
                         <div class="form-row">
                             <input class="form-row__input required-phone" type="text" name="phone"
-                                   placeholder="Введіть номер телефону">
+                                   placeholder="<?php echo esc_attr(educado_text('text_782bd1b4e89a')); ?>">
                         </div>
 
                         <div class="form-row form-row--button">
@@ -535,7 +535,7 @@
                     <form class="form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="Залишилися питання">
 
                         <div class="form-row">
@@ -545,7 +545,7 @@
 
                         <div class="form-row">
                             <input class="form-row__input required-phone" type="text" name="phone"
-                                   placeholder="Введіть номер телефону">
+                                   placeholder="<?php echo esc_attr(educado_text('text_782bd1b4e89a')); ?>">
                         </div>
                         <div class="form-row">
                             <div class="form-select">
@@ -673,7 +673,7 @@
 </main>
 
 <?php
-    if ($data['vibr_tipu_tegchekboks'] == "checkbox") {
+    if (($data['vibr_tipu_tegchekboks'] ?? '') === 'checkbox') {
         ?>
         <script>
             document.addEventListener('DOMContentLoaded', () => {

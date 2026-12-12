@@ -11,8 +11,22 @@ gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin)
 
 const initHomeBanner = () => {
     const banner = document.querySelector('.ed-home-banner')
+    if (!banner) return
 
-    if (banner && window.innerWidth > 1080) {
+    // The sticky header already takes up space, including its optional promo.
+    const header = document.querySelector('.ed-header')
+    const syncHeaderHeight = () => {
+        const height = header ? header.getBoundingClientRect().height : 0
+        const overlay = header && ['fixed', 'absolute'].includes(getComputedStyle(header).position)
+        banner.style.setProperty('--ed-home-header-height', `${height}px`)
+        // Without the promo the legacy header is fixed and needs its own space.
+        banner.style.setProperty('--ed-home-header-space', `${overlay ? height : 0}px`)
+    }
+    syncHeaderHeight()
+    if (header && 'ResizeObserver' in window) new ResizeObserver(syncHeaderHeight).observe(header)
+    window.addEventListener('resize', syncHeaderHeight, { passive: true })
+
+    if (window.innerWidth > 1080) {
         const planet = banner.querySelector('.banner-world__image')
 
         gsap.to(planet, {

@@ -112,7 +112,7 @@ $all_posts_q = new WP_Query($all_posts_args);
         <section class="ed-home-languages taxonomy-switcher">
             <div class="container">
                 <div class="taxonomy-language__title">
-                    Розділи за мовами:
+                    <?php echo esc_html(educado_text('text_b05a9de525fa')); ?>
                 </div>
             </div>
 
@@ -245,7 +245,7 @@ $all_posts_q = new WP_Query($all_posts_args);
     if ($popular_q->have_posts()) : ?>
         <section class="popular-posts">
             <div class="container">
-                <h2 class="taxonomy-language__title">Популярно: </h2>
+                <h2 class="taxonomy-language__title"><?php echo esc_html(educado_text('text_1dd70833e1a0')); ?> </h2>
 
                 <div class="popular-posts__list swiper-container">
                     <div class="swiper-wrapper">
@@ -312,7 +312,7 @@ $all_posts_q = new WP_Query($all_posts_args);
     <!-- ===== Все статьи (все языки на /language/, или только выбранный язык на терм-странице) ===== -->
     <div class="taxonomy-posts">
         <div class="container">
-            <h2 class="taxonomy-language__title">Всі статті: </h2>
+            <h2 class="taxonomy-language__title"><?php echo esc_html(educado_text('text_9782cf8e15af')); ?> </h2>
 
             <?php if ($all_posts_q->have_posts()) : ?>
                 <div class="taxonomy-posts__list">
@@ -376,7 +376,7 @@ $all_posts_q = new WP_Query($all_posts_args);
                 </div>
 
             <?php else : ?>
-                <p>Немає записів.</p>
+                <p><?php echo esc_html(educado_text('text_ce2171c30acd')); ?></p>
             <?php endif; ?>
 
             <?php wp_reset_postdata(); ?>
@@ -398,13 +398,13 @@ $all_posts_q = new WP_Query($all_posts_args);
         <div class="container">
             <div class="questions-wrapper">
                 <div class="questions-form">
-                    <div class="questions-title h1">Хочеш нарешті вивчити іноземну? </div>
-                    <div class="questions-subtitle h3">Заповни форму і ми зв'яжемося з тобою:</div>
+                    <div class="questions-title h1"><?php echo esc_html(educado_text('text_370ec2c09b6d')); ?> </div>
+                    <div class="questions-subtitle h3"><?php echo esc_html(educado_text('text_ea85d726795b')); ?></div>
 
                     <form class="form">
                         <input type="hidden" name="action" value="ed_callback">
                         <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                        <?php wp_nonce_field('ed_callback'); ?>
+                        <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                         <input type="hidden" name="title" value="Залишилися питання">
 
                         <div class="form-row">
@@ -523,7 +523,7 @@ $all_posts_q = new WP_Query($all_posts_args);
 
                 <div class="questions-trial">
                     <div class="questions-trial__button callpopup" data-popup="trial">
-                        <span><?= $data['questions_tekst_knopki']; ?></span>
+                        <span><?= ($data['questions_tekst_knopki'] ?? ''); ?></span>
 
                         <svg viewBox="0 0 188 198" xmlns="http://www.w3.org/2000/svg">
                             <path d="M6.3786 174.642C-11.7504 89.8565 26.0552 40.2692 70.2724 13.4833C92.1599 0.422404 115.816 -2.23406 136.819 5.95669C158.265 14.3688 174.625 33.6281 181.921 58.6431C192.312 94.2839 185.237 133.688 163.792 161.359C145.442 184.825 118.469 197.222 88.4014 196.115C50.1536 193.901 28.4872 185.268 6.3786 174.642Z"

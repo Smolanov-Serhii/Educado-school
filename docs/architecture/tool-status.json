@@ -1,17 +1,17 @@
 {
   "project": "D:\\OSPanel\\home\\educado-school.loc",
   "languages": {
-    "PHP": 7458,
-    "HTML": 68,
-    "Python": 1,
-    "CSS": 965,
-    "JavaScript": 657,
+    "PHP": 7635,
+    "HTML": 87,
+    "Python": 3,
+    "CSS": 993,
+    "JavaScript": 726,
     "SQL": 6,
     "Shell": 4,
     "TypeScript": 1
   },
-  "files": 9160,
+  "files": 9455,
   "created": [],
   "inventory_truncated": false,
-  "index": "not-requested"
+  "index": "failed; inspect local index log, use native tools"
 }

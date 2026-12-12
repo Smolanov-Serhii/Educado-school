@@ -3,7 +3,9 @@
 .ed-home-banner {
     position: relative;
     width: 100%;
-    min-height: 100vh;
+    margin-top: var(--ed-home-header-space, 0px);
+    min-height: max(0px, calc(100vh - var(--ed-home-header-height, 0px)));
+    min-height: max(0px, calc(100dvh - var(--ed-home-header-height, 0px)));
     display: flex;
     flex-direction: column;
     justify-content: center;

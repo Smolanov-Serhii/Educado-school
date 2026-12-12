@@ -7,6 +7,7 @@
 /**
  * Setup theme
  */
+require_once get_template_directory() . '/inc/multilingual.php';
 require_once get_template_directory() . '/inc/setup.php';
 
 

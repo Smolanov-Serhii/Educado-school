@@ -14,6 +14,27 @@ const initHeaderScroll = () => {
 	})
 }
 
+const initLanguageSwitcher = () => {
+    const dropdown = document.querySelector('.ed-language-switcher__mobile')
+    if (!dropdown) return
+
+    document.addEventListener('click', (event) => {
+        if (!dropdown.contains(event.target)) dropdown.open = false
+    })
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && dropdown.open) {
+            dropdown.open = false
+            dropdown.querySelector('summary').focus()
+        }
+    })
+    dropdown.addEventListener('focusout', (event) => {
+        if (event.relatedTarget && !dropdown.contains(event.relatedTarget)) dropdown.open = false
+    })
+    window.matchMedia('(max-width: 767px)').addEventListener('change', () => {
+        dropdown.open = false
+    })
+}
+
 const initUtmButton = () => {
 	if($('.utm-init').length){
 		$(".utm-init").click(function() {
@@ -27,19 +48,48 @@ const initUtmButton = () => {
 const initHeaderMenuToggle = () => {
 	const header = document.querySelector('.ed-header')
 	const toggle = document.querySelector('.ed-header-burger')
+	const menu = header && header.querySelector('.ed-menu')
+	if (!header || !toggle || !menu) return () => {}
 
-	header && toggle && toggle.addEventListener('click', (e) => {
-		if (header.classList.contains('--menu-open')) {
-			header.classList.remove('--menu-open')
-			EnableScroll()
-		} else {
-			header.classList.add('--menu-open')
+	// The promo can wrap, load an image, or change with the selected language.
+	const syncMenuOffset = () => {
+		header.style.setProperty('--ed-menu-top', Math.max(0, header.getBoundingClientRect().bottom) + 'px')
+	}
+	const setOpen = (open) => {
+		header.classList.toggle('--menu-open', open)
+		toggle.setAttribute('aria-expanded', String(open))
+		menu.setAttribute('aria-hidden', String(!open))
+		menu.inert = !open
+		if (open) {
+			menu.scrollTop = 0
+			header.querySelectorAll('details[open]').forEach(dropdown => { dropdown.open = false })
 			DisableScroll()
+			syncMenuOffset()
+		} else if (!document.querySelector('.popup.open')) {
+			EnableScroll()
+		}
+	}
+	const closeMenu = () => setOpen(false)
+	syncMenuOffset()
+	if ('ResizeObserver' in window) new ResizeObserver(syncMenuOffset).observe(header)
+	window.addEventListener('resize', syncMenuOffset, { passive: true })
+	window.visualViewport?.addEventListener('resize', syncMenuOffset, { passive: true })
+	toggle.addEventListener('click', () => setOpen(!header.classList.contains('--menu-open')))
+	document.addEventListener('keydown', (event) => {
+		if (event.key === 'Escape' && header.classList.contains('--menu-open')) {
+			closeMenu()
+			toggle.focus()
 		}
 	})
+	menu.addEventListener('click', (event) => {
+		if (event.target.closest('a[href]')) closeMenu()
+	})
+	header.querySelectorAll('.callpopup').forEach(button => button.addEventListener('click', closeMenu))
+	window.matchMedia('(max-width: 1080px)').addEventListener('change', closeMenu)
+	return closeMenu
 }
 
-const initHeaderMenu = () => {
+const initHeaderMenu = (closeMenu) => {
 	const header = document.querySelector('.ed-header')
 	const items = document.querySelectorAll('.ed-header-menu a.scroll-lnk, .ed-menu a.scroll-lnk')
 
@@ -55,8 +105,7 @@ const initHeaderMenu = () => {
 
 		item.addEventListener('click', (e) => {
 			e.preventDefault();
-			header.classList.remove('--menu-open')
-			EnableScroll()
+			closeMenu()
 			if (el) {
 				const offset = el.offsetTop + el.closest('section').offsetTop
 
@@ -71,12 +120,13 @@ const initHeaderMenu = () => {
 export const initHeader = () => {
 
 	smoothscroll.polyfill()
+	initLanguageSwitcher()
 
 	initHeaderScroll()
 
-	initHeaderMenuToggle()
+	const closeMenu = initHeaderMenuToggle()
 
-	initHeaderMenu()
+	initHeaderMenu(closeMenu)
 
 	initUtmButton()
 

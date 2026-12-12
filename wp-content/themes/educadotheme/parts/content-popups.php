@@ -11,7 +11,8 @@ $send_btn_txt = get_field('common_form_data_tekst_knopki_vdpravki_formi', 'optio
 $is_vacancies_page = is_page_template('page-vacancies.php');
 ?>
 <?php
-$data = get_fields();
+$data = (array) get_fields();
+$data += ['vikoristovuvati_angljsku' => false, 'tema_knopki' => ''];
 //    var_dump($data);
 ?>
 <div class="popup" id="callback">
@@ -23,7 +24,7 @@ $data = get_fields();
 
         <div class="popup-head">
             <?php
-            if ($data['vikoristovuvati_angljsku'] === true){
+            if (educado_use_legacy_english($data['vikoristovuvati_angljsku'])){
                 $poup_title = get_field('zagolovok_en', 'options');
                 $poup_subtitle = get_field('pdzagolovok_en', 'options');
                 $phone_number_text = get_field('tekst_vvedt_nomer_telefonu_en', 'option');
@@ -54,7 +55,7 @@ $data = get_fields();
         </div>
 
         <form class="form">
-            <?php wp_nonce_field('ed_callback'); ?>
+            <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
             <input type="hidden" name="action" value="ed_callback">
             <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>" style="display: none">
             <input type="hidden" name="title" value="Записатися на пробний урок">
@@ -69,11 +70,11 @@ $data = get_fields();
                     <?php
                 }
             ?>
-            <input type="text" name="utm_source" value="<?php echo $_GET['utm_source']; ?>" style="display: none">
-            <input type="text" name="utm_medium" value="<?php echo $_GET['utm_medium']; ?>" style="display: none">
-            <input type="text" name="utm_campaign" value="<?php echo $_GET['utm_campaign']; ?>" style="display: none">
-            <input type="text" name="utm_content" value="<?php echo $_GET['utm_content']; ?>" style="display: none">
-            <input type="text" name="utm_term" value="<?php echo $_GET['utm_term']; ?>" style="display: none">
+            <input type="text" name="utm_source" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_source'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_medium" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_medium'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_campaign" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_campaign'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_content" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_content'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_term" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_term'] ?? ''))); ?>" style="display: none">
             <div class="form-row">
                 <input class="form-row__input required" type="text" name="name" placeholder="<?= $name_text; ?>">
             </div>
@@ -173,10 +174,10 @@ $data = get_fields();
         </div>
         <div class="popup-head">
             <div class="popup-head__title h2">
-                <?php echo $is_vacancies_page ? 'Залиш заявку' : $poup_title; ?>
+                <?php echo $is_vacancies_page ? educado_text('text_75afa10d3c85') : $poup_title; ?>
             </div>
             <div class="popup-head__subtitle">
-                <?php echo $is_vacancies_page ? 'Наш HR зв’яжеться з тобою' : $poup_subtitle; ?>
+                <?php echo $is_vacancies_page ? educado_text('text_00db4800b1cb') : $poup_subtitle; ?>
             </div>
         </div>
 
@@ -192,23 +193,23 @@ $data = get_fields();
                 <input type="hidden" name="vacancies_form_action" value="submit">
                 <input type="hidden" name="vacancy" value="Загальна заявка">
                 <input type="text" name="company_website" value="" tabindex="-1" autocomplete="off" style="display: none">
-                <?php wp_nonce_field('submit_vacancies_form', 'vacancies_nonce'); ?>
+                <?php wp_nonce_field('submit_vacancies_form', 'vacancies_nonce'); educado_form_locale_field(); ?>
             <?php } else { ?>
                 <input type="hidden" name="action" value="ed_callback">
                 <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                <?php wp_nonce_field('ed_callback'); ?>
+                <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
             <?php } ?>
             <input
                 type="hidden"
                 name="title"
-                value="<?php echo $is_vacancies_page ? 'Заявка зі сторінки вакансій' : 'Записатися на пробний урок'; ?>"
+                value="<?php echo $is_vacancies_page ? educado_text('text_97076d58abf3') : educado_text('text_54bbd2211434'); ?>"
             >
             <input type="hidden" name="button_item" value="">
-            <input type="text" name="utm_source" value="<?php echo $_GET['utm_source']; ?>" style="display: none">
-            <input type="text" name="utm_medium" value="<?php echo $_GET['utm_medium']; ?>" style="display: none">
-            <input type="text" name="utm_campaign" value="<?php echo $_GET['utm_campaign']; ?>" style="display: none">
-            <input type="text" name="utm_content" value="<?php echo $_GET['utm_content']; ?>" style="display: none">
-            <input type="text" name="utm_term" value="<?php echo $_GET['utm_term']; ?>" style="display: none">
+            <input type="text" name="utm_source" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_source'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_medium" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_medium'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_campaign" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_campaign'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_content" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_content'] ?? ''))); ?>" style="display: none">
+            <input type="text" name="utm_term" value="<?php echo esc_attr(sanitize_text_field(wp_unslash($_GET['utm_term'] ?? ''))); ?>" style="display: none">
 
             <div class="form-row">
                 <input
@@ -229,7 +230,7 @@ $data = get_fields();
                         class="form-row__input"
                         type="text"
                         name="telegram"
-                        placeholder="Введи свій нік в телеграмі (необов’язково)"
+                        placeholder="<?php echo esc_attr(educado_text('text_6fa586ca64b4')); ?>"
                         autocomplete="off"
                     >
                 </div>
@@ -354,7 +355,7 @@ $data = get_fields();
         <div class="popup-head">
             <div class="popup-head__title h2">
                 <?php
-                if ($data['vikoristovuvati_angljsku'] === true){
+                if (educado_use_legacy_english($data['vikoristovuvati_angljsku'])){
                     the_field('popup_thanks_zagolovok_en', 'options');
                 } else {
                     the_field('popup_thanks_zagolovok', 'options');
@@ -363,7 +364,7 @@ $data = get_fields();
             </div>
             <div class="popup-head__subtitle">
                 <?php
-                if ($data['vikoristovuvati_angljsku'] === true){
+                if (educado_use_legacy_english($data['vikoristovuvati_angljsku'])){
                     the_field('popup_thanks_pdzagolovok_en', 'options');
                 } else {
                     the_field('popup_thanks_pdzagolovok', 'options');
@@ -372,7 +373,7 @@ $data = get_fields();
             </div>
             <div class="button popup-head__close">
                 <?php
-                if ($data['vikoristovuvati_angljsku'] === true){
+                if (educado_use_legacy_english($data['vikoristovuvati_angljsku'])){
                     the_field('tekst_povernutisya_na_sajt_en', 'options');
                 } else {
                     the_field('tekst_povernutisya_na_sajt', 'options');

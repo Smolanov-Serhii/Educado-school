@@ -15,8 +15,8 @@ $leaf = '<svg aria-hidden="true" viewBox="0 0 36 36"><path d="M10.914 25.085c-4.
             <h1><?php echo educado_market_heading($data['zagolovok_v_gapku'] ?? get_the_title()); ?></h1>
             <?php if ($groups) : ?>
             <div class="market-intro__navigation">
-                <p><?php echo esc_html(get_field('nav_label') ?: 'Обирай курс за потребою:'); ?></p>
-                <nav aria-label="Групи курсів" class="market-nav">
+                <p><?php echo esc_html(get_field('nav_label') ?: educado_text('text_4b4d77adc0b6')); ?></p>
+                <nav aria-label="<?php echo esc_attr(educado_text('text_344bccb5cfda')); ?>" class="market-nav">
                     <?php foreach ($groups as $index => $group) : ?>
                         <a href="#<?php echo esc_attr($group['id']); ?>" <?php echo $index === 0 ? 'aria-current="location"' : ''; ?>><?php echo esc_html(wp_strip_all_tags($group['title'])); ?></a>
                     <?php endforeach; ?>
@@ -35,19 +35,19 @@ $leaf = '<svg aria-hidden="true" viewBox="0 0 36 36"><path d="M10.914 25.085c-4.
                     $image = $item['zobrazhennya'] ?? '';
                     $image = is_array($image) ? ($image['url'] ?? '') : $image;
                     $image = function_exists('educado_krasprod_card_img') ? educado_krasprod_card_img($image) : $image;
-                    $title = trim(wp_strip_all_tags($card['label'])) ?: wp_strip_all_tags($item['tematika'] ?? 'Курс');
+                    $title = trim(wp_strip_all_tags($card['label'])) ?: wp_strip_all_tags($item['tematika'] ?? educado_text('text_423cefab5732'));
                     $url = $item['posilannya_na_magazin'] ?? '';
                     $price = trim(wp_strip_all_tags($item['cna'] ?? ''));
                     $old_price = trim(wp_strip_all_tags($item['stara_cna'] ?? ''));
-                    $price = $price !== '' && is_numeric($price) ? $price . ' грн' : $price;
-                    $old_price = $old_price !== '' && is_numeric($old_price) ? $old_price . ' грн' : $old_price;
-                    $price = str_replace('грн/місяць', 'грн/міс', $price);
-                    $old_price = str_replace('грн/місяць', 'грн/міс', $old_price);
+                    $price = $price !== '' && is_numeric($price) ? $price . educado_text('text_e5da7c891999') : $price;
+                    $old_price = $old_price !== '' && is_numeric($old_price) ? $old_price . educado_text('text_e5da7c891999') : $old_price;
+                    $price = str_replace(educado_text('text_3cda521ed2f1'), educado_text('text_348e5569c533'), $price);
+                    $old_price = str_replace(educado_text('text_3cda521ed2f1'), educado_text('text_348e5569c533'), $old_price);
                 ?>
                 <article class="market-card" data-market-card>
                     <h3 class="market-card__title"><?php echo esc_html($title); ?></h3>
                     <?php $cover_tag = $url ? 'a' : 'div'; ?>
-                    <<?php echo $cover_tag; ?> class="market-card__cover" <?php if ($url) : ?>href="<?php echo esc_url($url); ?>" target="_blank" rel="noopener" aria-label="<?php echo esc_attr('Детальніше: ' . $title); ?>"<?php endif; ?>>
+                    <<?php echo $cover_tag; ?> class="market-card__cover" <?php if ($url) : ?>href="<?php echo esc_url($url); ?>" target="_blank" rel="noopener" aria-label="<?php echo esc_attr(educado_text('text_f481238eee97') . $title); ?>"<?php endif; ?>>
                         <?php /* Cover title overlay disabled by request.
                         <span class="market-card__topic"><?php echo esc_html(wp_strip_all_tags(($item['tematika'] ?? '') ?: $title)); ?></span>
                         */ ?>
@@ -60,9 +60,9 @@ $leaf = '<svg aria-hidden="true" viewBox="0 0 36 36"><path d="M10.914 25.085c-4.
                         <div class="market-card__prices">
                             <?php if ($old_price !== '') : ?><del><?php echo esc_html($old_price); ?></del><?php endif; ?>
                             <?php if ($price !== '') : ?><strong><?php echo esc_html($price); ?></strong><?php endif; ?>
-                            <?php if ($price === '' && $old_price === '') : ?><span class="market-card__price-request">Уточніть вартість</span><?php endif; ?>
+                            <?php if ($price === '' && $old_price === '') : ?><span class="market-card__price-request"><?php echo esc_html(educado_text('text_ffd0cfb013be')); ?></span><?php endif; ?>
                         </div>
-                        <a class="market-card__link" href="<?php echo esc_url($url ?: '#market-contact'); ?>" <?php echo $url ? 'target="_blank" rel="noopener"' : ''; ?> aria-label="<?php echo esc_attr((get_field('details_label') ?: 'Детальніше') . ': ' . $title); ?>"><span><?php echo esc_html(get_field('details_label') ?: 'Детальніше'); ?></span><span class="market-card__arrow"><?php echo $arrow; ?></span></a>
+                        <a class="market-card__link" href="<?php echo esc_url($url ?: '#market-contact'); ?>" <?php echo $url ? 'target="_blank" rel="noopener"' : ''; ?> aria-label="<?php echo esc_attr((get_field('details_label') ?: educado_text('text_86af19a125a4')) . ': ' . $title); ?>"><span><?php echo esc_html(get_field('details_label') ?: educado_text('text_86af19a125a4')); ?></span><span class="market-card__arrow"><?php echo $arrow; ?></span></a>
                     </div>
                 </article>
                 <?php endforeach; ?>
@@ -71,7 +71,7 @@ $leaf = '<svg aria-hidden="true" viewBox="0 0 36 36"><path d="M10.914 25.085c-4.
         <?php endforeach; ?>
         <?php if (is_array($faqs) && $faqs) : ?>
         <section class="market-faq" aria-labelledby="market-faq-title">
-            <h2 id="market-faq-title"><?php $faq_heading = get_field('faq_heading') ?: 'Часті питання'; echo $faq_heading === 'Часті питання' ? 'Часті <mark>питання</mark>' : esc_html($faq_heading); ?></h2>
+            <h2 id="market-faq-title"><?php $faq_heading = get_field('faq_heading') ?: educado_text('text_1afd72f691d1'); echo $faq_heading === educado_text('text_1afd72f691d1') ? educado_text('text_883b7a67c57d') : esc_html($faq_heading); ?></h2>
             <div class="market-faq__items">
                 <?php foreach ($faqs as $index => $faq) : if (empty($faq['question']) || empty($faq['answer'])) continue; ?>
                 <details class="market-faq__item" <?php echo $index === 0 ? 'open' : ''; ?> data-market-faq>
@@ -82,7 +82,7 @@ $leaf = '<svg aria-hidden="true" viewBox="0 0 36 36"><path d="M10.914 25.085c-4.
             </div>
         </section>
         <?php endif; ?>
-        <section class="market-contact" id="market-contact" aria-label="Заявка на навчання з вчителем">
+        <section class="market-contact" id="market-contact" aria-label="<?php echo esc_attr(educado_text('text_63e53e360b01')); ?>">
             <div class="questions-form">
                 <?php get_template_part('parts/content', 'questions-form', ['settings' => $form_copy, 'heading_tag' => 'h2']); ?>
             </div>

@@ -96,7 +96,7 @@ $q = new WP_Query($args);
 
                 <?php wp_reset_postdata(); ?>
             <?php else: ?>
-                <p>Ничего не найдено.</p>
+                <p><?php echo esc_html(educado_text('text_6bd686a24526')); ?></p>
             <?php endif; ?>
         </section>
 

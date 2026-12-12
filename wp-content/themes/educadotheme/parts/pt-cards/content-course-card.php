@@ -109,7 +109,7 @@ if ($item_id) {
 
                         </div>
 
-                        <div class="accordion-parts__title" style="color: #000000">Доступна покупка частинами від monobank</div>
+                        <div class="accordion-parts__title" style="color: #000000"><?php echo esc_html(educado_text('text_dd7864fda1b5')); ?></div>
                     </div>
                 </div>
             <?php endif; ?>
@@ -123,12 +123,12 @@ if ($item_id) {
             <form class="form accordion-form">
                 <input type="hidden" name="action" value="ed_callback">
                 <input type="hidden" name="url" value="<?php echo admin_url('admin-ajax.php'); ?>">
-                <?php wp_nonce_field('ed_callback'); ?>
+                <?php wp_nonce_field('ed_callback'); educado_form_locale_field(); ?>
                 <input type="hidden" name="title" value="<?= $add_title . ' - ' . $title; ?>">
 
                 <div class="form-row">
                     <input class="form-row__input required-phone" type="text" name="phone"
-                           placeholder="Введіть номер телефону">
+                           placeholder="<?php echo esc_attr(educado_text('text_782bd1b4e89a')); ?>">
                 </div>
 
                 <div class="form-row form-row--button">

@@ -52,7 +52,7 @@ $data = get_fields();
                     }
                     wp_reset_query();
                     ?>
-                    <li class="subitem-list__item-stat"><a class="scroll-lnk" href="#ed-home-clubs" data-lnk="#ed-home-clubs">Корпоративне навчання</a></li>
+                    <li class="subitem-list__item-stat"><a class="scroll-lnk" href="#ed-home-clubs" data-lnk="#ed-home-clubs"><?php echo esc_html(educado_text('text_bd78b51815e8')); ?></a></li>
                     <?php
                 }
                 ?>
@@ -73,10 +73,10 @@ $data = get_fields();
     <?php endif; ?>
     <?php if ($menu['tekst_teaches']) : ?>
         <li>
-            <a href="<?= esc_url(home_url('/blog/')); ?>">Блог</a>
+            <a href="<?= esc_url(home_url('/blog/')); ?>"><?php echo esc_html(educado_text('text_c31cdbd07e6c')); ?></a>
         </li>
     <?php endif; ?>
     <li>
-        <a href="<?= esc_url(home_url('/vakansiyi/')); ?>">Вакансії</a>
+        <a href="<?= esc_url(home_url('/vakansiyi/')); ?>"><?php echo esc_html(educado_text('text_0ee6a6cd2db5')); ?></a>
     </li>
 </ul>

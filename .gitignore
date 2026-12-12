@@ -1,4 +1,8 @@
 /.vscode/
+/.codex-attachments/
+/ssh.txt
+__pycache__/
+*.py[cod]
 
 /wp-config.php
 
@@ -101,6 +105,8 @@
 !/wp-content/themes/educadotheme/single-post.php
 !/wp-content/themes/educadotheme/inc/
 /wp-content/themes/educadotheme/inc/*
+!/wp-content/themes/educadotheme/inc/multilingual-currency.php
+!/wp-content/themes/educadotheme/inc/multilingual-seo.php
 !/wp-content/themes/educadotheme/inc/language-seo.php
 !/wp-content/themes/educadotheme/inc/blog-post.php
 !/wp-content/themes/educadotheme/parts/
@@ -129,3 +135,18 @@
 !/wp-content/mu-plugins/krasprod-market-images.php
 !/wp-content/mu-plugins/krasprod-search-filter-only-where-used.php
 !/wp-content/mu-plugins/krasprod-sf-chosen-defer.php
+
+# Multilingual implementation and localized SVG assets.
+!/wp-content/themes/educadotheme/inc/multilingual.php
+!/wp-content/themes/educadotheme/inc/i18n/
+!/wp-content/themes/educadotheme/inc/i18n/static-texts.json
+!/wp-content/themes/educadotheme/assets/css/multilingual.css
+!/wp-content/themes/educadotheme/assets/img/
+/wp-content/themes/educadotheme/assets/img/*
+!/wp-content/themes/educadotheme/assets/img/speak-ru.svg
+!/wp-content/themes/educadotheme/assets/img/speak-en.svg
+!/wp-content/mu-plugins/educado-qtranslate-compat.php
+!/wp-content/mu-plugins/educado-language-publication.php
+!/wp-content/mu-plugins/educado-publication/
+
+!/wp-content/themes/educadotheme/parts/content-mobile-call.php

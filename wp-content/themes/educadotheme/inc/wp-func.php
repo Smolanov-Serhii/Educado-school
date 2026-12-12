@@ -80,7 +80,7 @@ function ed_callback()
     $site_name = trim((string) get_option('blogname'));
     $subject = $site_name . ($type ? ': ' . $type : '');
 
-    $skip = ['title','action','url','_wpnonce','_wp_http_referer'];
+    $skip = ['title','action','url','_wpnonce','_wp_http_referer','site_locale'];
     $mes = '';
 
     foreach ((array) $_REQUEST as $key => $value) {
@@ -141,6 +141,7 @@ function ed_callback()
                 <title>' . esc_html($subject) . '</title>
             </head>
             <body>
+                ' . educado_lead_locale_html() . '
                 ' . $ip_html . '
                 ' . $country_html . '
                 ' . $utm_html . '
@@ -341,6 +342,7 @@ function educado_seo_hidden_post_types()
 
 function educado_seo_clean_text($value)
 {
+    $value = educado_language_value($value);
     if (is_array($value) || is_object($value)) {
         return '';
     }
@@ -592,17 +594,27 @@ add_action('template_redirect', function () {
 
 function educado_reviews_cache_key()
 {
-    return 'educado_reviews_items_v1';
+    $language = function_exists('educado_current_language') ? educado_current_language() : 'uk';
+    return 'educado_reviews_items_v2_' . $language;
 }
 
 function educado_reviews_flush_cache()
 {
-    delete_transient(educado_reviews_cache_key());
+    // ACF and post titles are already localized when the cached rows are built.
+    foreach (['uk', 'ru', 'en'] as $language) {
+        delete_transient('educado_reviews_items_v2_' . $language);
+    }
+    delete_transient('educado_reviews_items_v1');
 }
 
 add_action('save_post_reviews', 'educado_reviews_flush_cache');
 add_action('deleted_post', 'educado_reviews_flush_cache');
 add_action('trashed_post', 'educado_reviews_flush_cache');
+add_action('acf/save_post', function ($post_id) {
+    if (is_numeric($post_id) && get_post_type((int) $post_id) === 'reviews') {
+        educado_reviews_flush_cache();
+    }
+}, 20);
 
 function educado_reviews_items()
 {
@@ -618,7 +630,7 @@ function educado_reviews_items()
         'posts_per_page' => -1,
         'post_status' => 'publish',
         'meta_key' => 'data',
-        'orderby' => 'meta_value',
+        'orderby' => ['meta_value' => 'DESC', 'ID' => 'ASC'],
         'meta_type' => 'DATE',
         'order' => 'DESC',
         'no_found_rows' => true,
@@ -966,7 +978,7 @@ function educado_seo_offer_schema($price_value, $url)
     return [
         '@type' => 'Offer',
         'url' => $url,
-        'priceCurrency' => 'UAH',
+        'priceCurrency' => educado_price_currency(),
         'price' => $price,
         'availability' => 'https://schema.org/InStock',
     ];
@@ -1062,7 +1074,7 @@ function educado_seo_build_market_products_schema($fields, $page_url, $organizat
 function educado_seo_build_market_page_schema($post_id, $fields)
 {
     $page_url = get_permalink($post_id);
-    $organization_id = home_url('/#organization');
+    $organization_id = educado_current_language() === 'en' ? trailingslashit(get_option('home')) . '#organization' : home_url('/#organization');
     $name = educado_seo_clean_text($fields['zagolovok_v_gapku'] ?? '');
 
     if ($name === '') {
@@ -1127,7 +1139,7 @@ function educado_seo_build_language_page_schema($post_id)
     }
 
     $page_url = get_permalink($post_id);
-    $organization_id = home_url('/#organization');
+    $organization_id = educado_current_language() === 'en' ? trailingslashit(get_option('home')) . '#organization' : home_url('/#organization');
     $course_id = trailingslashit($page_url) . '#course';
     $name = educado_seo_clean_text($fields['section_1_zagolovok'] ?? '');
 
@@ -1164,7 +1176,7 @@ function educado_seo_build_language_page_schema($post_id)
         $course['offers'] = [
             '@type' => 'Offer',
             'url' => $page_url,
-            'priceCurrency' => 'UAH',
+            'priceCurrency' => educado_price_currency(),
             'price' => $prices[0],
             'availability' => 'https://schema.org/InStock',
         ];
@@ -1172,7 +1184,7 @@ function educado_seo_build_language_page_schema($post_id)
         $course['offers'] = [
             '@type' => 'AggregateOffer',
             'url' => $page_url,
-            'priceCurrency' => 'UAH',
+            'priceCurrency' => educado_price_currency(),
             'lowPrice' => min($prices),
             'highPrice' => max($prices),
             'offerCount' => count($prices),
