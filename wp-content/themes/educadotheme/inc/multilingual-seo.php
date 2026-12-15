@@ -20,6 +20,15 @@ add_filter('acf/format_value/name=data', function ($value, $post_id, $field) {
 }, 100, 3);
 
 add_filter('wpseo_schema_graph', function ($graph) {
+    // Schema reads indexable properties directly, before presentation filters.
+    if (is_singular()) {
+        foreach ($graph as &$page_node) {
+            if (!in_array('WebPage', (array) ($page_node['@type'] ?? []), true)) { continue; }
+            if (isset($page_node['name'])) { $page_node['name'] = apply_filters('wpseo_title', $page_node['name']); }
+            if (isset($page_node['description'])) { $page_node['description'] = apply_filters('wpseo_metadesc', $page_node['description']); }
+        }
+        unset($page_node);
+    }
     if (educado_current_language() !== 'en') { return $graph; }
     $root = trailingslashit(get_option('home'));
     $organization_id = $root . '#organization';

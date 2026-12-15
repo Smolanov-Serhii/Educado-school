@@ -1,5 +1,11 @@
 # Архітектура мультимовності
 
+## Виправлення Yoast 15.12.2026
+
+`inc/multilingual-seo.php` також локалізує name/description вузла WebPage у JSON-LD через ті самі SEO-фільтри: schema читає indexable напряму й сама не успадковує фільтри HTML-представлення. На звичайному production URL повторно підтверджено відсутність старого EN-опису, включно з JSON-LD, після інвалідації кешу.
+
+Мовний адаптер title/description/OG/Twitter тепер читає явні SEO-поля й для UK. Старий ранній return для української дозволяв одномовному EN indexable підміняти збережений переклад. Соціальні поля без власного значення використовують локалізований основний title/metadesc; якщо й основне поле порожнє, штатний UK fallback Yoast зберігається. Регресія: `scripts/verify-yoast-language-output.php`, без змін БД. На production для нового запису 1858, відсутнього у локальному знімку, title/metadesc були одночасно лише EN: додано UK/EN-маркери зі збереженням EN. Фінальний HTML звірено за звичайним URL після очищення LiteSpeed; UK title/description/OG українською, EN presenter зберігає попередні тексти. Архітектурний граф не є перевіркою актуальності production-контенту.
+
 Стан на 12 грудня 2026: мультимовність перенесена на production; EN доступна авторизованим для перевірки й глобально прихована від гостей. Поля початкового інвентарю перекладені; написи всередині деяких растрових обкладинок і семантичне SEO залишаються окремою роботою. Актуальні результати — [звіт релізу](../MULTILINGUAL-PRODUCTION-RELEASE-2026-12-12.md), [GitNexus](GITNEXUS.md), [правила редакторів](../instructions/README.md).
 
 ```mermaid
@@ -105,7 +111,7 @@ Read-only SSH export і локальний аудит охопили 659 зап�
 
 ## Мінімальна висота home hero — 12.12.2026
 
-За новою вказівкою користувача `.ed-home-banner` використовує min-height=max(0px,100dvh−фактична висота .ed-header), з fallback 100vh. src/js/pages/home.js вимірює header при ініціалізації, ResizeObserver та resize; promo вже входить у його висоту. Для legacy fixed/absolute header без promo додається окремий margin-top, для sticky — 0. Висота не фіксується: природний контент може збільшувати блок. SCSS-джерело і served multilingual.css синхронізовані, assets/js/main.min.js зібрано Webpack production. Перевірено локально: з promo 1920×1200 — 214+986=1200; без promo 1920×1600 — 160+1440=1600. Mobile EN без promo: header104, min740, природна висота1119; без горизонтального overflow. pokаz_aktivovano після локального тесту відновлено до 1. Зміна геометрії погоджена окремо й навмисно відрізняється від попередньої UK parity baseline.
+За новою вказівкою користувача `.ed-home-banner` використовує min-height=max(0px,100dvh−фактична висота .ed-header), з fallback 100vh. src/js/pages/home.js вимірює header при ініціалізації, ResizeObserver та resize; promo вже входить у його висоту. Для legacy fixed/absolute header без promo додається окремий margin-top, для sticky — 0. Висота не фіксується: природний контент може збільшувати блок. SCSS-джерело і served multilingual.css синхронізовані, assets/js/main.min.js зібрано Webpack production. Перевірено локально: з promo 1920×1200 — 214+986=1200; без promo 1920×1600 — 160+1440=1600. Mobile EN без promo: header104, min740, природна висота1119; без горизонтального overflow. pokaz_aktivovano після локального тесту відновлено до 1. Зміна геометрії погоджена окремо й навмисно відрізняється від попередньої UK parity baseline.
 # Publication admin refinement — 2026-12-12
 
 `educado-publication/admin.php` supplies ACF checkbox choices and a native post editor metabox. `admin.js` adds title/ID search, checked/unchecked filters, counts and edit links; `admin.css` handles bounded list scrolling and mobile rows. Both editors use the original approval option consumed by `educado_translation_page_ready`; no frontend policy or Ukrainian content changes. See [publication controls](../LANGUAGE-PUBLICATION.md).

@@ -211,8 +211,10 @@ foreach ([
     'wpseo_twitter_title' => 'twitter-title', 'wpseo_twitter_description' => 'twitter-description',
 ] as $hook => $meta_key) {
     add_filter($hook, function ($value) use ($meta_key) {
-        // Keep the original Ukrainian Yoast presenter/fallback behavior exactly.
-        if (educado_current_language() === 'uk') { return $value; }
+        // Indexables can retain EN after editing a translation. Explicit fields
+        // must use the current language; keep native UK fallbacks for empty fields.
+        $uk = educado_current_language() === 'uk';
+        if ($uk && !is_singular()) { return $value; }
         if (!is_singular()) { return educado_language_value($value); }
         $post = get_queried_object();
         $raw = get_post_meta($post->ID, '_yoast_wpseo_' . $meta_key, true);
@@ -222,6 +224,7 @@ foreach ([
         if (!$raw && in_array($meta_key, ['opengraph-description', 'twitter-description'], true)) {
             $raw = get_post_meta($post->ID, '_yoast_wpseo_metadesc', true);
         }
+        if ($uk && !$raw) { return $value; }
         if (!$raw) { return educado_language_value($value); }
         $raw = educado_language_value($raw);
         return function_exists('wpseo_replace_vars') ? wpseo_replace_vars($raw, $post) : $raw;
