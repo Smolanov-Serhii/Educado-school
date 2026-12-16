@@ -70,13 +70,19 @@ function educado_translation_page_ready($post_id, $language) {
         }
         return !preg_match('/[А-Яа-яІіЇїЄєҐґ]{2}/u', wp_strip_all_tags($value));
     };
-    foreach (['post_title', 'post_content', 'post_excerpt'] as $key) {
-        if (!$translated(get_post_field($key, $post_id, 'raw'))) { return false; }
+    // qTranslate's the_posts filter mutates cached WP_Post fields even for
+    // get_post_field(..., 'raw'). Read the stored language segments directly.
+    global $wpdb;
+    $source = $wpdb->get_row($wpdb->prepare(
+        "SELECT post_title, post_content, post_excerpt FROM {$wpdb->posts} WHERE ID = %d", $post_id
+    ), ARRAY_A);
+    if (!$source) { return false; }
+    foreach ($source as $value) {
+        if (!$translated($value)) { return false; }
     }
     if (function_exists('acf_get_field')) {
         // qTranslate filters get_post_meta into the current request language.
         // Read stored segments so readiness is identical on UK and EN requests.
-        global $wpdb;
         $metadata = [];
         foreach ($wpdb->get_results($wpdb->prepare("SELECT meta_key, meta_value FROM {$wpdb->postmeta} WHERE post_id = %d", $post_id)) as $row) {
             $metadata[$row->meta_key][] = $row->meta_value;

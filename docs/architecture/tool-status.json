@@ -1,7 +1,7 @@
 {
   "project": "D:\\OSPanel\\home\\educado-school.loc",
   "languages": {
-    "PHP": 7636,
+    "PHP": 7637,
     "HTML": 87,
     "Python": 4,
     "PowerShell": 1,
@@ -11,9 +11,9 @@
     "Shell": 4,
     "TypeScript": 1
   },
-  "files": 9458,
+  "files": 9459,
   "created": [],
   "inventory_truncated": false,
   "index": "passed",
-  "index_node": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1213-1200-0_26.1213.1200.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  "index_node": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1215-218-0_26.1215.218.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
 }
