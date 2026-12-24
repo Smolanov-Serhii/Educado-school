@@ -1,8 +1,6 @@
 {
   "hub": {
     "Перший екран": {
-      "hub_11_44": "[:uk]Хлібні крихти[:en]Breadcrumbs[:]",
-      "hub_11_127": "[:uk]Головна[:en]Home[:]",
       "hub_11_180": "[:uk]Тести[:en]Tests[:]",
       "hub_14_28": "[:uk]Тест займає близько {minutes} хвилин, а результат з'являється одразу: твій рівень, що він означає і з якого рівня почати навчання.[:en]Take a free test in about {minutes} minutes. You’ll get your result straight away, along with a description of your level and ideas for what to learn next.[:]",
       "hub_16_35": "[:uk]Безкоштовно[:en]Free[:]",
@@ -117,8 +115,6 @@
   },
   "test": {
     "Перший екран": {
-      "test_8_42": "[:uk]Хлібні крихти[:en]Breadcrumbs[:]",
-      "test_8_125": "[:uk]Головна[:en]Home[:]",
       "test_8_224": "[:uk]Тести[:en]Tests[:]",
       "test_11_49": "[:uk]Безкоштовно[:en]Free[:]",
       "test_11_104": "[:uk]Без реєстрації[:en]No registration[:]",

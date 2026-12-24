@@ -130,3 +130,5 @@ Forms submit to `ed_callback`. Read the AJAX URL via `getAttribute('action')` be
 3. Converted the two PHP groups into editable database groups using `scripts/install-test-groups.php` while the previous definitions were loaded. This one-time tool checks for key collisions. Do not rerun on converted sites. Backup `D:/Educado-backups/ed-groups-2412c` holds the database and previous field registration file. Verified all 194 keys, nested settings and unchanged production post and metadata hashes. Both admin lists showed the groups. All 20 production test pages and 22 local pages passed HTTP and content checks.
 
 For rollback, check for later edits and export current field groups first. Restore only affected theme files and corresponding definitions from the matching release. Avoid duplicate PHP and database registrations. Preserve live records and unrelated changes. Recheck the hub status, both locales, variable answer counts, scoring, links, metadata and UTM attribution.
+
+Breadcrumb cleanup used backup D:/Educado-backups/ed-crumb-2412. Verified 22 local pages, 20 production pages and the draft preview. Remaining ACF group settings matched across sites.

@@ -69,8 +69,10 @@ Per-record sidebar approval and central ACF checkbox list share the existing `op
 | Local | 1866 | 1867–1876 | 1878 | 2021 |
 | Production | 1867 (draft) | 1868–1877 | 1878 | 2021 |
 
-Resolve records by path and groups by key when moving between sites. The identical group IDs are incidental. The two `acf-field-group` records own 192 `acf-field` rows including tabs and nested fields. `group_ed_test_hub` targets the page template and `group_ed_test_test` targets the post type. The ordered relationship `ed_tests` uses `field_ed_tests`. Each test links to a course through `et_course_id`.
+Resolve records by path and groups by key when moving between sites. The identical group IDs are incidental. The two `acf-field-group` records own 188 `acf-field` rows including tabs and nested fields. `group_ed_test_hub` targets the page template and `group_ed_test_test` targets the post type. The ordered relationship `ed_tests` uses `field_ed_tests`. Each test links to a course through `et_course_id`.
 
 `et_blocks[]` holds the level, chapter, advice and questions. Each question has a category, optional passage, prompt and at least two distinct answers. Exactly one answer has the correct flag. The browser receives a zero-based answer index. The questions are shared across UI languages. The interface and recommendations use qTranslate-XT. Visitor answers stay in browser memory.
 
 `_ed_test_info`, `_ed_questions` and `_ed_results` are retained legacy data. The local converter `scripts/migrate-tests-acf.php` marks completed records with `_et_migrated`. Production was converted from its own records. No ongoing synchronization runs between sites.
+
+The two breadcrumb fields per group were removed. The hub now has 128 top-level fields and the test has 36. Old post values are ignored.

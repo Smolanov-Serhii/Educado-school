@@ -70,3 +70,5 @@ The production hub is a draft. Ten published tests have direct URLs under `/test
 `functions.php` loads `inc/tests.php` and `inc/test-fields.php`. WordPress stores both editable ACF groups. The theme registers the shared question field types, validates answers and reads content. A scoped query filter keeps qTranslate-XT from translating serialized ACF settings before ACF reads them. The interface follows the page locale. The course slug determines the exercise language, with the test slug as fallback and `und` for unknown languages. Yoast owns the title and description.
 
 The templates share `parts/test-config.php`, `parts/test-trial.php` and `parts/test-faq.php`. The config combines ACF data with defaults from `inc/tests-copy.json` and `inc/tests-defaults.json`. The browser runs the quiz in `tests.js`. Styles live in `tests.css` and `tests-menu.css`. See the [editor guide](../LANGUAGE-TESTS.md) and [deployment checks](IMPACT_MAP.md#production-tests-2026-12-24).
+
+Both templates use the translated front page title and the shared accessibility label from educado_text (text_18cadfa9ef47).

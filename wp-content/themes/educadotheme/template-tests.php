@@ -8,7 +8,7 @@ require __DIR__.'/parts/test-config.php';
   <section class="hero">
     <div class="wrap">
       <div class="hero-text">
-        <nav class="crumbs" aria-label="<?= $copy('hub_11_44') ?>"><a href="<?= esc_url(home_url("/")) ?>"><?= $copy('hub_11_127') ?></a><span>/</span><span><?= $copy('hub_11_180') ?></span></nav>
+        <nav class="crumbs" aria-label="<?= esc_attr(educado_text('text_18cadfa9ef47')) ?>"><a href="<?= esc_url(home_url("/")) ?>"><?= esc_html($home_title) ?></a><span>/</span><span><?= $copy('hub_11_180') ?></span></nav>
 <h1><?= wp_kses_post(preg_replace('/(\S+)$/u','<em>$1</em>',esc_html($heading))) ?></h1>
 <p class="hero-sub"><?= esc_html($intro) ?></p>
         <p class="lead"><?= $copy('hub_14_28') ?></p>

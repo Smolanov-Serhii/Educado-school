@@ -82,46 +82,6 @@
                 "append": ""
             },
             {
-                "key": "field_et_hub_et_hub_11_44",
-                "label": "Хлібні крихти",
-                "name": "et_hub_11_44",
-                "type": "text",
-                "instructions": "",
-                "required": false,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "[:uk]Хлібні крихти[:en]Breadcrumbs[:]",
-                "rows": 3,
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_et_hub_et_hub_11_127",
-                "label": "Головна",
-                "name": "et_hub_11_127",
-                "type": "text",
-                "instructions": "",
-                "required": false,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "[:uk]Головна[:en]Home[:]",
-                "rows": 3,
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
                 "key": "field_et_hub_et_hub_11_180",
                 "label": "Тести",
                 "name": "et_hub_11_180",
@@ -2957,46 +2917,6 @@
                 "rows": 3,
                 "max": "",
                 "step": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_et_test_et_test_8_42",
-                "label": "Хлібні крихти",
-                "name": "et_test_8_42",
-                "type": "text",
-                "instructions": "",
-                "required": false,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "[:uk]Хлібні крихти[:en]Breadcrumbs[:]",
-                "rows": 3,
-                "maxlength": "",
-                "placeholder": "",
-                "prepend": "",
-                "append": ""
-            },
-            {
-                "key": "field_et_test_et_test_8_125",
-                "label": "Головна",
-                "name": "et_test_8_125",
-                "type": "text",
-                "instructions": "",
-                "required": false,
-                "conditional_logic": false,
-                "wrapper": {
-                    "width": "",
-                    "class": "",
-                    "id": ""
-                },
-                "default_value": "[:uk]Головна[:en]Home[:]",
-                "rows": 3,
-                "maxlength": "",
                 "placeholder": "",
                 "prepend": "",
                 "append": ""
