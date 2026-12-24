@@ -1,5 +1,7 @@
 # Project architecture maps
 
+- [Language tests](../LANGUAGE-TESTS.md) — editor guide, scoring, lead attribution, local checks and manual transfer.
+
 - [Employee instructions](../instructions/README.md) — Ukrainian Word manual, admin links, editing and publication controls.
 
 - [Production multilingual release](../MULTILINGUAL-PRODUCTION-RELEASE-2026-12-12.md) — database backup, deployed scope, post-release parity and remaining image/publication work.

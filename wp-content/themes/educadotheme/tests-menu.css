@@ -1,0 +1,23 @@
+.ed-header .ed-header-menu > li.ed-tests-menu{position:relative}
+.ed-header .ed-header-menu .ed-test-links{
+    position:absolute;top:100%;left:0;z-index:10;
+    visibility:hidden;opacity:0;pointer-events:none;
+    padding:10px;width:365px;max-height:65vh;overflow-y:auto;
+    color:#161616;background:#fff;border:1px solid #ddd;border-radius:16px;
+    box-shadow:0 12px 30px #0002;transition:opacity .15s
+}
+.ed-header .ed-header-menu .ed-tests-menu:is(:hover,:focus-within) .ed-test-links{
+    visibility:visible;opacity:1;pointer-events:auto
+}
+.ed-header .ed-tests-menu .ed-test-links li{margin:0;padding:0;width:100%}
+.ed-header .ed-tests-menu .ed-test-links li a{
+    display:flex;align-items:center;gap:12px;width:100%;padding:9px 10px;
+    font:400 15px/1.35 Roboto,sans-serif;text-transform:none;text-align:left;
+    border-radius:9px;white-space:normal;color:inherit
+}
+.ed-tests-menu .ed-test-links b{font-weight:500;min-width:76px;color:#68681f}
+.ed-tests-menu .ed-test-links a:is(:hover,:focus-visible){background:#caca5026}
+.ed-menu .ed-tests-menu details{width:100%;text-align:center}
+.ed-menu .ed-tests-menu summary{cursor:pointer;list-style:inside disclosure-closed}
+.ed-menu .ed-tests-menu details[open] summary{list-style-type:disclosure-open}
+.ed-menu .ed-test-links{max-width:380px;margin:12px auto;padding:0}

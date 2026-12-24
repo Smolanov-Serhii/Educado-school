@@ -150,3 +150,10 @@ __pycache__/
 !/wp-content/mu-plugins/educado-publication/
 
 !/wp-content/themes/educadotheme/parts/content-mobile-call.php
+!/wp-content/themes/educadotheme/inc/tests.php
+!/wp-content/themes/educadotheme/parts/test-*.php
+!/wp-content/themes/educadotheme/template-tests.php
+!/wp-content/themes/educadotheme/single-ed_test.php
+!/wp-content/themes/educadotheme/tests.js
+!/wp-content/themes/educadotheme/tests.css
+!/wp-content/themes/educadotheme/tests-menu.css

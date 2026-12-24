@@ -60,6 +60,21 @@ $data = get_fields();
         </li>
     <?php endif; ?>
 
+    <?php if ($tests = ed_tests_list()): ?>
+        <li class="ed-tests-menu">
+            <?php if (!$class_html): ?><details><summary><?= ed_tests_text('Тести','Tests') ?></summary><?php endif; ?>
+            <?php if ($class_html): ?>
+            <a href="<?= esc_url(home_url('/tests/')) ?>"><?= ed_tests_text('Тести','Tests') ?></a>
+            <?php endif; ?>
+            <ul class="ed-test-links">
+                <?php if (!$class_html): ?><li><a href="<?= esc_url(home_url('/tests/')) ?>"><?= ed_tests_text('Усі тести','All tests') ?></a></li><?php endif; ?>
+                <?php foreach ($tests as $test): ?>
+                    <li><a href="<?= esc_url($test['url']) ?>"><b dir="auto"><?= esc_html($test['native']) ?></b><?= esc_html(ed_tests_en() ? $test['en'].' level test' : 'Тест на рівень '.$test['gen']) ?></a></li>
+                <?php endforeach; ?>
+            </ul>
+            <?php if (!$class_html): ?></details><?php endif; ?>
+        </li>
+    <?php endif; ?>
     <?php if ($menu['tekst_reviews']) : ?>
         <li>
             <a href="<?= esc_url(home_url('/#ed-testimonials')); ?>"><?= $menu['tekst_reviews']; ?></a>

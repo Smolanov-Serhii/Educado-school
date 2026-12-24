@@ -32,3 +32,4 @@ require_once get_template_directory() . '/inc/language-pricing.php';
 require_once get_template_directory() . '/inc/market.php';
 require_once get_template_directory() . '/inc/blog-post.php';
 
+require_once get_template_directory() . '/inc/tests.php';

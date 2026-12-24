@@ -1,0 +1,2933 @@
+[
+  {
+    "slug": "anhliyska",
+    "en": "English",
+    "code": "EN",
+    "iso": "en",
+    "gen": "англійської",
+    "ins": "англійською",
+    "city": "до Лондона",
+    "name": "Англійська",
+    "levels": "A1–C1",
+    "course": "Курси англійської мови",
+    "questions": [
+      [
+        "g",
+        "Hi! My name ___ Kado.",
+        [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado and his friend Lime ___ from Mexico.",
+        [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        2
+      ],
+      [
+        "v",
+        "Kado is hungry. He wants to ___ a sandwich.",
+        [
+          "drink",
+          "eat",
+          "sleep",
+          "read"
+        ],
+        1
+      ],
+      [
+        "g",
+        "___ you like pizza, Kado?",
+        [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado has breakfast in the ___.",
+        [
+          "morning",
+          "night",
+          "evening",
+          "afternoon"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Yesterday Kado ___ to the farmers' market.",
+        [
+          "go",
+          "goes",
+          "went",
+          "has gone"
+        ],
+        2
+      ],
+      [
+        "g",
+        "Kado is ___ than a cherry.",
+        [
+          "big",
+          "bigger",
+          "biggest",
+          "more big"
+        ],
+        1
+      ],
+      [
+        "v",
+        "It's raining. Kado takes his ___.",
+        [
+          "umbrella",
+          "sunglasses",
+          "swimsuit",
+          "fan"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Look! Kado ___ on the beach right now.",
+        [
+          "dance",
+          "dances",
+          "is dancing",
+          "danced"
+        ],
+        2
+      ],
+      [
+        "r",
+        "When can you NOT visit Kado's café?",
+        [
+          "On Monday at 9 am",
+          "On Saturday at 11 am",
+          "On Sunday at noon",
+          "On Friday at 8 am"
+        ],
+        2,
+        "Kado's café opens at 8 am from Monday to Friday. On Saturdays it opens at 10 am. On Sundays it is closed."
+      ],
+      [
+        "g",
+        "If Kado ___ enough money, he will travel to Japan.",
+        [
+          "saves",
+          "will save",
+          "saved",
+          "would save"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado has lived in London ___ 2019.",
+        [
+          "for",
+          "since",
+          "from",
+          "during"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado can't ___ the noise from the party next door. He wants to sleep!",
+        [
+          "put up with",
+          "put off",
+          "get over",
+          "look after"
+        ],
+        0
+      ],
+      [
+        "g",
+        "The soup ___ by Kado's grandmother every Sunday.",
+        [
+          "makes",
+          "is made",
+          "made",
+          "is making"
+        ],
+        1
+      ],
+      [
+        "r",
+        "Why did Kado start training early?",
+        [
+          "He was already a fast runner",
+          "He needed time to build up distance",
+          "The race was cancelled",
+          "His coach told him to stop"
+        ],
+        1,
+        "Kado wanted to run a marathon, but he had never run more than five kilometres. So he started training three months before the race, running a little further every week."
+      ],
+      [
+        "g",
+        "By the time Kado arrived at the party, all the snacks ___.",
+        [
+          "were eating",
+          "had been eaten",
+          "have been eaten",
+          "had eaten"
+        ],
+        1
+      ],
+      [
+        "g",
+        "Kado wishes he ___ so much chocolate yesterday.",
+        [
+          "didn't eat",
+          "hadn't eaten",
+          "wouldn't eat",
+          "hasn't eaten"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado always ___ his promises, so you can trust him.",
+        [
+          "keeps",
+          "holds",
+          "makes",
+          "does"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Not only ___ the race, but he also broke the record.",
+        [
+          "Kado won",
+          "did Kado win",
+          "Kado did win",
+          "won Kado"
+        ],
+        1
+      ],
+      [
+        "r",
+        "Why did Kado close his restaurant?",
+        [
+          "It received bad reviews",
+          "He wanted more time for other things",
+          "He stopped liking cooking",
+          "It was too expensive to run"
+        ],
+        1,
+        "Although Kado's restaurant received excellent reviews, he decided to close it after two years. 'I loved cooking,' he explained, 'but I missed having time to travel and meet new people.'"
+      ],
+      [
+        "g",
+        "Had Kado known about the storm, he ___ the trip.",
+        [
+          "would postpone",
+          "would have postponed",
+          "had postponed",
+          "will have postponed"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado's speech was so moving that it ___ the audience to tears.",
+        [
+          "reduced",
+          "made",
+          "took",
+          "got"
+        ],
+        0
+      ],
+      [
+        "v",
+        "After months of hesitation, Kado finally ___ the plunge and opened his own café.",
+        [
+          "took",
+          "made",
+          "jumped",
+          "did"
+        ],
+        0
+      ],
+      [
+        "g",
+        "It's high time Kado ___ a holiday. He's been working non-stop.",
+        [
+          "takes",
+          "took",
+          "will take",
+          "has taken"
+        ],
+        1
+      ],
+      [
+        "r",
+        "What does the text suggest about the rivals?",
+        [
+          "They openly criticised Kado",
+          "They were imitating his idea",
+          "They stopped selling ice cream",
+          "They bought Kado's company"
+        ],
+        1,
+        "Critics initially dismissed Kado's mango ice cream as a gimmick. Yet within a year, sales had tripled, and several rivals were quietly developing their own versions."
+      ]
+    ]
+  },
+  {
+    "slug": "nimetska",
+    "en": "German",
+    "code": "DE",
+    "iso": "de",
+    "gen": "німецької",
+    "ins": "німецькою",
+    "city": "до Берліна",
+    "name": "Німецька",
+    "levels": "A1–C1",
+    "course": "Курси німецької мови",
+    "questions": [
+      [
+        "g",
+        "Hallo! Ich ___ Kado.",
+        [
+          "bin",
+          "bist",
+          "ist",
+          "sind"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado und Lime ___ Freunde.",
+        [
+          "ist",
+          "bin",
+          "sind",
+          "seid"
+        ],
+        2
+      ],
+      [
+        "v",
+        "Kado trinkt am Morgen eine Tasse ___.",
+        [
+          "Kaffee",
+          "Brot",
+          "Käse",
+          "Apfel"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Das ist ___ Avocado. Sie heißt Kado.",
+        [
+          "ein",
+          "eine",
+          "einen",
+          "einem"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado hat Hunger. Er geht in die ___.",
+        [
+          "Bäckerei",
+          "Bibliothek",
+          "Apotheke",
+          "Bank"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Gestern ___ Kado ins Kino gegangen.",
+        [
+          "hat",
+          "ist",
+          "war",
+          "wird"
+        ],
+        1
+      ],
+      [
+        "g",
+        "Kado gibt ___ Freund ein Geschenk.",
+        [
+          "sein",
+          "seinen",
+          "seinem",
+          "seiner"
+        ],
+        2
+      ],
+      [
+        "v",
+        "Es ist kalt. Kado zieht eine ___ an.",
+        [
+          "Jacke",
+          "Sonnenbrille",
+          "Badehose",
+          "Sandale"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado ist ___ als Lime.",
+        [
+          "groß",
+          "größer",
+          "am größten",
+          "größte"
+        ],
+        1
+      ],
+      [
+        "r",
+        "Wann kann man NICHT ins Café gehen?",
+        [
+          "Am Montag um 9 Uhr",
+          "Am Samstag um 11 Uhr",
+          "Am Sonntag um 12 Uhr",
+          "Am Freitag um 17 Uhr"
+        ],
+        2,
+        "Kados Café ist von Montag bis Freitag von 8 bis 18 Uhr geöffnet. Am Samstag öffnet es um 10 Uhr. Am Sonntag ist es geschlossen."
+      ],
+      [
+        "g",
+        "Kado bleibt zu Hause, ___ er krank ist.",
+        [
+          "weil",
+          "denn",
+          "aber",
+          "deshalb"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Wenn Kado reich ___, würde er nach Japan reisen.",
+        [
+          "ist",
+          "wäre",
+          "war",
+          "sein"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado interessiert sich ___ Musik.",
+        [
+          "für",
+          "an",
+          "auf",
+          "über"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Das ist der Freund, ___ Kado gestern getroffen hat.",
+        [
+          "der",
+          "den",
+          "dem",
+          "dessen"
+        ],
+        1
+      ],
+      [
+        "r",
+        "Warum hat Kado früh mit dem Training begonnen?",
+        [
+          "Er war schon sehr schnell",
+          "Er brauchte Zeit, um längere Strecken zu schaffen",
+          "Das Rennen wurde abgesagt",
+          "Sein Trainer war krank"
+        ],
+        1,
+        "Kado wollte einen Marathon laufen, aber er war noch nie mehr als fünf Kilometer gelaufen. Deshalb begann er drei Monate vor dem Rennen zu trainieren."
+      ],
+      [
+        "g",
+        "Jeden Sonntag ___ der Kuchen von Kados Oma gebacken.",
+        [
+          "wird",
+          "ist",
+          "hat",
+          "habe"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado tut so, als ___ er alles.",
+        [
+          "weiß",
+          "wüsste",
+          "gewusst hat",
+          "wissen"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado muss heute eine wichtige Entscheidung ___.",
+        [
+          "treffen",
+          "machen",
+          "tun",
+          "nehmen"
+        ],
+        0
+      ],
+      [
+        "g",
+        "___ des schlechten Wetters ging Kado spazieren.",
+        [
+          "Trotz",
+          "Obwohl",
+          "Wegen",
+          "Weil"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Warum hat Kado das Restaurant geschlossen?",
+        [
+          "Die Kritiken waren schlecht",
+          "Er wollte mehr Zeit zum Reisen",
+          "Er kocht nicht mehr gern",
+          "Das Restaurant war zu klein"
+        ],
+        1,
+        "Obwohl Kados Restaurant hervorragende Kritiken bekam, schloss er es nach zwei Jahren. „Ich koche gern“, sagte er, „aber mir fehlte die Zeit zum Reisen.“"
+      ],
+      [
+        "g",
+        "Hätte Kado von dem Sturm gewusst, ___ er die Reise verschoben.",
+        [
+          "hätte",
+          "würde",
+          "wäre",
+          "hat"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado hat sich mit seiner Idee endlich ___.",
+        [
+          "durchgesetzt",
+          "ausgesetzt",
+          "eingesetzt",
+          "umgesetzt"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Nach langem Zögern hat Kado den Sprung ins kalte ___ gewagt und ein Café eröffnet.",
+        [
+          "Wasser",
+          "Meer",
+          "Eis",
+          "Bad"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Die von Kado ___ Rezepte sind sehr beliebt.",
+        [
+          "entwickelten",
+          "entwickelnden",
+          "entwickelt",
+          "zu entwickeln"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Was sagt der Text über die Konkurrenten?",
+        [
+          "Sie kritisierten Kado öffentlich",
+          "Sie ahmten seine Idee nach",
+          "Sie verkauften kein Eis mehr",
+          "Sie kauften Kados Firma"
+        ],
+        1,
+        "Kritiker hielten Kados Mango-Eis zunächst für einen Werbegag. Doch innerhalb eines Jahres verdreifachte sich der Umsatz, und mehrere Konkurrenten entwickelten still und leise eigene Versionen."
+      ]
+    ]
+  },
+  {
+    "slug": "polska",
+    "en": "Polish",
+    "code": "PL",
+    "iso": "pl",
+    "gen": "польської",
+    "ins": "польською",
+    "city": "до Кракова",
+    "name": "Польська",
+    "levels": "A1–C1",
+    "course": "Курси польської мови",
+    "questions": [
+      [
+        "g",
+        "Cześć! Ja ___ Kado.",
+        [
+          "jestem",
+          "jesteś",
+          "jest",
+          "są"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado i Lime ___ przyjaciółmi.",
+        [
+          "jest",
+          "są",
+          "jesteśmy",
+          "jestem"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Rano Kado pije ___.",
+        [
+          "kawę",
+          "chleb",
+          "ser",
+          "jabłko"
+        ],
+        0
+      ],
+      [
+        "g",
+        "To jest ___ awokado.",
+        [
+          "mój",
+          "moja",
+          "moje",
+          "moi"
+        ],
+        2
+      ],
+      [
+        "v",
+        "Kado jest głodny. Idzie do ___.",
+        [
+          "piekarni",
+          "apteki",
+          "banku",
+          "biblioteki"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Wczoraj Kado ___ do kina.",
+        [
+          "idzie",
+          "poszedł",
+          "pójdzie",
+          "chodzi"
+        ],
+        1
+      ],
+      [
+        "g",
+        "Kado jest ___ niż Lime.",
+        [
+          "duży",
+          "większy",
+          "największy",
+          "bardziej duży"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Pada deszcz. Kado bierze ___.",
+        [
+          "parasol",
+          "okulary przeciwsłoneczne",
+          "kostium kąpielowy",
+          "wachlarz"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado lubi rozmawiać z ___.",
+        [
+          "przyjaciółmi",
+          "przyjaciele",
+          "przyjaciół",
+          "przyjaciołom"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Kiedy NIE można przyjść do kawiarni?",
+        [
+          "W poniedziałek o 9:00",
+          "W sobotę o 11:00",
+          "W niedzielę o 12:00",
+          "W piątek o 17:00"
+        ],
+        2,
+        "Kawiarnia Kado jest otwarta od poniedziałku do piątku od 8:00 do 18:00. W sobotę otwiera się o 10:00. W niedzielę jest zamknięta."
+      ],
+      [
+        "g",
+        "Kado mówi: «Gdybym miał więcej czasu, ___ do Japonii».",
+        [
+          "pojadę",
+          "pojechałbym",
+          "jadę",
+          "pojechałem"
+        ],
+        1
+      ],
+      [
+        "g",
+        "Kado mieszka w Krakowie ___ trzech lat.",
+        [
+          "od",
+          "przez",
+          "za",
+          "po"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado nie może ___ hałasu za ścianą. Chce spać!",
+        [
+          "znieść",
+          "zanieść",
+          "wynieść",
+          "przynieść"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Ta zupa została ___ przez babcię Kado.",
+        [
+          "ugotowana",
+          "ugotował",
+          "gotuje",
+          "ugotowany"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Dlaczego Kado zaczął trenować wcześnie?",
+        [
+          "Był już bardzo szybki",
+          "Potrzebował czasu, żeby wydłużyć dystans",
+          "Bieg odwołano",
+          "Trener kazał mu przestać"
+        ],
+        1,
+        "Kado chciał przebiec maraton, ale nigdy nie biegał więcej niż pięć kilometrów. Dlatego zaczął trenować trzy miesiące przed biegiem."
+      ],
+      [
+        "g",
+        "Kiedy Kado przyszedł na imprezę, wszystkie przekąski ___ zjedzone.",
+        [
+          "były już",
+          "są już",
+          "będą",
+          "będą już"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado żałuje, że wczoraj ___ tyle czekolady.",
+        [
+          "zjadł",
+          "zjada",
+          "zje",
+          "zjadłby"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado zawsze ___ słowa, więc można mu ufać.",
+        [
+          "dotrzymuje",
+          "trzyma",
+          "robi",
+          "daje"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Mimo ___ pogody Kado poszedł na spacer.",
+        [
+          "złej",
+          "zła",
+          "złą",
+          "złe"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Dlaczego Kado zamknął restaurację?",
+        [
+          "Miała złe recenzje",
+          "Chciał mieć więcej czasu na podróże",
+          "Przestał lubić gotować",
+          "Była za mała"
+        ],
+        1,
+        "Choć restauracja Kado miała świetne recenzje, zamknął ją po dwóch latach. «Kocham gotować, wyjaśnił, ale brakowało mi czasu na podróże»."
+      ],
+      [
+        "g",
+        "Gdyby Kado wiedział o burzy, ___ podróż.",
+        [
+          "przełożyłby",
+          "przełoży",
+          "przełożył",
+          "przekłada"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Po długim wahaniu Kado wreszcie ___ się na otwarcie kawiarni.",
+        [
+          "zdecydował",
+          "uparł",
+          "wybrał",
+          "postanowił"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Zrobienie pizzy to dla Kado bułka z ___.",
+        [
+          "masłem",
+          "serem",
+          "dżemem",
+          "miodem"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado, ___ przepisy są znane na całym świecie, rzadko udziela wywiadów.",
+        [
+          "którego",
+          "który",
+          "którym",
+          "którzy"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Co tekst sugeruje o konkurentach?",
+        [
+          "Otwarcie krytykowali Kado",
+          "Naśladowali jego pomysł",
+          "Przestali sprzedawać lody",
+          "Kupili firmę Kado"
+        ],
+        1,
+        "Krytycy początkowo uznali lody mango za chwyt reklamowy. Jednak w ciągu roku sprzedaż wzrosła trzykrotnie, a kilku konkurentów po cichu opracowywało własne wersje."
+      ]
+    ]
+  },
+  {
+    "slug": "ispanska",
+    "en": "Spanish",
+    "code": "ES",
+    "iso": "es",
+    "gen": "іспанської",
+    "ins": "іспанською",
+    "city": "до Мадрида",
+    "name": "Іспанська",
+    "levels": "A1–C1",
+    "course": "Курси іспанської мови",
+    "questions": [
+      [
+        "g",
+        "¡Hola! Me ___ Kado.",
+        [
+          "llamo",
+          "llama",
+          "llamas",
+          "llaman"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado y Lime ___ amigos.",
+        [
+          "es",
+          "son",
+          "está",
+          "están"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Por la mañana Kado bebe un ___.",
+        [
+          "café",
+          "pan",
+          "queso",
+          "plato"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado ___ en la cocina.",
+        [
+          "está",
+          "es",
+          "hay",
+          "son"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado tiene hambre. Va al ___.",
+        [
+          "restaurante",
+          "banco",
+          "hospital",
+          "gimnasio"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Ayer Kado ___ al mercado.",
+        [
+          "va",
+          "fue",
+          "irá",
+          "ha ido"
+        ],
+        1
+      ],
+      [
+        "g",
+        "Kado es más grande ___ Lime.",
+        [
+          "que",
+          "de",
+          "como",
+          "a"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Llueve. Kado lleva un ___.",
+        [
+          "paraguas",
+          "bañador",
+          "abanico",
+          "ventilador"
+        ],
+        0
+      ],
+      [
+        "g",
+        "A Kado le ___ los tacos.",
+        [
+          "gusta",
+          "gustan",
+          "gusto",
+          "gustas"
+        ],
+        1
+      ],
+      [
+        "r",
+        "¿Cuándo NO se puede ir a la cafetería?",
+        [
+          "El lunes a las 9:00",
+          "El sábado a las 11:00",
+          "El domingo a las 12:00",
+          "El viernes a las 17:00"
+        ],
+        2,
+        "La cafetería de Kado abre de lunes a viernes de 8:00 a 18:00. Los sábados abre a las 10:00. Los domingos está cerrada."
+      ],
+      [
+        "g",
+        "Si Kado ___ dinero, viajará a Japón.",
+        [
+          "ahorra",
+          "ahorrará",
+          "ahorrara",
+          "ahorraría"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado vive en Madrid ___ 2019.",
+        [
+          "desde",
+          "hace",
+          "durante",
+          "por"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Espero que Kado ___ a mi fiesta.",
+        [
+          "viene",
+          "venga",
+          "vendrá",
+          "viniera"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado no ___ el ruido de la fiesta de al lado. ¡Quiere dormir!",
+        [
+          "soporta",
+          "apoya",
+          "sostiene",
+          "mantiene"
+        ],
+        0
+      ],
+      [
+        "r",
+        "¿Por qué empezó Kado a entrenar pronto?",
+        [
+          "Ya era muy rápido",
+          "Necesitaba tiempo para aumentar la distancia",
+          "La carrera se canceló",
+          "Su entrenador estaba enfermo"
+        ],
+        1,
+        "Kado quería correr una maratón, pero nunca había corrido más de cinco kilómetros. Por eso empezó a entrenar tres meses antes de la carrera."
+      ],
+      [
+        "g",
+        "Cuando Kado llegó a la fiesta, ya se ___ todos los aperitivos.",
+        [
+          "habían comido",
+          "han comido",
+          "comerán",
+          "comían"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado habla como si lo ___ todo.",
+        [
+          "sabe",
+          "supiera",
+          "sabría",
+          "sepa"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado siempre ___ sus promesas.",
+        [
+          "cumple",
+          "hace",
+          "guarda",
+          "tiene"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Aunque ___ mal tiempo mañana, Kado irá a la playa.",
+        [
+          "hace",
+          "haga",
+          "hará",
+          "hiciera"
+        ],
+        1
+      ],
+      [
+        "r",
+        "¿Por qué cerró Kado su restaurante?",
+        [
+          "Tenía malas críticas",
+          "Quería tiempo para viajar",
+          "Ya no le gustaba cocinar",
+          "Era demasiado pequeño"
+        ],
+        1,
+        "Aunque el restaurante de Kado tenía críticas excelentes, lo cerró después de dos años. «Me encanta cocinar, explicó, pero echaba de menos viajar»."
+      ],
+      [
+        "g",
+        "Si Kado hubiera sabido lo de la tormenta, ___ el viaje.",
+        [
+          "habría aplazado",
+          "aplazaría",
+          "había aplazado",
+          "aplazará"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Después de mucho dudar, Kado se ___ a abrir su propia cafetería.",
+        [
+          "lanzó",
+          "tiró",
+          "dio",
+          "puso"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Para Kado, preparar tacos es pan ___.",
+        [
+          "comido",
+          "cocido",
+          "tostado",
+          "duro"
+        ],
+        0
+      ],
+      [
+        "g",
+        "No creo que Kado ___ el concurso.",
+        [
+          "haya ganado",
+          "ha ganado",
+          "ganó",
+          "había ganado"
+        ],
+        0
+      ],
+      [
+        "r",
+        "¿Qué sugiere el texto sobre los competidores?",
+        [
+          "Criticaban a Kado abiertamente",
+          "Imitaban su idea",
+          "Dejaron de vender helado",
+          "Compraron la empresa de Kado"
+        ],
+        1,
+        "Al principio, los críticos consideraron el helado de mango de Kado un simple truco publicitario. Sin embargo, en un año las ventas se triplicaron y varios competidores desarrollaban discretamente sus propias versiones."
+      ]
+    ]
+  },
+  {
+    "slug": "frantsuzka",
+    "en": "French",
+    "code": "FR",
+    "iso": "fr",
+    "gen": "французької",
+    "ins": "французькою",
+    "city": "до Парижа",
+    "name": "Французька",
+    "levels": "A1–C1",
+    "course": "Курси французької мови",
+    "questions": [
+      [
+        "g",
+        "Bonjour ! Je ___ Kado.",
+        [
+          "suis",
+          "es",
+          "est",
+          "sont"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado et Lime ___ amis.",
+        [
+          "est",
+          "sont",
+          "êtes",
+          "sommes"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Le matin, Kado boit un ___.",
+        [
+          "café",
+          "pain",
+          "fromage",
+          "gâteau"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado aime ___ croissants.",
+        [
+          "les",
+          "le",
+          "la",
+          "l'"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado a faim. Il va à la ___.",
+        [
+          "boulangerie",
+          "pharmacie",
+          "banque",
+          "poste"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Hier, Kado ___ allé au marché.",
+        [
+          "est",
+          "a",
+          "était",
+          "va"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado est plus grand ___ Lime.",
+        [
+          "que",
+          "de",
+          "comme",
+          "à"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Il pleut. Kado prend son ___.",
+        [
+          "parapluie",
+          "maillot de bain",
+          "éventail",
+          "ventilateur"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Demain, Kado ___ à Lyon.",
+        [
+          "ira",
+          "est allé",
+          "allait",
+          "va allé"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Quand ne peut-on PAS aller au café ?",
+        [
+          "Lundi à 9 h",
+          "Samedi à 11 h",
+          "Dimanche à midi",
+          "Vendredi à 17 h"
+        ],
+        2,
+        "Le café de Kado est ouvert du lundi au vendredi de 8 h à 18 h. Le samedi, il ouvre à 10 h. Le dimanche, il est fermé."
+      ],
+      [
+        "g",
+        "Si Kado ___ de l'argent, il voyagera au Japon.",
+        [
+          "économise",
+          "économisera",
+          "économisait",
+          "économiserait"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado habite à Paris ___ 2019.",
+        [
+          "depuis",
+          "pendant",
+          "il y a",
+          "pour"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Il faut que Kado ___ ses devoirs.",
+        [
+          "fait",
+          "fasse",
+          "fera",
+          "faisait"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado ne ___ pas le bruit de la fête d'à côté. Il veut dormir !",
+        [
+          "supporte",
+          "porte",
+          "soutient",
+          "tient"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Pourquoi Kado a-t-il commencé à s'entraîner tôt ?",
+        [
+          "Il était déjà très rapide",
+          "Il avait besoin de temps pour augmenter la distance",
+          "La course était annulée",
+          "Son entraîneur était malade"
+        ],
+        1,
+        "Kado voulait courir un marathon, mais il n'avait jamais couru plus de cinq kilomètres. Alors, il a commencé à s'entraîner trois mois avant la course."
+      ],
+      [
+        "g",
+        "Quand Kado est arrivé à la fête, tous les amuse-bouches ___ mangés.",
+        [
+          "avaient été",
+          "ont mangé",
+          "étaient en",
+          "seront"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Bien que Kado ___ fatigué, il continue à cuisiner.",
+        [
+          "est",
+          "soit",
+          "sera",
+          "était"
+        ],
+        1
+      ],
+      [
+        "v",
+        "Kado tient toujours ses ___.",
+        [
+          "promesses",
+          "paroles",
+          "mots",
+          "idées"
+        ],
+        0
+      ],
+      [
+        "g",
+        "C'est le livre ___ Kado m'a parlé.",
+        [
+          "dont",
+          "que",
+          "qui",
+          "où"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Pourquoi Kado a-t-il fermé son restaurant ?",
+        [
+          "Les critiques étaient mauvaises",
+          "Il voulait du temps pour voyager",
+          "Il n'aimait plus cuisiner",
+          "Le restaurant était trop petit"
+        ],
+        1,
+        "Bien que le restaurant de Kado ait reçu d'excellentes critiques, il l'a fermé au bout de deux ans. « J'adore cuisiner, a-t-il expliqué, mais les voyages me manquaient. »"
+      ],
+      [
+        "g",
+        "Si Kado avait su pour la tempête, il ___ le voyage.",
+        [
+          "aurait reporté",
+          "reporterait",
+          "avait reporté",
+          "reportera"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Après de longues hésitations, Kado s'est enfin ___ à l'eau et a ouvert son café.",
+        [
+          "jeté",
+          "mis",
+          "posé",
+          "tenu"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Pour Kado, faire des crêpes, c'est du ___.",
+        [
+          "gâteau",
+          "pain",
+          "beurre",
+          "fromage"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Je doute que Kado ___ le concours.",
+        [
+          "ait gagné",
+          "a gagné",
+          "gagnera",
+          "avait gagné"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Que suggère le texte à propos des concurrents ?",
+        [
+          "Ils critiquaient Kado ouvertement",
+          "Ils imitaient son idée",
+          "Ils ont arrêté de vendre de la glace",
+          "Ils ont racheté l'entreprise de Kado"
+        ],
+        1,
+        "Les critiques ont d'abord considéré la glace à la mangue de Kado comme un simple coup marketing. Pourtant, en un an, les ventes ont triplé et plusieurs concurrents développaient discrètement leurs propres versions."
+      ]
+    ]
+  },
+  {
+    "slug": "italiyska",
+    "en": "Italian",
+    "code": "IT",
+    "iso": "it",
+    "gen": "італійської",
+    "ins": "італійською",
+    "city": "до Рима",
+    "name": "Італійська",
+    "levels": "A1–C1",
+    "course": "Курси італійської мови",
+    "questions": [
+      [
+        "g",
+        "Ciao! Io ___ Kado.",
+        [
+          "sono",
+          "sei",
+          "è",
+          "siamo"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado e Lime ___ amici.",
+        [
+          "è",
+          "sono",
+          "siete",
+          "siamo"
+        ],
+        1
+      ],
+      [
+        "v",
+        "La mattina Kado beve un ___.",
+        [
+          "caffè",
+          "pane",
+          "formaggio",
+          "piatto"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado mangia ___ pizza.",
+        [
+          "la",
+          "il",
+          "lo",
+          "i"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado ha fame. Va in ___.",
+        [
+          "pizzeria",
+          "farmacia",
+          "banca",
+          "posta"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Ieri Kado ___ andato al mercato.",
+        [
+          "è",
+          "ha",
+          "era",
+          "va"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado è più grande ___ Lime.",
+        [
+          "di",
+          "che",
+          "come",
+          "a"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Piove. Kado prende l'___.",
+        [
+          "ombrello",
+          "costume",
+          "ventaglio",
+          "asciugamano"
+        ],
+        0
+      ],
+      [
+        "g",
+        "A Kado ___ gli spaghetti.",
+        [
+          "piace",
+          "piacciono",
+          "piaci",
+          "piacere"
+        ],
+        1
+      ],
+      [
+        "r",
+        "Quando NON si può andare al bar?",
+        [
+          "Lunedì alle 9",
+          "Sabato alle 11",
+          "Domenica a mezzogiorno",
+          "Venerdì alle 17"
+        ],
+        2,
+        "Il bar di Kado è aperto dal lunedì al venerdì dalle 8 alle 18. Il sabato apre alle 10. La domenica è chiuso."
+      ],
+      [
+        "g",
+        "Se Kado avesse più tempo, ___ in Giappone.",
+        [
+          "andrebbe",
+          "andrà",
+          "va",
+          "andava"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Kado vive a Roma ___ 2019.",
+        [
+          "dal",
+          "da",
+          "per",
+          "fra"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Bisogna che Kado ___ i compiti.",
+        [
+          "faccia",
+          "fa",
+          "farà",
+          "facesse"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado non ___ il rumore della festa accanto. Vuole dormire!",
+        [
+          "sopporta",
+          "porta",
+          "sostiene",
+          "tiene"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Perché Kado ha iniziato ad allenarsi presto?",
+        [
+          "Era già molto veloce",
+          "Aveva bisogno di tempo per aumentare la distanza",
+          "La gara è stata annullata",
+          "Il suo allenatore era malato"
+        ],
+        1,
+        "Kado voleva correre una maratona, ma non aveva mai corso più di cinque chilometri. Così ha iniziato ad allenarsi tre mesi prima della gara."
+      ],
+      [
+        "g",
+        "Quando Kado è arrivato alla festa, tutti gli stuzzichini ___ mangiati.",
+        [
+          "erano già stati",
+          "sono stati",
+          "saranno",
+          "sarebbero"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Benché Kado ___ stanco, continua a cucinare.",
+        [
+          "sia",
+          "è",
+          "sarà",
+          "era"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado mantiene sempre le sue ___.",
+        [
+          "promesse",
+          "parole",
+          "idee",
+          "voci"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Questo è il libro di ___ Kado mi ha parlato.",
+        [
+          "cui",
+          "che",
+          "quale",
+          "chi"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Perché Kado ha chiuso il ristorante?",
+        [
+          "Aveva recensioni negative",
+          "Voleva tempo per viaggiare",
+          "Non gli piaceva più cucinare",
+          "Era troppo piccolo"
+        ],
+        1,
+        "Anche se il ristorante di Kado aveva ottime recensioni, l'ha chiuso dopo due anni. «Adoro cucinare», ha spiegato, «ma mi mancava viaggiare»."
+      ],
+      [
+        "g",
+        "Se Kado avesse saputo della tempesta, ___ il viaggio.",
+        [
+          "avrebbe rimandato",
+          "rimanderebbe",
+          "aveva rimandato",
+          "rimanderà"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Con un solo viaggio Kado ha preso due piccioni con una ___.",
+        [
+          "fava",
+          "noce",
+          "mano",
+          "volta"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Kado è al settimo ___: ha vinto il concorso!",
+        [
+          "cielo",
+          "piano",
+          "mondo",
+          "sole"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Non credo che Kado ___ il concorso.",
+        [
+          "abbia vinto",
+          "ha vinto",
+          "vinse",
+          "aveva vinto"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Che cosa suggerisce il testo sui concorrenti?",
+        [
+          "Criticavano apertamente Kado",
+          "Imitavano la sua idea",
+          "Hanno smesso di vendere gelato",
+          "Hanno comprato l'azienda di Kado"
+        ],
+        1,
+        "All'inizio i critici consideravano il gelato al mango di Kado una semplice trovata pubblicitaria. Eppure, in un anno, le vendite sono triplicate e diversi concorrenti stavano sviluppando in silenzio le loro versioni."
+      ]
+    ]
+  },
+  {
+    "slug": "yaponska",
+    "en": "Japanese",
+    "code": "JA",
+    "iso": "ja",
+    "gen": "японської",
+    "ins": "японською",
+    "city": "до Токіо",
+    "name": "Японська",
+    "levels": "N5–N1",
+    "course": "Курси японської мови",
+    "questions": [
+      [
+        "g",
+        "わたしは カド ___。",
+        [
+          "です",
+          "が",
+          "を",
+          "に"
+        ],
+        0
+      ],
+      [
+        "g",
+        "カドは すし ___ たべます。",
+        [
+          "を",
+          "が",
+          "に",
+          "で"
+        ],
+        0
+      ],
+      [
+        "v",
+        "あさ、カドは コーヒーを ___。",
+        [
+          "のみます",
+          "たべます",
+          "ねます",
+          "よみます"
+        ],
+        0
+      ],
+      [
+        "g",
+        "これは カド ___ かばんです。",
+        [
+          "の",
+          "を",
+          "に",
+          "が"
+        ],
+        0
+      ],
+      [
+        "v",
+        "カドは おなかが ___。レストランへ いきます。",
+        [
+          "すきました",
+          "いたいです",
+          "ねむいです",
+          "あついです"
+        ],
+        0
+      ],
+      [
+        "g",
+        "きのう、カドは しんじゅくへ ___。",
+        [
+          "いきました",
+          "いきます",
+          "いって",
+          "いきたい"
+        ],
+        0
+      ],
+      [
+        "g",
+        "カドは ライムより ___ です。",
+        [
+          "おおきい",
+          "おおきくて",
+          "おおきく",
+          "おおきさ"
+        ],
+        0
+      ],
+      [
+        "v",
+        "あめが ふっています。カドは ___を もって いきます。",
+        [
+          "かさ",
+          "めがね",
+          "みずぎ",
+          "くつした"
+        ],
+        0
+      ],
+      [
+        "g",
+        "カドは いま こうえんで ___。",
+        [
+          "はしっています",
+          "はしりました",
+          "はしって",
+          "はしろう"
+        ],
+        0
+      ],
+      [
+        "r",
+        "いつ カフェに いけませんか。",
+        [
+          "げつようびの 9じ",
+          "どようびの 11じ",
+          "にちようびの 12じ",
+          "きんようびの 5じ"
+        ],
+        2,
+        "カドの カフェは げつようびから きんようびまで、8じから 6じまで あいています。どようびは 10じからです。にちようびは やすみです。"
+      ],
+      [
+        "g",
+        "お金があったら、カドは日本中を旅行___たいです。",
+        [
+          "し",
+          "する",
+          "して",
+          "した"
+        ],
+        0
+      ],
+      [
+        "g",
+        "カドは2019年___東京に住んでいます。",
+        [
+          "から",
+          "まで",
+          "に",
+          "で"
+        ],
+        0
+      ],
+      [
+        "v",
+        "カドはいつも約束を___人です。",
+        [
+          "守る",
+          "作る",
+          "持つ",
+          "取る"
+        ],
+        0
+      ],
+      [
+        "g",
+        "このケーキはカドのおばあさん___作られました。",
+        [
+          "に",
+          "を",
+          "で",
+          "へ"
+        ],
+        0
+      ],
+      [
+        "r",
+        "カドはどうして早く練習を始めましたか。",
+        [
+          "もう速かったから",
+          "長い距離に慣れる時間が必要だったから",
+          "大会が中止になったから",
+          "コーチが病気だったから"
+        ],
+        1,
+        "カドはマラソンに出たかったが、5キロより長く走ったことがなかった。それで、大会の3か月前から練習を始めた。"
+      ],
+      [
+        "g",
+        "カドがパーティーに着いたときには、料理はもう全部___。",
+        [
+          "食べられていた",
+          "食べていた",
+          "食べられる",
+          "食べよう"
+        ],
+        0
+      ],
+      [
+        "g",
+        "雨が降っている___、カドは散歩に出かけた。",
+        [
+          "のに",
+          "ので",
+          "から",
+          "ために"
+        ],
+        0
+      ],
+      [
+        "v",
+        "カドは大事な決定を___なければならない。",
+        [
+          "下さ",
+          "作ら",
+          "取ら",
+          "持た"
+        ],
+        0
+      ],
+      [
+        "g",
+        "カドはまるで何でも知っている___話す。",
+        [
+          "かのように",
+          "ために",
+          "ばかり",
+          "はず"
+        ],
+        0
+      ],
+      [
+        "r",
+        "カドはどうしてレストランを閉めましたか。",
+        [
+          "評判が悪かったから",
+          "旅行する時間がほしかったから",
+          "料理が嫌いになったから",
+          "店が小さすぎたから"
+        ],
+        1,
+        "カドのレストランはとても評判がよかったが、2年後に閉店した。「料理は大好きだけど、旅行する時間がほしかったんだ」とカドは言った。"
+      ],
+      [
+        "g",
+        "嵐のことを知っていれば、カドは旅行を延期___。",
+        [
+          "しただろう",
+          "するだろう",
+          "しよう",
+          "している"
+        ],
+        0
+      ],
+      [
+        "v",
+        "長い間迷った末、カドは思い___カフェを開いた。",
+        [
+          "切って",
+          "出して",
+          "込んで",
+          "付いて"
+        ],
+        0
+      ],
+      [
+        "v",
+        "カドにとって、ピザを作るのは朝飯___だ。",
+        [
+          "前",
+          "後",
+          "中",
+          "時"
+        ],
+        0
+      ],
+      [
+        "g",
+        "これはカド___の味だ。",
+        [
+          "ならでは",
+          "ばかり",
+          "からこそ",
+          "ものの"
+        ],
+        0
+      ],
+      [
+        "r",
+        "ライバル会社について、文章から何がわかりますか。",
+        [
+          "カドを公に批判した",
+          "カドのアイデアをまねていた",
+          "アイスの販売をやめた",
+          "カドの会社を買った"
+        ],
+        1,
+        "批評家たちは当初、カドのマンゴーアイスを話題作りにすぎないと見ていた。しかし1年で売り上げは3倍になり、いくつかのライバル会社がひそかに似た商品を開発していた。"
+      ]
+    ]
+  },
+  {
+    "slug": "kytayska",
+    "en": "Chinese",
+    "code": "ZH",
+    "iso": "zh",
+    "gen": "китайської",
+    "ins": "китайською",
+    "city": "до Пекіна",
+    "name": "Китайська",
+    "levels": "HSK 1–6",
+    "course": "Курси китайської мови",
+    "questions": [
+      [
+        "g",
+        "你好！我___卡多。",
+        [
+          "叫",
+          "有",
+          "在",
+          "的"
+        ],
+        0
+      ],
+      [
+        "g",
+        "卡多和莱姆___好朋友。",
+        [
+          "是",
+          "有",
+          "在",
+          "很"
+        ],
+        0
+      ],
+      [
+        "v",
+        "早上卡多喝一杯___。",
+        [
+          "咖啡",
+          "米饭",
+          "面包",
+          "苹果"
+        ],
+        0
+      ],
+      [
+        "g",
+        "这是卡多___包。",
+        [
+          "的",
+          "了",
+          "吗",
+          "呢"
+        ],
+        0
+      ],
+      [
+        "v",
+        "卡多饿了，他想去___。",
+        [
+          "饭馆",
+          "银行",
+          "医院",
+          "图书馆"
+        ],
+        0
+      ],
+      [
+        "g",
+        "昨天卡多去超市___。",
+        [
+          "了",
+          "过",
+          "着",
+          "吗"
+        ],
+        0
+      ],
+      [
+        "g",
+        "卡多比莱姆___。",
+        [
+          "高",
+          "很高",
+          "最高",
+          "非常高"
+        ],
+        0
+      ],
+      [
+        "v",
+        "下雨了，卡多带着___出门。",
+        [
+          "雨伞",
+          "太阳镜",
+          "泳衣",
+          "扇子"
+        ],
+        0
+      ],
+      [
+        "g",
+        "卡多正在公园里跑步___。",
+        [
+          "呢",
+          "了",
+          "过",
+          "着"
+        ],
+        0
+      ],
+      [
+        "r",
+        "什么时候不能去咖啡馆？",
+        [
+          "星期一上午九点",
+          "星期六上午十一点",
+          "星期天中午十二点",
+          "星期五下午五点"
+        ],
+        2,
+        "卡多的咖啡馆星期一到星期五早上八点开门，晚上六点关门。星期六十点开门。星期天不开门。"
+      ],
+      [
+        "g",
+        "如果明天下雨，卡多___不去公园了。",
+        [
+          "就",
+          "才",
+          "都",
+          "还"
+        ],
+        0
+      ],
+      [
+        "g",
+        "卡多不但会说汉语，___会说日语。",
+        [
+          "而且",
+          "所以",
+          "但是",
+          "就"
+        ],
+        0
+      ],
+      [
+        "v",
+        "隔壁太吵了，卡多___不着。",
+        [
+          "睡",
+          "看",
+          "听",
+          "找"
+        ],
+        0
+      ],
+      [
+        "g",
+        "蛋糕___卡多的奶奶吃完了。",
+        [
+          "被",
+          "把",
+          "给",
+          "对"
+        ],
+        0
+      ],
+      [
+        "r",
+        "卡多为什么很早就开始训练？",
+        [
+          "他已经跑得很快",
+          "他需要时间慢慢增加距离",
+          "比赛取消了",
+          "他的教练生病了"
+        ],
+        1,
+        "卡多想跑马拉松，可是他从来没跑过五公里以上。所以他在比赛前三个月就开始训练了。"
+      ],
+      [
+        "g",
+        "卡多到聚会的时候，菜___被吃光了。",
+        [
+          "早就",
+          "才",
+          "刚要",
+          "正在"
+        ],
+        0
+      ],
+      [
+        "g",
+        "虽然下着雨，卡多___去散步了。",
+        [
+          "还是",
+          "所以",
+          "因此",
+          "于是"
+        ],
+        0
+      ],
+      [
+        "v",
+        "卡多总是___诺言，大家都相信他。",
+        [
+          "遵守",
+          "保持",
+          "维持",
+          "坚持"
+        ],
+        0
+      ],
+      [
+        "g",
+        "卡多说话的样子，好像什么都知道___。",
+        [
+          "似的",
+          "的话",
+          "而已",
+          "罢了"
+        ],
+        0
+      ],
+      [
+        "r",
+        "卡多为什么关了餐厅？",
+        [
+          "口碑不好",
+          "想有时间去旅行",
+          "不喜欢做饭了",
+          "餐厅太小了"
+        ],
+        1,
+        "卡多的餐厅口碑非常好，可他两年后还是把它关了。他说：“我很喜欢做饭，但我更想有时间去旅行。”"
+      ],
+      [
+        "g",
+        "要是早知道有暴风雨，卡多___推迟旅行了。",
+        [
+          "早就",
+          "正在",
+          "刚刚",
+          "一直"
+        ],
+        0
+      ],
+      [
+        "v",
+        "犹豫了很久，卡多终于下定___开了咖啡馆。",
+        [
+          "决心",
+          "决定",
+          "心思",
+          "主张"
+        ],
+        0
+      ],
+      [
+        "v",
+        "对卡多来说，包饺子简直是小菜一___。",
+        [
+          "碟",
+          "盘",
+          "碗",
+          "杯"
+        ],
+        0
+      ],
+      [
+        "g",
+        "卡多的成功___于他多年的努力。",
+        [
+          "归功",
+          "依靠",
+          "由",
+          "在"
+        ],
+        0
+      ],
+      [
+        "r",
+        "关于竞争对手，文中暗示了什么？",
+        [
+          "他们公开批评卡多",
+          "他们在模仿他的创意",
+          "他们不再卖冰淇淋",
+          "他们收购了卡多的公司"
+        ],
+        1,
+        "评论家起初认为卡多的芒果冰淇淋只是个噱头。然而不到一年，销量就翻了三倍，好几家竞争对手都在悄悄开发类似的产品。"
+      ]
+    ]
+  },
+  {
+    "slug": "arabska",
+    "en": "Arabic",
+    "code": "AR",
+    "iso": "ar",
+    "gen": "арабської",
+    "ins": "арабською",
+    "city": "до Каїра",
+    "name": "Арабська",
+    "levels": "A1–C1",
+    "course": "Курси арабської мови",
+    "questions": [
+      [
+        "g",
+        "مرحبًا! ___ كادو.",
+        [
+          "أنا",
+          "أنتَ",
+          "هو",
+          "نحن"
+        ],
+        0
+      ],
+      [
+        "g",
+        "كادو ولايم ___.",
+        [
+          "صديقان",
+          "صديق",
+          "صديقة",
+          "صديقتان"
+        ],
+        0
+      ],
+      [
+        "v",
+        "في الصباح يشرب كادو ___.",
+        [
+          "القهوة",
+          "الخبز",
+          "الجبن",
+          "التفاح"
+        ],
+        0
+      ],
+      [
+        "g",
+        "هؤلاء أصدقاءُ كادو. ___ من مصر.",
+        [
+          "هم",
+          "هو",
+          "هي",
+          "أنا"
+        ],
+        0
+      ],
+      [
+        "v",
+        "كادو جائع. يذهب إلى ___.",
+        [
+          "المطعم",
+          "البنك",
+          "المستشفى",
+          "المكتبة"
+        ],
+        0
+      ],
+      [
+        "g",
+        "أمس ___ كادو إلى السوق.",
+        [
+          "ذهب",
+          "يذهب",
+          "سيذهب",
+          "اذهبْ"
+        ],
+        0
+      ],
+      [
+        "g",
+        "كادو ___ من لايم.",
+        [
+          "أكبر",
+          "كبير",
+          "الأكبر",
+          "كبيرة"
+        ],
+        0
+      ],
+      [
+        "v",
+        "إنها تمطر. يأخذ كادو ___.",
+        [
+          "مظلة",
+          "نظارة شمسية",
+          "ملابس سباحة",
+          "مروحة"
+        ],
+        0
+      ],
+      [
+        "g",
+        "هذه ___ كادو.",
+        [
+          "حقيبةُ",
+          "الحقيبةُ",
+          "حقيبتان",
+          "حقائب"
+        ],
+        0
+      ],
+      [
+        "r",
+        "متى لا يمكن الذهاب إلى المقهى؟",
+        [
+          "الاثنين الساعة التاسعة",
+          "السبت الساعة الحادية عشرة",
+          "الأحد الساعة الثانية عشرة ظهرًا",
+          "الجمعة الساعة الخامسة"
+        ],
+        2,
+        "يفتح مقهى كادو من الاثنين إلى الجمعة من الساعة الثامنة صباحًا حتى السادسة مساءً. يوم السبت يفتح في الساعة العاشرة. يوم الأحد مغلق."
+      ],
+      [
+        "g",
+        "إذا ___ كادو المال، سيسافر إلى اليابان.",
+        [
+          "وفّر",
+          "يوفّرُ",
+          "سيوفّر",
+          "توفير"
+        ],
+        0
+      ],
+      [
+        "g",
+        "يسكن كادو في القاهرة ___ عام 2019.",
+        [
+          "منذ",
+          "قبل",
+          "خلال",
+          "حتى"
+        ],
+        0
+      ],
+      [
+        "v",
+        "لا يستطيع كادو أن ___ الضجيج القادم من الحفلة المجاورة.",
+        [
+          "يتحمّل",
+          "يحمل",
+          "يتحدّث",
+          "يتذكّر"
+        ],
+        0
+      ],
+      [
+        "g",
+        "قال كادو ___ الطعام لذيذ.",
+        [
+          "إنّ",
+          "أنّ",
+          "لأنّ",
+          "لكنّ"
+        ],
+        0
+      ],
+      [
+        "r",
+        "لماذا بدأ كادو التدريب مبكرًا؟",
+        [
+          "لأنه كان سريعًا جدًا",
+          "لأنه احتاج إلى وقت لزيادة المسافة",
+          "لأن السباق أُلغي",
+          "لأن مدربه كان مريضًا"
+        ],
+        1,
+        "أراد كادو أن يشارك في الماراثون، لكنه لم يركض أكثر من خمسة كيلومترات في حياته. لذلك بدأ التدريب قبل السباق بثلاثة أشهر."
+      ],
+      [
+        "g",
+        "عندما وصل كادو إلى الحفلة، ___ أُكِلَ كلُّ الطعام.",
+        [
+          "كان قد",
+          "قد كان",
+          "سوف",
+          "لم"
+        ],
+        0
+      ],
+      [
+        "g",
+        "رغمَ ___ الطقس، خرج كادو في نزهة.",
+        [
+          "سوءِ",
+          "سيئ",
+          "سوءٌ",
+          "ساء"
+        ],
+        0
+      ],
+      [
+        "v",
+        "كادو دائمًا ___ بوعوده، لذلك يثق به الجميع.",
+        [
+          "يفي",
+          "يقوم",
+          "يأخذ",
+          "يحفظ"
+        ],
+        0
+      ],
+      [
+        "g",
+        "لن ___ كادو إلى الحفلة غدًا.",
+        [
+          "يذهبَ",
+          "يذهبُ",
+          "ذهبَ",
+          "يذهبْ"
+        ],
+        0
+      ],
+      [
+        "r",
+        "لماذا أغلق كادو مطعمه؟",
+        [
+          "لأن التقييمات كانت سيئة",
+          "لأنه أراد وقتًا للسفر",
+          "لأنه لم يعد يحب الطبخ",
+          "لأن المطعم كان صغيرًا"
+        ],
+        1,
+        "مع أن مطعم كادو حصل على تقييمات ممتازة، فقد أغلقه بعد سنتين. قال: «أحب الطبخ كثيرًا، لكنني كنت أفتقد السفر»."
+      ],
+      [
+        "g",
+        "لو عرف كادو بالعاصفة ___ الرحلة.",
+        [
+          "لأجّل",
+          "سيؤجّل",
+          "يؤجّلُ",
+          "سوف يؤجّل"
+        ],
+        0
+      ],
+      [
+        "v",
+        "بعد تردد طويل، ___ كادو بالفكرة وفتح مقهاه.",
+        [
+          "غامر",
+          "رمى",
+          "قفز",
+          "ركض"
+        ],
+        0
+      ],
+      [
+        "v",
+        "فتح كادو مقهى جديدًا وتعرّف على أصدقاء جدد؛ لقد ضرب عصفورين بـ___ واحد.",
+        [
+          "حجر",
+          "يد",
+          "سهم",
+          "ضربة"
+        ],
+        0
+      ],
+      [
+        "g",
+        "ما ___ كادو الوصفة إلا بعد أن جرّبها عشر مرات.",
+        [
+          "نشر",
+          "ينشرُ",
+          "سينشر",
+          "نشرُ"
+        ],
+        0
+      ],
+      [
+        "r",
+        "ماذا يُفهم من النص عن الشركات المنافسة؟",
+        [
+          "انتقدت كادو علنًا",
+          "كانت تقلد فكرته",
+          "توقفت عن بيع الآيس كريم",
+          "اشترت شركة كادو"
+        ],
+        1,
+        "اعتبر النقاد في البداية آيس كريم المانجو الذي ابتكره كادو مجرد حيلة دعائية. لكن المبيعات تضاعفت ثلاث مرات خلال عام، وكانت عدة شركات منافسة تطوّر نسخها الخاصة بصمت."
+      ]
+    ]
+  },
+  {
+    "slug": "ukrainska",
+    "en": "Ukrainian",
+    "code": "UA",
+    "iso": "uk",
+    "gen": "української",
+    "ins": "українською",
+    "city": "до Києва",
+    "name": "Українська",
+    "levels": "A1–C1",
+    "course": "Курси української мови для іноземців",
+    "hint": "for foreigners",
+    "questions": [
+      [
+        "g",
+        "Привіт! Мене ___ Кадо.",
+        [
+          "звати",
+          "ім'я",
+          "називаю",
+          "кажуть"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Це ___ кава.",
+        [
+          "моя",
+          "мій",
+          "моє",
+          "мої"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Зранку Кадо п'є ___.",
+        [
+          "каву",
+          "хліб",
+          "сир",
+          "яблуко"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Кадо живе в ___.",
+        [
+          "Києві",
+          "Київ",
+          "Києва",
+          "Києвом"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Кадо голодний. Він іде в ___.",
+        [
+          "ресторан",
+          "банк",
+          "аптеку",
+          "бібліотеку"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Учора Кадо ___ на ринок.",
+        [
+          "ходив",
+          "ходить",
+          "піде",
+          "ходитиме"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Кадо ___ за Лайма.",
+        [
+          "більший",
+          "великий",
+          "найбільший",
+          "більше"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Іде дощ. Кадо бере ___.",
+        [
+          "парасольку",
+          "сонцезахисні окуляри",
+          "купальник",
+          "віяло"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Кадо любить гуляти з ___.",
+        [
+          "друзями",
+          "друзі",
+          "друзів",
+          "друзям"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Коли НЕ можна прийти в кав'ярню?",
+        [
+          "У понеділок о 9:00",
+          "У суботу об 11:00",
+          "У неділю о 12:00",
+          "У п'ятницю о 17:00"
+        ],
+        2,
+        "Кав'ярня Кадо працює з понеділка до п'ятниці з 8:00 до 18:00. У суботу вона відчиняється о 10:00. У неділю вихідний."
+      ],
+      [
+        "g",
+        "Якби Кадо мав більше часу, він ___ до Японії.",
+        [
+          "поїхав би",
+          "поїде",
+          "їде",
+          "поїхав"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Кадо живе в Києві ___ 2019 року.",
+        [
+          "з",
+          "до",
+          "через",
+          "за"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Кадо не ___ шуму за стіною. Він хоче спати!",
+        [
+          "виносить",
+          "носить",
+          "приносить",
+          "відносить"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Цей суп ___ бабуся Кадо.",
+        [
+          "зварила",
+          "зварив",
+          "зварено",
+          "зварене"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Чому Кадо почав тренуватися заздалегідь?",
+        [
+          "Він уже бігав дуже швидко",
+          "Йому потрібен був час, щоб збільшити дистанцію",
+          "Забіг скасували",
+          "Тренер захворів"
+        ],
+        1,
+        "Кадо хотів пробігти марафон, але ніколи не бігав більше ніж п'ять кілометрів. Тому він почав тренуватися за три місяці до забігу."
+      ],
+      [
+        "g",
+        "Коли Кадо прийшов на вечірку, усі закуски вже ___ з'їдені.",
+        [
+          "були",
+          "є",
+          "будуть",
+          "буде"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Кадо шкодує, що вчора ___ так багато шоколаду.",
+        [
+          "з'їв",
+          "їсть",
+          "з'їсть",
+          "з'їв би"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Кадо завжди ___ слова, тому йому довіряють.",
+        [
+          "дотримує",
+          "тримає",
+          "робить",
+          "дає"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Попри ___ погоду, Кадо пішов на прогулянку.",
+        [
+          "погану",
+          "погана",
+          "поганої",
+          "поганій"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Чому Кадо закрив ресторан?",
+        [
+          "Відгуки були погані",
+          "Хотів більше часу на подорожі",
+          "Розлюбив готувати",
+          "Ресторан був замалий"
+        ],
+        1,
+        "Хоча ресторан Кадо мав чудові відгуки, він закрив його через два роки. «Я обожнюю готувати, — пояснив він, — але мені бракувало часу на подорожі»."
+      ],
+      [
+        "g",
+        "Якби Кадо знав про шторм, він ___ подорож.",
+        [
+          "переніс би",
+          "перенесе",
+          "переносить",
+          "переносив"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Після довгих вагань Кадо нарешті ___ і відкрив кав'ярню.",
+        [
+          "наважився",
+          "змусився",
+          "засмутився",
+          "вирушився"
+        ],
+        0
+      ],
+      [
+        "v",
+        "Для Кадо приготувати піцу — раз ___.",
+        [
+          "плюнути",
+          "сказати",
+          "моргнути",
+          "кліпнути"
+        ],
+        0
+      ],
+      [
+        "g",
+        "Кадо, ___ рецепти відомі в усьому світі, рідко дає інтерв'ю.",
+        [
+          "чиї",
+          "який",
+          "якому",
+          "які"
+        ],
+        0
+      ],
+      [
+        "r",
+        "Що текст каже про конкурентів?",
+        [
+          "Відкрито критикували Кадо",
+          "Наслідували його ідею",
+          "Перестали продавати морозиво",
+          "Купили компанію Кадо"
+        ],
+        1,
+        "Спершу критики вважали морозиво з манго, яке вигадав Кадо, звичайним рекламним трюком. Проте за рік продажі зросли втричі, а кілька конкурентів тихенько розробляли власні версії."
+      ]
+    ]
+  }
+]

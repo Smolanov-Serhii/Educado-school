@@ -63,3 +63,10 @@ Final store catalog state (2026-11-25): original per-language content restored (
 # Multilingual work — 2026-12-12
 
 WordPress 7.2; qTranslate-XT release header 3.16.2 (the distributed runtime constant still says 3.16.1), with ACF/Yoast modules. `functions.php` loads `inc/multilingual.php` before setup; it supplies the static ACF options catalog, language switcher, media text adapters and raw Yoast metadata presenters. Root/parts/template consumers use `educado_text()`; custom SEO cleanup selects the language before stripping HTML. The release was deployed on 2026-12-12; EN remains authenticated preview. Source fields are translated, while text baked into some raster images and semantic SEO refinement remain separate work. See [multilingual architecture](MULTILINGUAL_ARCHITECTURE.md), [production release](../MULTILINGUAL-PRODUCTION-RELEASE-2026-12-12.md) and [employee instructions](../instructions/README.md).
+## Language tests, local review 2026-12-24
+
+The tests hub uses template-tests.php. The ed_test post type uses single-ed_test.php and inc/tests.php. Both reuse the store header and footer, with dark content and a menu positioned below its own trigger. The supplied Claude artifact provided Kado, the quiz flow and all ten banks. No production changes.
+
+### Test request flow
+
+The theme loads inc/tests.php from functions.php. The ed_test rewrite handles /tests/{slug}/ while the page at /tests/ uses template-tests.php. Both templates use parts/test-config.php, parts/test-trial.php and parts/test-faq.php. tests.js reads JSON from the rendered page and tests.css scopes dark styling to the main section. parts/content-menu.php and tests-menu.css expose the selected records in the shared navigation. See the [editor and transfer guide](../LANGUAGE-TESTS.md).
