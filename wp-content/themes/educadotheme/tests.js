@@ -6,29 +6,12 @@ const data = JSON.parse(document.querySelector('[data-test-config]').textContent
 const $ = s=>root.querySelector(s);
 const lang=data.info;
 const LANGS=data.languages;
-const isEn=()=>data.en;
-const t=(uk,en)=>isEn()?en:uk;
+root.lang=data.locale;
+const label=(key,values={})=>esc(data.labels[key]).replace(/\{(\w+)\}/g,(m,k)=>values[k]??m);
 const TESTS=lang ? {[lang.slug]:data.questions} : {};
-const SCALES={ja:{name:'JLPT',lv:{A1:'N5',A2:'N4',B1:'N3',B2:'N2',C1:'N1'}},zh:{name:'HSK',lv:{A1:'HSK 1',A2:'HSK 2',B1:'HSK 3',B2:'HSK 4',C1:'HSK 5–6'}}};
-const scaleName=()=>(SCALES[lang.iso]||{name:'CEFR'}).name;
-const LV=cefr=>((SCALES[lang.iso]||{}).lv||{})[cefr]||cefr;
-const CEFR=[
-  {lv:'A1',en:'Beginner',name:'Початковий',can:'Розумієш і вживаєш прості фрази. Можеш представитися, сказати, звідки ти, і відповісти на базові питання про себе.',tier:'A'},
-  {lv:'A2',en:'Elementary',name:'Елементарний',can:'Говориш на знайомі теми: покупки, робота, родина. Розумієш короткі оголошення й прості листи.',tier:'A'},
-  {lv:'B1',en:'Intermediate',name:'Середній',can:'Впораєшся в більшості ситуацій під час подорожі. Можеш розповісти про досвід і пояснити свою думку.',tier:'B'},
-  {lv:'B2',en:'Upper-Intermediate',name:'Вище середнього',can:'Вільно спілкуєшся з носіями без великих зусиль. Розумієш статті та фільми на загальні теми.',tier:'B'},
-  {lv:'C1',en:'Advanced',name:'Просунутий',can:'Користуєшся мовою гнучко в роботі й навчанні. Розумієш складні тексти і підтекст.',tier:'C'},
-  {lv:'C2',en:'Proficiency',name:'Досконалий',can:'Розумієш практично все, що чуєш і читаєш. Висловлюєшся точно, розрізняючи тонкі відтінки значень.',tier:'C'}
-];
-const CEFR_EN={
-  A1:{name:'Beginner',can:'You understand and use simple phrases. You can introduce yourself, say where you are from and answer basic questions about yourself.'},
-  A2:{name:'Elementary',can:'You can talk about familiar topics such as shopping, work and family. You understand short notices and simple letters.'},
-  B1:{name:'Intermediate',can:'You can handle most situations while travelling. You can talk about your experience and explain your opinion.'},
-  B2:{name:'Upper-Intermediate',can:'You communicate with native speakers without much effort. You understand articles and films on general topics.'},
-  C1:{name:'Advanced',can:'You use the language flexibly at work and in your studies. You understand complex texts and what is written between the lines.'}
-};
-const esc=s=>String(s).replace(/[<>&]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
-const KADO_HI={en:'Hello!',de:'Hallo!',pl:'Cześć!',es:'¡Hola!',fr:'Salut !',it:'Ciao!',ja:'こんにちは！',zh:'你好！',ar:'مرحبا!',uk:'Привіт!'};
+const scaleName=()=>esc(lang.scale_name);
+const LV=code=>esc(data.blocks.find(b=>b.lv===code)?.level??code);
+const esc=s=>String(s).replace(/[<>&"']/g,c=>({'"':'&quot;',"'":'&#39;','<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
 let kadoUid=0;
 const kadoMeasure=(()=>{let c;return(t,fs)=>{c=c||document.createElement('canvas').getContext('2d');c.font=`700 ${fs}px Roboto,Arial,sans-serif`;return c.measureText(t).width}})();
 function kado({pose='stand',mood='smile',size=100,outfit='',say=''}={}){
@@ -112,7 +95,7 @@ function kado({pose='stand',mood='smile',size=100,outfit='',say=''}={}){
   let bubble='';
   if(say&&!head){
     const fs=Math.max(15,11.5*(bx[2]-bx[0]+80)/size),tw=kadoMeasure(say,fs),bw=Math.max(fs*3,tw+fs*1.5),x0=176,bh=fs*1.9,y0=Math.min(-2,26-bh);
-    bubble=`<g><path d="M${x0+10} ${y0}H${f(x0+bw-10)}Q${f(x0+bw)} ${y0} ${f(x0+bw)} ${y0+10}V${y0+bh-10}Q${f(x0+bw)} ${y0+bh} ${f(x0+bw-10)} ${y0+bh}H${x0+22}L${x0+6} ${f(y0+bh+12)}L${x0+12} ${f(y0+bh)}H${x0+10}Q${x0} ${y0+bh} ${x0} ${y0+bh-10}V${y0+10}Q${x0} ${y0} ${x0+10} ${y0}Z" fill="${W}" ${sw}/><text x="${f(x0+bw/2)}" y="${f(y0+bh*.68)}" font-size="${f(fs)}" font-weight="700" font-family="Roboto,Arial,sans-serif" text-anchor="middle" fill="${K}"${/[\u0590-\u06FF]/.test(say)?' direction="rtl"':''}>${say}</text></g>`;
+    bubble=`<g><path d="M${x0+10} ${y0}H${f(x0+bw-10)}Q${f(x0+bw)} ${y0} ${f(x0+bw)} ${y0+10}V${y0+bh-10}Q${f(x0+bw)} ${y0+bh} ${f(x0+bw-10)} ${y0+bh}H${x0+22}L${x0+6} ${f(y0+bh+12)}L${x0+12} ${f(y0+bh)}H${x0+10}Q${x0} ${y0+bh} ${x0} ${y0+bh-10}V${y0+10}Q${x0} ${y0} ${x0+10} ${y0}Z" fill="${W}" ${sw}/><text x="${f(x0+bw/2)}" y="${f(y0+bh*.68)}" font-size="${f(fs)}" font-weight="700" font-family="Roboto,Arial,sans-serif" text-anchor="middle" fill="${K}"${/[\u0590-\u06FF]/.test(say)?' direction="rtl"':''}>${esc(say)}</text></g>`;
     bx[1]=Math.min(bx[1],y0-4);bx[2]=Math.max(bx[2],x0+bw+4);
   }
   const vw=bx[2]-bx[0],vh=bx[3]-bx[1];
@@ -121,45 +104,30 @@ function kado({pose='stand',mood='smile',size=100,outfit='',say=''}={}){
   const parts=head
     ?`${O.back||''}${hatBack}${body}${O.mask||''}${glasses}${eyes}${O.lower?O.lower:mouth}${hat}`
     :`${O.back||''}${hatBack}${legs}${body}${O.mask||''}${glasses}${eyes}${O.lower?O.lower:mouth}${hat}${armsFront}${handsSvg}${O.hand||''}${bubble}`;
-  return `<svg class="${cls}"${head?' style="overflow:hidden"':''} viewBox="${bx[0]} ${bx[1]} ${vw} ${vh}" width="${size}" height="${Math.round(size*vh/vw)}" role="img" aria-label="${t('Кадо','Kado')}">${parts}</svg>`;
+  return `<svg class="${cls}"${head?' style="overflow:hidden"':''} viewBox="${bx[0]} ${bx[1]} ${vw} ${vh}" width="${size}" height="${Math.round(size*vh/vw)}" role="img" aria-label="${label('ui_0')}">${parts}</svg>`;
 }
-const PERSONA_EN={
-  A1:{t:'Beginner Hero',d:'The sword is already in your hand and the adventure is just beginning. Every new word gives you +1 strength.'},
-  A2:{t:'Superman',d:'You fly through simple conversations: cafés, shops, meeting new people. Next mission: save the past tense.'},
-  B1:{t:'Pilot',d:'Your plane can take you anywhere: trips, new friends, work emails. Time to gain altitude in grammar.'},
-  B2:{t:'Detective',d:'You notice every detail and understand native speakers without a translator. All that is left is to crack the case of the idioms.'},
-  C1:{t:'Ninja',d:'Quietly and smoothly, you use the language almost like your own. Nobody will guess you are not a native speaker.'}
-};
 /* fun result persona per level; Kado wears the matching outfit */
-const PERSONA={
-  A1:{o:'hero',pose:'cheer',t:'Герой-початківець',d:'Меч уже в руці, а пригоди тільки починаються. Кожне нове слово додає +1 до сили.'},
-  A2:{o:'super',pose:'cheer',t:'Супермен',d:'Легко злітаєш над простими розмовами: кафе, магазин, знайомство. Наступна місія: врятувати минулий час.'},
-  B1:{o:'pilot',pose:'wave',t:'Пілот',d:'Твій літак долетить куди завгодно: подорожі, нові знайомства, листи по роботі. Час набирати висоту в граматиці.'},
-  B2:{o:'detective',pose:'point',t:'Детектив',d:'Помічаєш кожну деталь і розумієш носіїв без перекладача. Лишилось розкрити справу ідіом.'},
-  C1:{o:'ninja',pose:'point',t:'Ніндзя',d:'Тихо й непомітно користуєшся мовою майже як рідною. Ніхто й не здогадається, що ти не носій.'},
-  C2:{o:'wizard',pose:'cheer',t:'Чарівник',d:'Слова слухаються тебе, як заклинання. Ти вже на самій вершині шкали.'}
-};
 const confetti=()=>Array.from({length:16},(_,k)=>{const a=k/16*Math.PI*2,r=60+Math.random()*55;return `<i style="--x:${(Math.cos(a)*r).toFixed(0)}px;--y:${(Math.sin(a)*r).toFixed(0)}px;--r:${(Math.random()*360).toFixed(0)}deg;background:${['#d3d360','#ffffff','#ffd23f','#e9967a'][k%4]};animation-delay:${(Math.random()*.15).toFixed(2)}s"></i>`}).join('');
 root.querySelectorAll('[data-kado]').forEach(el=>el.innerHTML=kado({pose:el.dataset.kado,mood:el.dataset.mood||'smile',size:+el.dataset.size||100}));
-const CHAPTERS=['Знайомство з Кадо','Прогулянка містом','Велика подорож','Ресторан Кадо','Сміливий бізнес'];
-const TEST_LV=CEFR.slice(0,CHAPTERS.length); /* the test covers A1–C1; CEFR keeps C2 for the hub table */
-/* after each answer: never judge it (the answer may be wrong), just keep the mood light and moving */
-const CHEERS=['Записав! Летимо далі','Кадо вже гортає наступну сторінку','Не поспішай, Кадо нікуди не тікає','Кадо зробив ковток чаю і чекає','Відповідь у кишені, рухаємось','Кадо поправив капелюх і чекає на тебе','Наступне питання вже розминається','Глибокий вдих, і далі','Кадо тримає для тебе місце в черзі','Ми тебе чекаємо, без жодного таймера'];
+const CEFR=data.scale.map((row,i)=>({lv:esc(row.code),name:esc(row.heading),can:esc(row.detail),tier:'AABBCC'[i]}));
+const TEST_LV=data.blocks;
+root.style.setProperty('--level-count',TEST_LV.length||5);
+const blockAt=i=>TEST_LV.findIndex(block=>i>=block.start && i<block.start+block.count);
+const threshold=b=>Math.ceil(TEST_LV[b].count*data.pass/100);
+const keys=()=>Math.min(9,data.questions[state.i][2].length);
+const phrase=list=>esc(list[Math.floor(Math.random()*list.length)]||'').replaceAll('{keys}',keys());
 function cheer(i,n){
   const rem=n-i-1;
-  if(rem===1)return t('Попереду останнє питання!','One last question to go!');
-  if(rem>1&&rem<=3)return t(`Ще ${rem} питання, і фініш!`,`${rem} more questions to the finish!`);
-  if(i===Math.floor(n/2)-1)return t('Половина позаду, ми на екваторі!','Halfway there, we’re at the equator!');
-  return t(CHEERS,CHEERS_EN)[Math.floor(Math.random()*CHEERS.length)];
+  if(rem===1)return label('ui_1');
+  if(rem>1&&rem<=3)return label('ui_47',{rem:rem});
+  if(i===Math.floor(n/2)-1)return label('ui_2');
+  return phrase(data.cheers);
 }
-const TIPS=['Можна відповідати клавішами 1–4','Не поспішай, таймера немає','Не знаєш? Натисни «Пропустити»','Кадо поруч, якщо що'];
-const CHAPTERS_EN=['Meeting Kado','A walk around the city','The big trip','Kado’s restaurant','A bold business'];
-const CHEERS_EN=['Got it! On we fly','Kado is already turning the page','Take your time, Kado isn’t going anywhere','Kado took a sip of tea and is waiting','Answer in the pocket, moving on','Kado straightened his hat and is waiting for you','The next question is already warming up','Deep breath, and on we go','Kado is saving you a place in the queue','We’re waiting for you, no timer at all'];
-const TIPS_EN=['You can answer with keys 1–4','Take your time, there is no timer','Not sure? Press “Skip”','Kado is right here if you need him'];
-const SEC_UK={g:'Граматика',v:'Лексика',r:'Читання'},SEC_EN={g:'Grammar',v:'Vocabulary',r:'Reading'};
-const sec=k=>t(SEC_UK,SEC_EN)[k];
-const persona=lv=>isEn()?{...PERSONA[lv],...PERSONA_EN[lv]}:PERSONA[lv];
-const PER=5,PASS=3;
+const sec=k=>esc(data.categories[k]);
+const persona=lv=>{
+  const item=data.cast[['A1','A2','B1','B2','C1'].indexOf(lv)];
+  return {o:item.costume,pose:'cheer',t:esc(item.heading),d:esc(item.detail)};
+};
 const READ_MS=4000; /* how long Kado's phrase stays; the «Далі» button moves on at once */
 let nextTimer=0;
 const quiz=$('#quiz');
@@ -171,47 +139,47 @@ function newState(){
 }
 function blockScores(){
   const qs=TESTS[lang.slug];
-  return TEST_LV.map((_,b)=>qs.slice(b*PER,b*PER+PER).filter((q,k)=>state.answers[b*PER+k]===q[3]).length);
+  return TEST_LV.map(({start,count})=>qs.slice(start,start+count).filter((q,k)=>state.answers[start+k]===q[3]).length);
 }
-/* Climb from A1: a level counts at 3 of 5. One weak level is forgiven when the level right
+/* Use the configured percentage for each block. One weak level is forgiven when the level right
    above it is passed, so a single unlucky block does not sink a strong result. */
 function levelFrom(sc){
   let lvl=-1,forgiven=null;
   for(let b=0;b<sc.length;b++){
-    if(sc[b]>=PASS){lvl=b;continue}
-    if(forgiven===null&&b+1<sc.length&&sc[b+1]>=PASS){forgiven=b;continue}
+    if(sc[b]>=threshold(b)){lvl=b;continue}
+    if(forgiven===null&&b+1<sc.length&&sc[b+1]>=threshold(b+1)){forgiven=b;continue}
     break;
   }
   return {idx:Math.max(lvl,0),beginner:lvl<0,forgiven};
 }
 function shelf(upto,animate){
-  return `<div class="shelf" aria-label="${t('Костюми Кадо','Kado’s costumes')}">${TEST_LV.map((c,k)=>{
+  return `<div class="shelf" aria-label="${label('ui_3')}">${TEST_LV.map((c,k)=>{
     const p=persona(c.lv),on=k<=upto;
-    return `<div class="slot${on?' on':''}${on&&animate?' fresh':''}" style="${on&&animate?`animation-delay:${k*.12}s`:''}" title="${on?p.t:t('Ще не розблоковано','Not unlocked yet')}">${on?kado({pose:p.pose,mood:'cheer',size:32,outfit:p.o}):'<span>?</span>'}<small>${LV(c.lv)}</small></div>`;
+    return `<div class="slot${on?' on':''}${on&&animate?' fresh':''}" style="${on&&animate?`animation-delay:${k*.12}s`:''}" title="${on?p.t:label('ui_4')}">${on?kado({pose:p.pose,mood:'cheer',size:32,outfit:p.o}):'<span>?</span>'}<small>${LV(c.lv)}</small></div>`;
   }).join('')}</div>`;
 }
 function progress(){
-  const cur=Math.floor(state.i/PER);
-  return `<div class="blocks" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="${state.i}">${TEST_LV.map((c,b)=>`<div class="blk${b===cur?' cur':''}"><span>${LV(c.lv)}</span><div class="segs">${Array.from({length:PER},(_,k)=>{const idx=b*PER+k;return `<i class="${idx===state.i?'now':state.answers[idx]===-1?'skip':idx<state.i?'done':''}"></i>`}).join('')}</div></div>`).join('')}</div>`;
+  const cur=blockAt(state.i);
+  return `<div class="blocks" role="progressbar" aria-valuemin="0" aria-valuemax="${data.questions.length}" aria-valuenow="${state.i}">${TEST_LV.map((c,b)=>`<div class="blk${b===cur?' cur':''}"><span>${LV(c.lv)}</span><div class="segs">${Array.from({length:c.count},(_,k)=>{const idx=c.start+k;return `<i class="${idx===state.i?'now':state.answers[idx]===-1?'skip':idx<state.i?'done':''}"></i>`}).join('')}</div></div>`).join('')}</div>`;
 }
 function tipFor(i,n){
-  if(i===n-1)return t('Останнє питання! Кадо вже приміряє костюми','Last question! Kado is already trying on costumes');
-  if(i===0)return t('Почнемо з простого. Можна клавішами 1–4','Let’s start simple. You can use keys 1–4');
-  if(i%PER===0)return t('Новий розділ, питання стають цікавішими!','New chapter, the questions get more interesting!');
-  if(i===Math.floor(n/2))return t('Друга половина, Кадо вже пакує валізу назад','Second half, Kado is packing his suitcase to go home');
-  return t(TIPS,TIPS_EN)[i%TIPS.length];
+  if(i===n-1)return label('ui_5');
+  if(i===0)return label('ui_6').replaceAll('{keys}',keys());
+  if(TEST_LV[blockAt(i)].start===i)return label('ui_7');
+  if(i===Math.floor(n/2))return label('ui_8');
+  return phrase(data.tips);
 }
 /* put the top of the question right under the sticky header, so nobody has to scroll every time */
 function scrollToQuiz(){const d=quiz.getBoundingClientRect().top-document.querySelector('.ed-header').getBoundingClientRect().bottom-8;if(Math.abs(d)>4)window.scrollBy({top:d,behavior:'smooth'})}
 function goNext(){clearTimeout(nextTimer);state.lock=false;advance()}
 function readPhrase(){
   quiz.querySelector('.quiz-nav').classList.add('reading');
-  const nx=$('#q-skip');nx.textContent=t('Далі','Next')+' →';nx.classList.remove('ghost');nx.title='';
+  const nx=$('#q-skip');nx.textContent=label('ui_9')+' →';nx.classList.remove('ghost');nx.title='';
   nextTimer=setTimeout(goNext,READ_MS);
 }
 
 function pick(k){
-  if(state.lock)return;
+  if(state.lock || !state.order[state.i].includes(k))return;
   state.answers[state.i]=k;state.lock=true;
   quiz.querySelectorAll('.opt').forEach(b=>{const on=+b.dataset.k===k;b.setAttribute('aria-checked',on);b.classList.toggle('picked',on)});
   const bl=quiz.querySelector('.q-blank');
@@ -224,7 +192,7 @@ function skipQ(){
   if(state.lock){goNext();return}
   state.answers[state.i]=-1;state.lock=true;
   const coach=$('#coach');
-  if(coach){coach.innerHTML=`${kado({pose:'think',mood:'think',size:46})}<span class="say">${t('Пропускаємо. Це питання зарахується як без відповіді','Skipping. This question will count as unanswered')}</span>`;coach.classList.add('pop')}
+  if(coach){coach.innerHTML=`${kado({pose:'think',mood:'think',size:46})}<span class="say">${label('ui_10')}</span>`;coach.classList.add('pop')}
   readPhrase();
 }
 function advance(){
@@ -241,29 +209,29 @@ function renderQuiz(){
     quiz.innerHTML=`
       <div class="quiz-start">
         <div style="display:grid;gap:18px">
-          <div class="kado-line">${kado({pose:'wave',mood:'happy',size:132,say:KADO_HI[lang.iso]||'Привіт!'})}<p class="say">${t(`Я <b>Кадо</b>, і я їду ${esc(lang.city)}! Допоможеш мені з ${esc(lang.ins)} мовою? А в кінці я покажу, хто ти: герой, супермен чи ніндзя.`,`I’m <b>Kado</b>, and I’m going to ${esc(lang.destination)}! Will you help me with my ${esc(lang.en)}? At the end I’ll show you who you are: a hero, Superman or a ninja.`)}</p></div>
-          <h2>${t('Готовий дізнатися свій рівень?','Ready to find out your level?')}</h2>
-          <p class="lead">${t('Обирати рівень не треба. Просто відповідай на питання: вони йдуть від простих до складних, а рівень ми визначимо наприкінці. Якщо питання заскладне, обирай варіант, який здається найближчим.','You don’t need to choose a level. Just answer the questions: they go from easy to hard, and we’ll work out your level at the end. If a question is too hard, choose the option that seems closest or skip it.')}</p>
-          <div class="btn-row"><button class="btn" type="button" id="q-start">${t('Почати тест','Start the test')} <span class="arr">→</span></button></div>
+          <div class="kado-line">${kado({pose:'wave',mood:'happy',size:132,say:lang.hello||'Привіт!'})}<p class="say">${label('ui_48',{city:esc(lang.city),ins:esc(lang.ins),destination:esc(lang.destination),en:esc(lang.en)})}</p></div>
+          <h2>${label('ui_11')}</h2>
+          <p class="lead">${label('ui_12')}</p>
+          <div class="btn-row"><button class="btn" type="button" id="q-start">${label('ui_13')} <span class="arr">→</span></button></div>
         </div>
         <div class="parts">
-          <div><b>25</b><span>${t('питань про пригоди Кадо','questions about Kado’s adventures')}</span></div>
-          <div><b>5</b><span>${t('рівнів','levels')}</span></div>
-          <div><b class="tbc">~15</b><span>${t('хвилин на весь тест','minutes for the whole test')}</span></div>
-          <div><b>5</b><span>${t('костюмів Кадо, один із них твій','Kado costumes, and one of them is yours')}</span></div>
+          <div><b>${n}</b><span>${label('ui_14')}</span></div>
+          <div><b>${TEST_LV.length}</b><span>${label('ui_15')}</span></div>
+          <div><b class="tbc">~${lang.minutes}</b><span>${label('ui_16')}</span></div>
+          <div><b>${TEST_LV.length}</b><span>${label('ui_17')}</span></div>
         </div>
       </div>`;
     $('#q-start').onclick=()=>{state.step='q';renderQuiz();scrollToQuiz()};
     return;
   }
   if(state.step==='q'){
-    const q=qs[state.i],ord=state.order[state.i],sel=state.answers[state.i],b=Math.floor(state.i/PER);
+    const q=qs[state.i],ord=state.order[state.i],sel=state.answers[state.i],b=blockAt(state.i);
     const dir=lang.iso==='ar'?'rtl':'auto';
     quiz.innerHTML=`
-      <div class="quiz-top"><span class="chap">${t('Розділ','Chapter')} ${b+1} ${t('з','of')} ${TEST_LV.length} · ${t(CHAPTERS,CHAPTERS_EN)[b]}</span><span class="qcount">${state.i+1} / ${n}</span></div>
+      <div class="quiz-top"><span class="chap">${label('ui_18')} ${b+1} ${label('ui_19')} ${TEST_LV.length} · ${esc(TEST_LV[b].chapter)}</span><span class="qcount">${state.i+1} / ${n}</span></div>
       ${progress()}
       <div class="q-wrap">
-        <span class="q-hint">${sec(q[0])} · ${q[0]==='r'?t('Прочитай текст і обери відповідь','Read the text and choose the answer'):t('Обери варіант, який підходить','Choose the option that fits')}</span>
+        <span class="q-hint">${sec(q[0])} · ${q[0]==='r'?label('ui_20'):label('ui_21')}</span>
         ${q[4]?`<p class="q-passage" lang="${lang.iso}" dir="${dir}">${esc(q[4])}</p>`:''}
         <p class="q-text" lang="${lang.iso}" dir="${dir}">${esc(q[1]).replace('___',sel>=0?`<span class="q-blank filled">${esc(q[2][sel])}</span>`:'<span class="q-blank"></span>')}</p>
         <div class="options" role="radiogroup">
@@ -271,7 +239,7 @@ function renderQuiz(){
         </div>
       </div>
       <div class="quiz-nav">
-        <span class="q-btns"><button class="btn ghost small" type="button" id="q-back" ${state.i===0?'disabled':''}>← ${t('Назад','Back')}</button><button class="btn ghost small" type="button" id="q-skip" title="${t('Клавіша S','S key')}">${t('Пропустити','Skip')} →</button></span>
+        <span class="q-btns"><button class="btn ghost small" type="button" id="q-back" ${state.i===0?'disabled':''}>← ${label('ui_22')}</button><button class="btn ghost small" type="button" id="q-skip" title="${label('ui_23')}">${label('ui_24')} →</button></span>
         <span class="coach" id="coach">${kado({pose:'think',mood:'think',size:46})}<span class="say">${tipFor(state.i,n)}</span></span>
       </div>`;
     quiz.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pick(+b.dataset.k));
@@ -286,78 +254,80 @@ function renderQuiz(){
 function review(){
   const qs=TESTS[lang.slug],dir=lang.iso==='ar'?'rtl':'auto';
   const wrong=qs.map((q,i)=>[q,i]).filter(([q,i])=>state.answers[i]!==q[3]);
-  if(!wrong.length)return `<div class="review"><div class="review-head"><h3>${t('Розбір помилок','Your mistakes')}</h3></div><p class="lead">${t('Жодної помилки! Кадо аплодує стоячи.','Not a single mistake! Kado is giving you a standing ovation.')}</p></div>`;
+  if(!wrong.length)return `<div class="review"><div class="review-head"><h3>${label('ui_25')}</h3></div><p class="lead">${label('ui_26')}</p></div>`;
   return `<div class="review">
-    <div class="review-head"><h3>${t('Розбір помилок','Your mistakes')}</h3><span class="count">${wrong.length} ${t('з','of')} ${qs.length}</span></div>
+    <div class="review-head"><h3>${label('ui_27')}</h3><span class="count">${wrong.length} ${label('ui_28')} ${qs.length}</span></div>
     <ol class="mistakes">${wrong.map(([q,i])=>{
-      const b=Math.floor(i/PER),mine=state.answers[i]===-1?t('пропущено','skipped'):state.answers[i]===undefined?t('без відповіді','no answer'):q[2][state.answers[i]],ok=q[2][q[3]];
+      const b=blockAt(i),mine=state.answers[i]===-1?label('ui_29'):state.answers[i]===undefined?label('ui_30'):q[2][state.answers[i]],ok=q[2][q[3]];
       const text=q[0]==='r'?esc(q[1]):esc(q[1]).replace('___',`<span class="m-fill">${esc(ok)}</span>`);
-      return `<li><span class="m-tag">${LV(CEFR[b].lv)} · ${sec(q[0])}</span><p class="m-q" lang="${lang.iso}" dir="${dir}">${text}</p><p class="m-ans" lang="${lang.iso}" dir="${dir}"><span class="m-mine">✕ ${esc(mine)}</span><span class="m-ok">✓ ${esc(ok)}</span></p></li>`;
+      return `<li><span class="m-tag">${LV(TEST_LV[b].lv)} · ${sec(q[0])}</span><p class="m-q" lang="${lang.iso}" dir="${dir}">${text}</p><p class="m-ans" lang="${lang.iso}" dir="${dir}"><span class="m-mine">✕ ${esc(mine)}</span><span class="m-ok">✓ ${esc(ok)}</span></p></li>`;
     }).join('')}</ol>
   </div>`;
 }
 function renderResult(){
   const qs=TESTS[lang.slug];
   const sc=blockScores(),{idx,beginner,forgiven}=levelFrom(sc);
-  const c=isEn()?{...CEFR[idx],...CEFR_EN[CEFR[idx].lv]}:CEFR[idx],lv=c.lv,p=persona(lv);
+  const c=CEFR[TEST_LV[idx].index],lv=TEST_LV[idx].lv,p=persona(lv);
   const total=sc.reduce((a,b)=>a+b,0);
   const secs=['g','v','r'].map(s=>{
     const list=qs.map((q,i)=>[q,i]).filter(([q])=>q[0]===s);
     return [sec(s),list.filter(([q,i])=>state.answers[i]===q[3]).length,list.length];
   });
   const note=forgiven!==null
-    ?t(`Рівень ${LV(CEFR[forgiven].lv)} вийшов трохи слабшим, але ${LV(CEFR[forgiven+1].lv)} ти пройшов упевнено, тому ми його зарахували.`,`Level ${LV(CEFR[forgiven].lv)} was a little weaker, but you passed ${LV(CEFR[forgiven+1].lv)} with confidence, so we counted it.`):'';
-  const begin=beginner?`<p>${t('Ти на самому початку шляху, і це найкращий момент почати! Викладач на пробному уроці допоможе стартувати з нуля.','You are at the very beginning, and it’s the best time to start! A teacher will help you start from scratch at a trial lesson.')}</p>`:'';
+    ?label('ui_49',{LVTESTLVforgivenlv:LV(TEST_LV[forgiven].lv),LVTESTLVforgivenNextlv:LV(TEST_LV[forgiven+1].lv)}):'';
+  const begin=beginner?`<p>${label('ui_31')}</p>`:'';
   quiz.innerHTML=`
-    <div class="quiz-top">${shelf(idx,true)}<span class="chap">${t('Тест завершено','Test complete')}</span></div>
+    <div class="quiz-top">${shelf(idx,true)}<span class="chap">${label('ui_32')}</span></div>
     <div class="result">
       <div class="level-card">
         <span class="confetti" aria-hidden="true">${confetti()}</span>
         <span class="level-kado" aria-hidden="true">${kado({pose:p.pose,mood:'cheer',size:130,outfit:p.o})}</span>
-        <span class="eyebrow">${t(`Твій рівень ${esc(lang.gen)}`,'Your '+esc(lang.en)+' level')}</span>
+        <span class="eyebrow">${label('ui_50',{gen:esc(lang.gen),en:esc(lang.en)})}</span>
         <span class="lv">${LV(lv)}</span>
-        <span class="lv-name">${SCALES[lang.iso]?`${scaleName()} · ${t('орієнтовно','estimated')}`:isEn()?c.name:`${c.name} · ${c.en}`}</span>
-        <span class="score">${t(`${total} з ${qs.length} правильних відповідей`,`${total} of ${qs.length} correct answers`)}</span>
-        <div class="scale" aria-label="${t('Шкала','Scale:')} ${scaleName()}">
+        <span class="lv-name">${lang.scale_name!=='CEFR'?`${scaleName()} · ${label('ui_33')}`:c.name}</span>
+        <span class="score">${label('ui_51',{total:total,qslength:qs.length})}</span>
+        <div class="scale" aria-label="${label('ui_34')} ${scaleName()}">
           ${TEST_LV.map((x,k)=>`<div class="${k<idx?'on':''}${k===idx?' here':''}"><i></i>${LV(x.lv)}</div>`).join('')}
         </div>
       </div>
       <div class="res-body">
         <div class="persona">
-          <span class="eyebrow">${t('Твій мовний персонаж','Your language character')}</span>
-          <h3 class="persona-title">${t(`Ти — ${p.t}!`,`You are the ${p.t}!`)}</h3>
+          <span class="eyebrow">${label('ui_35')}</span>
+          <h3 class="persona-title">${label('ui_52',{pt:p.t})}</h3>
           <p>${p.d}</p>
           ${begin}
-          <button class="btn ghost small" type="button" id="share">${t('Скопіювати результат для друзів','Copy my result for friends')}</button>
+          <button class="btn ghost small" type="button" id="share">${label('ui_36')}</button>
         </div>
         <div style="display:grid;gap:12px">
-          <h3>${t('Як ти впорався з кожним рівнем','How you did at each level')}</h3>
-          <div class="lvl-scores" aria-label="${t('Правильні відповіді по рівнях','Correct answers by level')}">
-            ${TEST_LV.map((x,b)=>`<div class="${b<=idx&&!(beginner&&b===0)?'ok':''}"><span class="bar"><i style="height:${sc[b]/PER*100}%"></i></span><b>${LV(x.lv)}</b><small>${sc[b]}/${PER}</small></div>`).join('')}
+          <h3>${label('ui_37')}</h3>
+          <div class="lvl-scores" aria-label="${label('ui_38')}">
+            ${TEST_LV.map((x,b)=>`<div class="${b<=idx&&!(beginner&&b===0)?'ok':''}"><span class="bar"><i style="height:${sc[b]/x.count*100}%"></i></span><b>${LV(x.lv)}</b><small>${sc[b]}/${x.count}</small></div>`).join('')}
           </div>
-          <p class="small-muted">${t(`Рівень зараховується, якщо правильно хоча б ${PASS} з ${PER} відповідей.`,`A level counts if at least ${PASS} of ${PER} answers are correct.`)}${note?' '+note:''}</p>
+          <p class="small-muted">${label('ui_53',{pass:data.pass})}${note?' '+note:''}</p>
         </div>
-        <div style="display:grid;gap:8px"><h3>${t('Що варто потренувати','What to practise next')}</h3><p style="color:var(--muted)">${esc(data.results[idx] || c.can)}</p></div>
+        <div style="display:grid;gap:8px"><h3>${label('ui_39')}</h3><p style="color:var(--muted)">${esc(data.results[idx] || c.can)}</p></div>
         <div class="sec-scores">
-          ${secs.map(([s,ok,all])=>`<div><span>${s}</span><span class="track"><i style="width:${ok/all*100}%"></i></span><span>${ok}/${all}</span></div>`).join('')}
+          ${secs.filter(([, ,all])=>all).map(([s,ok,all])=>`<div><span>${s}</span><span class="track"><i style="width:${ok/all*100}%"></i></span><span>${ok}/${all}</span></div>`).join('')}
         </div>
-        <button class="btn" type="button" data-open-modal>${t('Перевірити рівень з викладачем','Check my level with a teacher')} <span class="arr">→</span></button>
-        <div class="result-links"><button class="btn ghost small" type="button" id="q-again">${t('Пройти ще раз','Take it again')}</button><a class="btn ghost small" href="${data.hub}" data-view-link="hub">${t('Тести з інших мов','Tests in other languages')}</a></div>
+        <button class="btn" type="button" data-open-modal>${label('ui_40')} <span class="arr">→</span></button>
+        <div class="result-links"><button class="btn ghost small" type="button" id="q-again">${label('ui_41')}</button>${data.hub?`<a class="btn ghost small" href="${esc(data.hub)}" data-view-link="hub">${label('ui_42')}</a>`:''}</div>
       </div>
     </div>
     ${review()}`;
   $('#share').onclick=async e=>{
-    const msg=t(`Мій рівень ${esc(lang.gen)} за тестом EDUCADO: ${LV(lv)} (${scaleName()}). Я ${p.t}! А ти хто? educado.school`,`My ${lang.en} level in the EDUCADO test: ${LV(lv)} (${scaleName()}). I’m the ${p.t}! Who are you? educado.school`);
-    try{await navigator.clipboard.writeText(msg);e.target.textContent=t('Скопійовано!','Copied!')}
+    const msg=label('ui_54',{gen:esc(lang.gen),LVlv:LV(lv),scaleName:scaleName(),pt:p.t,en:esc(lang.en)});
+    try{await navigator.clipboard.writeText(msg);e.target.textContent=label('ui_43')}
     catch(_){e.target.outerHTML=`<p class="small-muted" style="user-select:all">${esc(msg)}</p>`}
   };
   $('#q-again').onclick=()=>{state=newState();renderQuiz()};
-  root.querySelectorAll('select[name=level]').forEach(s=>s.value=LV(lv));
+  const course=root.querySelector('select[name=course_language]');
+  course.value=lang.name;course.dispatchEvent(new Event('change'));
+  root.querySelector('select[name=level]').value=TEST_LV[idx].level;
 }
 
 if (!lang) {
-$('#cast').innerHTML=CEFR.slice(0,5).map(c=>{const p=persona(c.lv);return `<div class="cast-item">${kado({pose:p.pose,mood:'cheer',size:84,outfit:p.o})}<b>${c.lv}</b><span>${p.t}</span></div>`}).join('');
-{const el=$('#band-kado');if(el){const his=LANGS.map(l=>KADO_HI[l.iso]).filter(Boolean);let k=0;const bandHi=()=>{el.innerHTML=kado({pose:'wave',mood:'happy',size:140,say:his[k++%his.length]})};bandHi();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(bandHi,2200)}}
+$('#cast').innerHTML=CEFR.slice(0,5).map((c,i)=>{const p=persona(["A1","A2","B1","B2","C1"][i]);return `<div class="cast-item">${kado({pose:p.pose,mood:'cheer',size:84,outfit:p.o})}<b>${c.lv}</b><span>${p.t}</span></div>`}).join('');
+{const el=$('#band-kado');if(el){const his=LANGS.map(l=>l.hello).filter(Boolean);let k=0;const bandHi=()=>{el.innerHTML=kado({pose:'wave',mood:'happy',size:140,say:his[k++%his.length]})};bandHi();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(bandHi,2200)}}
 const ladBtns=[...document.querySelectorAll('#ladder button')],ladK=$('#ladder-kado');
 function ladderTo(i,talk){
   ladBtns.forEach((b,k)=>b.classList.toggle('here',k===i));
@@ -368,15 +338,15 @@ function ladderTo(i,talk){
 ladBtns.forEach((b,i)=>{b.onmouseenter=b.onfocus=b.onclick=()=>ladderTo(i,true)});
 ladderTo(2,false);
 
-$('#cefr-body').innerHTML=CEFR.map(c=>`<tr><td><span class="lvl-chip t-${c.tier}">${c.lv}</span></td><td class="name">${isEn()?c.en:c.name}</td><td class="can">${isEn()?(CEFR_EN[c.lv]?.can||'You understand subtle shades of meaning and express yourself precisely.'):c.can}</td></tr>`).join('');
+$('#cefr-body').innerHTML=CEFR.map(c=>`<tr><td><span class="lvl-chip t-${c.tier}">${c.lv}</span></td><td class="name">${c.name}</td><td class="can">${c.can}</td></tr>`).join('');
 
-} else if (data.questions.length === 25) {
+} else if (data.questions.length > 0) {
     state=newState();
     renderQuiz();
     document.addEventListener('keydown',e=>{
         if(state.step!=='q'||e.altKey||e.ctrlKey||e.metaKey||e.repeat ||
            e.target.closest('input,select,textarea,[contenteditable=true],.popup')) return;
-        if(/^[1-4]$/.test(e.key)) pick(state.order[state.i][+e.key-1]);
+        if(/^[1-9]$/.test(e.key) && +e.key<=keys()) pick(state.order[state.i][+e.key-1]);
         else if(/^[sі]$/i.test(e.key)) skipQ();
     });
 }
@@ -398,9 +368,9 @@ if(form){
     const select=form.elements.course_language;
     const levels=form.elements.level;
     const refresh=()=>{
-        const scale=SCALES[select.selectedOptions[0]?.dataset.iso];
+        const scale=LANGS[select.selectedIndex]?.levels || [];
         levels.length=1;
-        (scale?Object.values(scale.lv):TEST_LV.map(c=>c.lv)).forEach(x=>levels.add(new Option(x,x)));
+        scale.forEach(x=>levels.add(new Option(x,x)));
     };
     select.onchange=refresh;
     refresh();
@@ -410,7 +380,7 @@ if(form){
         const status=form.querySelector('[role=status]');
         const submit=form.querySelector('[type=submit]');
         if(form.elements.phone.value.replace(/\D/g,'').length<9){
-            status.textContent=t('Перевір номер телефону','Check your phone number');return;
+            status.textContent=label('ui_44');return;
         }
         submit.disabled=true;
         try{
@@ -418,10 +388,10 @@ if(form){
             const body=new FormData(form);
             const res=await fetch(form.getAttribute('action'),{method:'POST',credentials:'same-origin',body});
             if(!res.ok || (await res.text()).trim()!=='1') throw Error();
-            status.textContent=t('Дякуємо за заявку!','Thank you for booking!');
+            status.textContent=label('ui_45');
             form.reset();refresh();
         }catch{
-            status.textContent=t('Не вдалося надіслати заявку. Спробуй ще раз.','Could not send your request. Please try again.');
+            status.textContent=label('ui_46');
         }finally{submit.disabled=false}
     };
 }

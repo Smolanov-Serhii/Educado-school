@@ -157,3 +157,6 @@ __pycache__/
 !/wp-content/themes/educadotheme/tests.js
 !/wp-content/themes/educadotheme/tests.css
 !/wp-content/themes/educadotheme/tests-menu.css
+!/wp-content/themes/educadotheme/inc/test-fields.php
+!/wp-content/themes/educadotheme/inc/tests-copy.json
+!/wp-content/themes/educadotheme/inc/tests-defaults.json

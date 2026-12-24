@@ -69,7 +69,7 @@ $data = get_fields();
             <ul class="ed-test-links">
                 <?php if (!$class_html): ?><li><a href="<?= esc_url(home_url('/tests/')) ?>"><?= ed_tests_text('Усі тести','All tests') ?></a></li><?php endif; ?>
                 <?php foreach ($tests as $test): ?>
-                    <li><a href="<?= esc_url($test['url']) ?>"><b dir="auto"><?= esc_html($test['native']) ?></b><?= esc_html(ed_tests_en() ? $test['en'].' level test' : 'Тест на рівень '.$test['gen']) ?></a></li>
+                    <li><a href="<?= esc_url($test['url']) ?>"><b dir="auto"><?= esc_html($test['native']) ?></b><?= esc_html($test['card']) ?></a></li>
                 <?php endforeach; ?>
             </ul>
             <?php if (!$class_html): ?></details><?php endif; ?>

@@ -1,0 +1,170 @@
+{
+  "faq": [
+    {
+      "query": "[:uk]Чи безкоштовний тест?[:en]Is the test free?[:]",
+      "reply": "[:uk]Так. Ти проходиш тест онлайн і одразу бачиш результат.[:en]Yes. You can take the test online and see the result straight away.[:]"
+    },
+    {
+      "query": "[:uk]Скільки часу займає тест і скільки в ньому питань?[:en]How long does it take?[:]",
+      "reply": "[:uk]Таймера немає. Кількість запитань і приблизний час вказано на картці тесту.[:en]There is no timer. Each test card shows the question count and estimated time.[:]"
+    },
+    {
+      "query": "[:uk]Чи потрібна реєстрація?[:en]Do I need to register?[:]",
+      "reply": "[:uk]Ні. Контактні дані потрібні лише для запису на урок.[:en]No. You only need to leave contact details if you book a lesson.[:]"
+    },
+    {
+      "query": "[:uk]Чи отримаю я сертифікат після тесту?[:en]Will I get a certificate?[:]",
+      "reply": "[:uk]Ні. Результат орієнтовний і допоможе вибрати курс.[:en]No. Your result is an estimate to help you choose a course.[:]"
+    },
+    {
+      "query": "[:uk]Наскільки точно онлайн-тест визначає рівень?[:en]How accurate is the result?[:]",
+      "reply": "[:uk]Завдання перевіряють граматику, лексику й читання. На пробному уроці викладач перевірить, як ти говориш і розумієш мову на слух.[:en]The questions cover grammar, vocabulary and reading. A teacher can check your speaking and listening in a trial lesson.[:]"
+    },
+    {
+      "query": "[:uk]Що робити, якщо я вчу мову з нуля?[:en]What if I am a complete beginner?[:]",
+      "reply": "[:uk]Можеш пропустити тест і записатися на пробний урок для початківців.[:en]You can skip the test and book a trial lesson for beginners.[:]"
+    }
+  ],
+  "steps": [
+    {
+      "heading": "[:uk]Обери мову[:en]Choose a language[:]",
+      "detail": "[:uk]Почни з першого запитання. Знати свій рівень заздалегідь не потрібно.[:en]Start with the first question. You don’t need to know your level.[:]"
+    },
+    {
+      "heading": "[:uk]Дай відповіді на питання[:en]Answer the questions[:]",
+      "detail": "[:uk]На тебе чекають пригоди Кадо й завдання з граматики, лексики та читання.[:en]Follow Kado’s adventures through grammar, vocabulary and reading questions.[:]"
+    },
+    {
+      "heading": "[:uk]Дізнайся свій рівень[:en]Get your level[:]",
+      "detail": "[:uk]Після останнього питання ми порахуємо відповіді по кожному рівню, а Кадо вдягне костюм твого рівня.[:en]We count your answers in each section. Kado dresses up to match your level.[:]"
+    },
+    {
+      "heading": "[:uk]Перевір рівень з викладачем[:en]Check your level with a teacher[:]",
+      "detail": "[:uk]На безкоштовному пробному уроці викладач уточнить рівень і підбере програму.[:en]A teacher will assess your speaking and suggest a course during a free trial lesson.[:]"
+    }
+  ],
+  "scale": [
+    {
+      "code": "A1",
+      "heading": "[:uk]Початковий[:en]Beginner[:]",
+      "detail": "[:uk]Розумієш і вживаєш прості фрази. Можеш представитися, сказати, звідки ти, і відповісти на базові питання про себе.[:en]You understand and use simple phrases. You can introduce yourself, say where you are from and answer basic questions about yourself.[:]"
+    },
+    {
+      "code": "A2",
+      "heading": "[:uk]Елементарний[:en]Elementary[:]",
+      "detail": "[:uk]Говориш на знайомі теми: покупки, робота, родина. Розумієш короткі оголошення й прості листи.[:en]You can talk about familiar topics such as shopping, work and family. You understand short notices and simple letters.[:]"
+    },
+    {
+      "code": "B1",
+      "heading": "[:uk]Середній[:en]Intermediate[:]",
+      "detail": "[:uk]Впораєшся в більшості ситуацій під час подорожі. Можеш розповісти про досвід і пояснити свою думку.[:en]You can handle most situations while travelling. You can talk about your experience and explain your opinion.[:]"
+    },
+    {
+      "code": "B2",
+      "heading": "[:uk]Вище середнього[:en]Upper-Intermediate[:]",
+      "detail": "[:uk]Вільно спілкуєшся з носіями без великих зусиль. Розумієш статті та фільми на загальні теми.[:en]You communicate with native speakers without much effort. You understand articles and films on general topics.[:]"
+    },
+    {
+      "code": "C1",
+      "heading": "[:uk]Просунутий[:en]Advanced[:]",
+      "detail": "[:uk]Користуєшся мовою гнучко в роботі й навчанні. Розумієш складні тексти і підтекст.[:en]You use the language flexibly at work and in your studies. You understand complex texts and what is written between the lines.[:]"
+    },
+    {
+      "code": "C2",
+      "heading": "[:uk]Досконалий[:en]Proficiency[:]",
+      "detail": "[:uk]Розумієш практично все, що чуєш і читаєш. Висловлюєшся точно, розрізняючи тонкі відтінки значень.[:en]You understand subtle shades of meaning and express yourself precisely.[:]"
+    }
+  ],
+  "cast": [
+    {
+      "costume": "hero",
+      "heading": "[:uk]Герой-початківець[:en]Beginner Hero[:]",
+      "detail": "[:uk]Меч уже в руці, а пригоди тільки починаються. Кожне нове слово додає +1 до сили.[:en]The sword is already in your hand and the adventure is just beginning. Every new word gives you +1 strength.[:]"
+    },
+    {
+      "costume": "super",
+      "heading": "[:uk]Супермен[:en]Superman[:]",
+      "detail": "[:uk]Легко злітаєш над простими розмовами: кафе, магазин, знайомство. Наступна місія: врятувати минулий час.[:en]You fly through simple conversations: cafés, shops, meeting new people. Next mission: save the past tense.[:]"
+    },
+    {
+      "costume": "pilot",
+      "heading": "[:uk]Пілот[:en]Pilot[:]",
+      "detail": "[:uk]Твій літак долетить куди завгодно: подорожі, нові знайомства, листи по роботі. Час набирати висоту в граматиці.[:en]Your plane can take you anywhere: trips, new friends, work emails. Time to gain altitude in grammar.[:]"
+    },
+    {
+      "costume": "detective",
+      "heading": "[:uk]Детектив[:en]Detective[:]",
+      "detail": "[:uk]Помічаєш кожну деталь і розумієш носіїв без перекладача. Лишилось розкрити справу ідіом.[:en]You notice every detail and understand native speakers without a translator. All that is left is to crack the case of the idioms.[:]"
+    },
+    {
+      "costume": "ninja",
+      "heading": "[:uk]Ніндзя[:en]Ninja[:]",
+      "detail": "[:uk]Тихо й непомітно користуєшся мовою майже як рідною. Ніхто й не здогадається, що ти не носій.[:en]Quietly and smoothly, you use the language almost like your own. Nobody will guess you are not a native speaker.[:]"
+    }
+  ],
+  "chapters": [
+    "[:uk]Знайомство з Кадо[:en]Meeting Kado[:]",
+    "[:uk]Прогулянка містом[:en]A walk around the city[:]",
+    "[:uk]Велика подорож[:en]The big trip[:]",
+    "[:uk]Ресторан Кадо[:en]Kado’s restaurant[:]",
+    "[:uk]Сміливий бізнес[:en]A bold business[:]"
+  ],
+  "hello": {
+    "en": "Hello!",
+    "de": "Hallo!",
+    "pl": "Cześć!",
+    "es": "¡Hola!",
+    "fr": "Salut !",
+    "it": "Ciao!",
+    "ja": "こんにちは！",
+    "zh": "你好！",
+    "ar": "مرحبا!",
+    "uk": "Привіт!"
+  },
+  "cheers": [
+    {
+      "phrase": "[:uk]Записав! Летимо далі[:en]Got it! On we fly[:]"
+    },
+    {
+      "phrase": "[:uk]Кадо вже гортає наступну сторінку[:en]Kado is already turning the page[:]"
+    },
+    {
+      "phrase": "[:uk]Не поспішай, Кадо нікуди не тікає[:en]Take your time, Kado isn’t going anywhere[:]"
+    },
+    {
+      "phrase": "[:uk]Кадо зробив ковток чаю і чекає[:en]Kado took a sip of tea and is waiting[:]"
+    },
+    {
+      "phrase": "[:uk]Відповідь у кишені, рухаємось[:en]Answer in the pocket, moving on[:]"
+    },
+    {
+      "phrase": "[:uk]Кадо поправив капелюх і чекає на тебе[:en]Kado straightened his hat and is waiting for you[:]"
+    },
+    {
+      "phrase": "[:uk]Наступне питання вже розминається[:en]The next question is already warming up[:]"
+    },
+    {
+      "phrase": "[:uk]Глибокий вдих, і далі[:en]Deep breath, and on we go[:]"
+    },
+    {
+      "phrase": "[:uk]Кадо тримає для тебе місце в черзі[:en]Kado is saving you a place in the queue[:]"
+    },
+    {
+      "phrase": "[:uk]Ми тебе чекаємо, без жодного таймера[:en]We’re waiting for you, no timer at all[:]"
+    }
+  ],
+  "tips": [
+    {
+      "phrase": "[:uk]Можна відповідати клавішами 1–{keys}[:en]You can answer with keys 1–{keys}[:]"
+    },
+    {
+      "phrase": "[:uk]Не поспішай, таймера немає[:en]Take your time, there is no timer[:]"
+    },
+    {
+      "phrase": "[:uk]Не знаєш? Натисни «Пропустити»[:en]Not sure? Press “Skip”[:]"
+    },
+    {
+      "phrase": "[:uk]Кадо поруч, якщо що[:en]Kado is right here if you need him[:]"
+    }
+  ]
+}

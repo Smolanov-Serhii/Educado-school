@@ -62,8 +62,15 @@ WordPress native postmeta: educado_currency_en (UAH/EUR/USD), pricing_v2_price_r
 # Publication controls storage — 2026-12-12
 
 Per-record sidebar approval and central ACF checkbox list share the existing `options_educado_language_pages_<code>` array of post IDs. No duplicate postmeta flags, schema migrations or approval resets. Sidebar reads current option and merges/removes only its own ID; central list saves the displayed complete selection. Other locale arrays are independent; default Ukrainian remains outside this override UI.
-## Language tests, local review 2026-12-24
+## Language tests
 
-Page 1866 holds the ordered ACF relationship ed_tests to ed_test records 1867–1876. Each stores qTranslate-XT UK/EN title, content and Yoast metadata, plus _ed_test_info, _ed_questions and _ed_results. Each shared bank has five blocks of five questions. The local seed sets publish for browser review and marks content _ed_local_draft. Course IDs and English publication options are environment-specific. The seed is local only.
+| Environment | Hub | Test posts | ACF hub group | ACF test group |
+| --- | --- | --- | --- | --- |
+| Local | 1866 | 1867–1876 | 1878 | 2021 |
+| Production | 1867 (draft) | 1868–1877 | 1878 | 2021 |
 
-The hub relationship stores ordered post IDs under ed_tests with field reference field_ed_tests. The question array stores section, prompt, four options, zero-based correct index and optional reading text. The results array holds five pairs of uk/en recommendations. _ed_test_info.course_id points to a page on the current site. The initial JSON file is a seed, not a live synchronization source. Quiz answers stay in browser memory.
+Resolve records by path and groups by key when moving between sites. The identical group IDs are incidental. The two `acf-field-group` records own 192 `acf-field` rows including tabs and nested fields. `group_ed_test_hub` targets the page template and `group_ed_test_test` targets the post type. The ordered relationship `ed_tests` uses `field_ed_tests`. Each test links to a course through `et_course_id`.
+
+`et_blocks[]` holds the level, chapter, advice and questions. Each question has a category, optional passage, prompt and at least two distinct answers. Exactly one answer has the correct flag. The browser receives a zero-based answer index. The questions are shared across UI languages. The interface and recommendations use qTranslate-XT. Visitor answers stay in browser memory.
+
+`_ed_test_info`, `_ed_questions` and `_ed_results` are retained legacy data. The local converter `scripts/migrate-tests-acf.php` marks completed records with `_et_migrated`. Production was converted from its own records. No ongoing synchronization runs between sites.

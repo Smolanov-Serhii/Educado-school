@@ -1,0 +1,3930 @@
+[
+    {
+        "key": "group_ed_test_hub",
+        "title": "Тести на сторінці",
+        "fields": [
+            {
+                "key": "field_et_hub_tab_0",
+                "label": "Перший екран",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_heading",
+                "label": "Заголовок H1",
+                "name": "et_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_intro",
+                "label": "Вступ",
+                "name": "et_intro",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_minutes",
+                "label": "Орієнтовний час у хвилинах",
+                "name": "et_minutes",
+                "type": "number",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": 15,
+                "min": 1,
+                "rows": 3,
+                "max": "",
+                "step": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_11_44",
+                "label": "Хлібні крихти",
+                "name": "et_hub_11_44",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Хлібні крихти[:en]Breadcrumbs[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_11_127",
+                "label": "Головна",
+                "name": "et_hub_11_127",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Головна[:en]Home[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_11_180",
+                "label": "Тести",
+                "name": "et_hub_11_180",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Тести[:en]Tests[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_14_28",
+                "label": "Тест займає близько {minutes} хвилин, а результат з'явл…",
+                "name": "et_hub_14_28",
+                "type": "textarea",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Тест займає близько {minutes} хвилин, а результат з'являється одразу: твій рівень, що він означає і з якого рівня почати навчання.[:en]Take a free test in about {minutes} minutes. You’ll get your result straight away, along with a description of your level and ideas for what to learn next.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_16_35",
+                "label": "Безкоштовно",
+                "name": "et_hub_16_35",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Безкоштовно[:en]Free[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_16_90",
+                "label": "Без реєстрації",
+                "name": "et_hub_16_90",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Без реєстрації[:en]No registration[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_16_163",
+                "label": "~{minutes} хвилин",
+                "name": "et_hub_16_163",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]~{minutes} хвилин[:en]~{minutes} minutes[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_16_224",
+                "label": "За шкалою CEFR",
+                "name": "et_hub_16_224",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]За шкалою CEFR[:en]CEFR scale[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_19_65",
+                "label": "Обрати тест",
+                "name": "et_hub_19_65",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Обрати тест[:en]Choose a test[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_20_47",
+                "label": "Безкоштовний пробний урок",
+                "name": "et_hub_20_47",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Безкоштовний пробний урок[:en]Free trial lesson[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_23_36",
+                "label": "Швидкий старт",
+                "name": "et_hub_23_36",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Швидкий старт[:en]Quick start[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_tab_15",
+                "label": "Шкала",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_hub_31_42",
+                "label": "Шкала CEFR",
+                "name": "et_hub_31_42",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Шкала CEFR[:en]CEFR scale[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_41_43",
+                "label": "Початковий",
+                "name": "et_hub_41_43",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Початковий[:en]Beginner[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_41_92",
+                "label": "Середній",
+                "name": "et_hub_41_92",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Середній[:en]Intermediate[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_41_143",
+                "label": "Досконалий",
+                "name": "et_hub_41_143",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Досконалий[:en]Proficient[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_tab_20",
+                "label": "Тести",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_ed_tests",
+                "label": "Виберіть тести та перетягніть у потрібному порядку",
+                "name": "ed_tests",
+                "type": "relationship",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "post_type": [
+                    "ed_test"
+                ],
+                "return_format": "id",
+                "filters": [
+                    "search"
+                ],
+                "rows": 3,
+                "taxonomy": [],
+                "min": 0,
+                "max": 0,
+                "elements": []
+            },
+            {
+                "key": "field_et_hub_et_hub_49_26",
+                "label": "Мови",
+                "name": "et_hub_49_26",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Мови[:en]Languages[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_50_16",
+                "label": "Обери тест на рівень мови",
+                "name": "et_hub_50_16",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Обери тест на рівень мови[:en]Choose a language level test[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_57_50",
+                "label": "хв",
+                "name": "et_hub_57_50",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]хв[:en]min[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_57_137",
+                "label": "питань",
+                "name": "et_hub_57_137",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]питань[:en]questions[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_59_26",
+                "label": "Пройти тест",
+                "name": "et_hub_59_26",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Пройти тест[:en]Take the test[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_tab_27",
+                "label": "Персонажі",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_hub_62_39",
+                "label": "Хто ти за рівнем мови?",
+                "name": "et_hub_62_39",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Хто ти за рівнем мови?[:en]Who are you at your level?[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_62_133",
+                "label": "Пройди тест, і Кадо покаже твого персонажа",
+                "name": "et_hub_62_133",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Пройди тест, і Кадо покаже твого персонажа[:en]Take a test to meet your Kado character.[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_cast",
+                "label": "Персонажі",
+                "name": "et_cast",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "field_et_cast_heading",
+                "min": 5,
+                "max": 5,
+                "layout": "block",
+                "button_label": "Додати рядок",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_cast_costume",
+                        "label": "Костюм",
+                        "name": "costume",
+                        "type": "select",
+                        "instructions": "",
+                        "required": false,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "choices": {
+                            "hero": "Герой",
+                            "super": "Супермен",
+                            "pilot": "Пілот",
+                            "detective": "Детектив",
+                            "ninja": "Ніндзя"
+                        },
+                        "rows": 3,
+                        "multiple": 0,
+                        "allow_null": 0,
+                        "default_value": "",
+                        "ui": 0,
+                        "ajax": 0,
+                        "placeholder": "",
+                        "return_format": "value",
+                        "parent_repeater": "field_et_hub_et_cast"
+                    },
+                    {
+                        "key": "field_et_cast_heading",
+                        "label": "Назва",
+                        "name": "heading",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_cast"
+                    },
+                    {
+                        "key": "field_et_cast_detail",
+                        "label": "Опис",
+                        "name": "detail",
+                        "type": "textarea",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "new_lines": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "parent_repeater": "field_et_hub_et_cast"
+                    }
+                ],
+                "rows_per_page": 20
+            },
+            {
+                "key": "field_et_hub_tab_31",
+                "label": "Як проходить тест",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_hub_72_18",
+                "label": "Як проходить тест на рівень мови",
+                "name": "et_hub_72_18",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Як проходить тест на рівень мови[:en]How the level test works[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_80_63",
+                "label": "Обрати тест",
+                "name": "et_hub_80_63",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Обрати тест[:en]Choose a test[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_steps",
+                "label": "Як проходить тест",
+                "name": "et_steps",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "field_et_steps_heading",
+                "min": 1,
+                "max": 0,
+                "layout": "block",
+                "button_label": "Додати рядок",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_steps_heading",
+                        "label": "Назва",
+                        "name": "heading",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_steps"
+                    },
+                    {
+                        "key": "field_et_steps_detail",
+                        "label": "Опис",
+                        "name": "detail",
+                        "type": "textarea",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "new_lines": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "parent_repeater": "field_et_hub_et_steps"
+                    }
+                ],
+                "rows_per_page": 20
+            },
+            {
+                "key": "field_et_hub_tab_35",
+                "label": "Рівні CEFR",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_more_page",
+                "label": "Посилання на курс",
+                "name": "et_more_page",
+                "type": "post_object",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "post_type": [
+                    "page"
+                ],
+                "return_format": "id",
+                "rows": 3,
+                "taxonomy": [],
+                "allow_null": 0,
+                "multiple": 0,
+                "ui": 1
+            },
+            {
+                "key": "field_et_hub_et_hub_89_16",
+                "label": "Рівні володіння мовою за шкалою CEFR",
+                "name": "et_hub_89_16",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Рівні володіння мовою за шкалою CEFR[:en]Language levels on the CEFR scale[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_90_28",
+                "label": "CEFR (загальноєвропейська шкала) ділить знання мови на…",
+                "name": "et_hub_90_28",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]CEFR (загальноєвропейська шкала) ділить знання мови на шість рівнів, від A1 до C2. За нею складають міжнародні іспити, і саме за цими стандартами EDUCADO будує програми курсів.[:en]The Common European Framework of Reference for Languages describes six levels, from A1 to C2. Our CEFR tests cover A1 to C1. Japanese and Chinese use separate scales.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_94_29",
+                "label": "Рівень",
+                "name": "et_hub_94_29",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Рівень[:en]Level[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_94_67",
+                "label": "Назва",
+                "name": "et_hub_94_67",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Назва[:en]Name[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_94_103",
+                "label": "Що вмієш на цьому рівні",
+                "name": "et_hub_94_103",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Що вмієш на цьому рівні[:en]What you can do[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_98_105",
+                "label": "Курси англійської мови →",
+                "name": "et_hub_98_105",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Курси англійської мови →[:en]Explore English courses →[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_scale",
+                "label": "Рівні CEFR",
+                "name": "et_scale",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "field_et_scale_heading",
+                "min": 6,
+                "max": 6,
+                "layout": "block",
+                "button_label": "Додати рядок",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_scale_code",
+                        "label": "Рівень",
+                        "name": "code",
+                        "type": "et_shared",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_scale"
+                    },
+                    {
+                        "key": "field_et_scale_heading",
+                        "label": "Назва",
+                        "name": "heading",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_scale"
+                    },
+                    {
+                        "key": "field_et_scale_detail",
+                        "label": "Опис",
+                        "name": "detail",
+                        "type": "textarea",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "new_lines": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "parent_repeater": "field_et_hub_et_scale"
+                    }
+                ],
+                "rows_per_page": 20
+            },
+            {
+                "key": "field_et_hub_tab_44",
+                "label": "Пробний урок",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_hub_106_18",
+                "label": "Знаєш свій рівень? Перевір його з викладачем безкоштовн…",
+                "name": "et_hub_106_18",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Знаєш свій рівень? Перевір його з викладачем безкоштовно[:en]Check your level with a teacher for free[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_107_30",
+                "label": "На пробному уроці викладач уточнить рівень, допоможе ви…",
+                "name": "et_hub_107_30",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]На пробному уроці викладач уточнить рівень, допоможе визначити мету і підбере програму під тебе.[:en]In your trial lesson, a teacher will check your level and help you choose a course that fits your goals.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_108_36",
+                "label": "30 хвилин онлайн",
+                "name": "et_hub_108_36",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]30 хвилин онлайн[:en]30 minutes online[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_108_96",
+                "label": "Викладачі з рівнем від C1",
+                "name": "et_hub_108_96",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Викладачі з рівнем від C1[:en]Teachers at C1 or above[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_108_171",
+                "label": "Індивідуально або в міні-групі",
+                "name": "et_hub_108_171",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a small group[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_109_140",
+                "label": "Приходь на урок, я познайомлю тебе з викладачем!",
+                "name": "et_hub_109_140",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a trial lesson and I’ll introduce you to your teacher![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_tab_51",
+                "label": "FAQ",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_faq",
+                "label": "Часті запитання",
+                "name": "et_faq",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "field_et_hub_faq_query",
+                "button_label": "Додати запитання",
+                "layout": "block",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_hub_faq_query",
+                        "label": "Запитання",
+                        "name": "query",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_faq"
+                    },
+                    {
+                        "key": "field_et_hub_faq_reply",
+                        "label": "Відповідь",
+                        "name": "reply",
+                        "type": "textarea",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "new_lines": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "parent_repeater": "field_et_hub_et_faq"
+                    }
+                ],
+                "min": 0,
+                "max": 0,
+                "rows_per_page": 20
+            },
+            {
+                "key": "field_et_hub_et_hub_119_16",
+                "label": "Часті запитання про тести на рівень мови",
+                "name": "et_hub_119_16",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Часті запитання про тести на рівень мови[:en]Language test FAQ[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_hub_120_133",
+                "label": "Не знайшов відповіді? Запитай на пробному уроці, там ус…",
+                "name": "et_hub_120_133",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Не знайшов відповіді? Запитай на пробному уроці, там усе розкажуть.[:en]Still have questions? Ask your teacher during the trial lesson.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_tab_55",
+                "label": "Статті",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_articles",
+                "label": "Статті блогу",
+                "name": "et_articles",
+                "type": "relationship",
+                "instructions": "Залиште порожнім, щоб показати три останні статті.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "post_type": [
+                    "post"
+                ],
+                "return_format": "id",
+                "rows": 3,
+                "taxonomy": [],
+                "min": 0,
+                "max": 0,
+                "filters": [
+                    "search",
+                    "post_type",
+                    "taxonomy"
+                ],
+                "elements": []
+            },
+            {
+                "key": "field_et_hub_et_hub_130_40",
+                "label": "Корисні статті про вивчення мов",
+                "name": "et_hub_130_40",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Корисні статті про вивчення мов[:en]Language learning articles[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_tab_58",
+                "label": "Тексти тестування",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_category_g",
+                "label": "Граматика",
+                "name": "et_category_g",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Граматика[:en]Grammar[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_category_v",
+                "label": "Лексика",
+                "name": "et_category_v",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Лексика[:en]Vocabulary[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_category_r",
+                "label": "Читання",
+                "name": "et_category_r",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Читання[:en]Reading[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_tips",
+                "label": "Підказки",
+                "name": "et_tips",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "min": 1,
+                "layout": "table",
+                "button_label": "Додати рядок",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_tips_phrase",
+                        "label": "Фраза",
+                        "name": "phrase",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_tips"
+                    }
+                ],
+                "max": 0,
+                "rows_per_page": 20,
+                "collapsed": ""
+            },
+            {
+                "key": "field_et_hub_et_cheers",
+                "label": "Підбадьорення",
+                "name": "et_cheers",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "min": 1,
+                "layout": "table",
+                "button_label": "Додати рядок",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_cheers_phrase",
+                        "label": "Фраза",
+                        "name": "phrase",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_hub_et_cheers"
+                    }
+                ],
+                "max": 0,
+                "rows_per_page": 20,
+                "collapsed": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_0",
+                "label": "Кадо",
+                "name": "et_ui_0",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Кадо[:en]Kado[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_1",
+                "label": "Попереду останнє питання!",
+                "name": "et_ui_1",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Попереду останнє питання![:en]One last question to go![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_2",
+                "label": "Половина позаду, ми на екваторі!",
+                "name": "et_ui_2",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Половина позаду, ми на екваторі![:en]Halfway there, we’re at the equator![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_3",
+                "label": "Костюми Кадо",
+                "name": "et_ui_3",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Костюми Кадо[:en]Kado’s costumes[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_4",
+                "label": "Ще не розблоковано",
+                "name": "et_ui_4",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Ще не розблоковано[:en]Not unlocked yet[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_5",
+                "label": "Останнє питання! Кадо вже приміряє костюми",
+                "name": "et_ui_5",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Останнє питання! Кадо вже приміряє костюми[:en]Last question! Kado is already trying on costumes[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_6",
+                "label": "Почнемо з простого. Можна клавішами 1–{keys}",
+                "name": "et_ui_6",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Почнемо з простого. Можна клавішами 1–{keys}[:en]Let’s start simple. You can use keys 1–{keys}[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_7",
+                "label": "Новий розділ, питання стають цікавішими!",
+                "name": "et_ui_7",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Новий розділ, питання стають цікавішими![:en]New chapter, the questions get more interesting![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_8",
+                "label": "Друга половина, Кадо вже пакує валізу назад",
+                "name": "et_ui_8",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Друга половина, Кадо вже пакує валізу назад[:en]Second half, Kado is packing his suitcase to go home[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_9",
+                "label": "Далі",
+                "name": "et_ui_9",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Далі[:en]Next[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_10",
+                "label": "Пропускаємо. Це питання зарахується як без відповіді",
+                "name": "et_ui_10",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Пропускаємо. Це питання зарахується як без відповіді[:en]Skipping. This question will count as unanswered[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_11",
+                "label": "Готовий дізнатися свій рівень?",
+                "name": "et_ui_11",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Готовий дізнатися свій рівень?[:en]Ready to find out your level?[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_12",
+                "label": "Обирати рівень не треба. Просто відповідай на питання:…",
+                "name": "et_ui_12",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Обирати рівень не треба. Просто відповідай на питання: вони йдуть від простих до складних, а рівень ми визначимо наприкінці. Якщо питання заскладне, обирай варіант, який здається найближчим.[:en]You don’t need to choose a level. Just answer the questions: they go from easy to hard, and we’ll work out your level at the end. If a question is too hard, choose the option that seems closest or skip it.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_13",
+                "label": "Почати тест",
+                "name": "et_ui_13",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Почати тест[:en]Start the test[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_14",
+                "label": "питань про пригоди Кадо",
+                "name": "et_ui_14",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]питань про пригоди Кадо[:en]questions about Kado’s adventures[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_15",
+                "label": "рівнів",
+                "name": "et_ui_15",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]рівнів[:en]levels[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_16",
+                "label": "хвилин на весь тест",
+                "name": "et_ui_16",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]хвилин на весь тест[:en]minutes for the whole test[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_17",
+                "label": "костюмів Кадо, один із них твій",
+                "name": "et_ui_17",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]костюмів Кадо, один із них твій[:en]Kado costumes, and one of them is yours[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_18",
+                "label": "Розділ",
+                "name": "et_ui_18",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Розділ[:en]Chapter[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_19",
+                "label": "з",
+                "name": "et_ui_19",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]з[:en]of[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_20",
+                "label": "Прочитай текст і обери відповідь",
+                "name": "et_ui_20",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Прочитай текст і обери відповідь[:en]Read the text and choose the answer[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_21",
+                "label": "Обери варіант, який підходить",
+                "name": "et_ui_21",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Обери варіант, який підходить[:en]Choose the option that fits[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_22",
+                "label": "Назад",
+                "name": "et_ui_22",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Назад[:en]Back[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_23",
+                "label": "Клавіша S",
+                "name": "et_ui_23",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Клавіша S[:en]S key[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_24",
+                "label": "Пропустити",
+                "name": "et_ui_24",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Пропустити[:en]Skip[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_25",
+                "label": "Розбір помилок",
+                "name": "et_ui_25",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Розбір помилок[:en]Your mistakes[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_26",
+                "label": "Жодної помилки! Кадо аплодує стоячи.",
+                "name": "et_ui_26",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Жодної помилки! Кадо аплодує стоячи.[:en]Not a single mistake! Kado is giving you a standing ovation.[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_27",
+                "label": "Розбір помилок",
+                "name": "et_ui_27",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Розбір помилок[:en]Your mistakes[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_28",
+                "label": "з",
+                "name": "et_ui_28",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]з[:en]of[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_29",
+                "label": "пропущено",
+                "name": "et_ui_29",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]пропущено[:en]skipped[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_30",
+                "label": "без відповіді",
+                "name": "et_ui_30",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]без відповіді[:en]no answer[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_31",
+                "label": "Ти на самому початку шляху, і це найкращий момент почат…",
+                "name": "et_ui_31",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Ти на самому початку шляху, і це найкращий момент почати! Викладач на пробному уроці допоможе стартувати з нуля.[:en]You are at the very beginning, and it’s the best time to start! A teacher will help you start from scratch at a trial lesson.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_32",
+                "label": "Тест завершено",
+                "name": "et_ui_32",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Тест завершено[:en]Test complete[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_33",
+                "label": "орієнтовно",
+                "name": "et_ui_33",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]орієнтовно[:en]estimated[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_34",
+                "label": "Шкала",
+                "name": "et_ui_34",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Шкала[:en]Scale:[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_35",
+                "label": "Твій мовний персонаж",
+                "name": "et_ui_35",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Твій мовний персонаж[:en]Your language character[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_36",
+                "label": "Скопіювати результат для друзів",
+                "name": "et_ui_36",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Скопіювати результат для друзів[:en]Copy my result for friends[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_37",
+                "label": "Як ти впорався з кожним рівнем",
+                "name": "et_ui_37",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Як ти впорався з кожним рівнем[:en]How you did at each level[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_38",
+                "label": "Правильні відповіді по рівнях",
+                "name": "et_ui_38",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Правильні відповіді по рівнях[:en]Correct answers by level[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_39",
+                "label": "Що варто потренувати",
+                "name": "et_ui_39",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Що варто потренувати[:en]What to practise next[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_40",
+                "label": "Перевірити рівень з викладачем",
+                "name": "et_ui_40",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Перевірити рівень з викладачем[:en]Check my level with a teacher[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_41",
+                "label": "Пройти ще раз",
+                "name": "et_ui_41",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Пройти ще раз[:en]Take it again[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_42",
+                "label": "Тести з інших мов",
+                "name": "et_ui_42",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Тести з інших мов[:en]Tests in other languages[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_43",
+                "label": "Скопійовано!",
+                "name": "et_ui_43",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Скопійовано![:en]Copied![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_44",
+                "label": "Перевір номер телефону",
+                "name": "et_ui_44",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Перевір номер телефону[:en]Check your phone number[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_45",
+                "label": "Дякуємо за заявку!",
+                "name": "et_ui_45",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Дякуємо за заявку![:en]Thank you for booking![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_46",
+                "label": "Не вдалося надіслати заявку. Спробуй ще раз.",
+                "name": "et_ui_46",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Не вдалося надіслати заявку. Спробуй ще раз.[:en]Could not send your request. Please try again.[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_47",
+                "label": "Ще {rem} питання, і фініш!",
+                "name": "et_ui_47",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Ще {rem} питання, і фініш![:en]{rem} more questions to the finish![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_48",
+                "label": "Я Кадо, і я їду {city}! Допоможеш мені з {ins} мовою? А…",
+                "name": "et_ui_48",
+                "type": "textarea",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Я Кадо, і я їду {city}! Допоможеш мені з {ins} мовою? А в кінці я покажу, хто ти: герой, супермен чи ніндзя.[:en]I’m Kado, and I’m going to {destination}! Will you help me with my {en}? At the end I’ll show you who you are: a hero, Superman or a ninja.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_49",
+                "label": "Рівень {LVTESTLVforgivenlv} вийшов трохи слабшим, але {…",
+                "name": "et_ui_49",
+                "type": "textarea",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Рівень {LVTESTLVforgivenlv} вийшов трохи слабшим, але {LVTESTLVforgivenNextlv} ти пройшов упевнено, тому ми його зарахували.[:en]Level {LVTESTLVforgivenlv} was a little weaker, but you passed {LVTESTLVforgivenNextlv} with confidence, so we counted it.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_50",
+                "label": "Твій рівень {gen}",
+                "name": "et_ui_50",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Твій рівень {gen}[:en]Your {en} level[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_51",
+                "label": "{total} з {qslength} правильних відповідей",
+                "name": "et_ui_51",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]{total} з {qslength} правильних відповідей[:en]{total} of {qslength} correct answers[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_52",
+                "label": "Ти — {pt}!",
+                "name": "et_ui_52",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Ти — {pt}![:en]You are the {pt}![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_53",
+                "label": "Рівень зараховується, якщо правильно хоча б {pass}% від…",
+                "name": "et_ui_53",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Рівень зараховується, якщо правильно хоча б {pass}% відповідей.[:en]A level counts if at least {pass}% of answers are correct.[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_ui_54",
+                "label": "Мій рівень {gen} за тестом EDUCADO: {LVlv} ({scaleName}…",
+                "name": "et_ui_54",
+                "type": "textarea",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Мій рівень {gen} за тестом EDUCADO: {LVlv} ({scaleName}). Я {pt}! А ти хто? educado.school[:en]My {en} level in the EDUCADO test: {LVlv} ({scaleName}). I’m the {pt}! Who are you? educado.school[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_hub_tab_119",
+                "label": "Форма заявки",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_hub_et_privacy",
+                "label": "Сторінка з політикою конфіденційності",
+                "name": "et_privacy",
+                "type": "post_object",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "post_type": [
+                    "page"
+                ],
+                "return_format": "id",
+                "rows": 3,
+                "taxonomy": [],
+                "allow_null": 0,
+                "multiple": 0,
+                "ui": 1
+            },
+            {
+                "key": "field_et_hub_et_trial_4_58",
+                "label": "Пробний урок —",
+                "name": "et_trial_4_58",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Пробний урок — [:en]Trial lesson — [:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_8_33",
+                "label": "Ім’я",
+                "name": "et_trial_8_33",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Ім’я[:en]Name[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_9_33",
+                "label": "Телефон",
+                "name": "et_trial_9_33",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Телефон[:en]Phone[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_12_33",
+                "label": "Мова",
+                "name": "et_trial_12_33",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Мова[:en]Language[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_17_33",
+                "label": "Рівень з тесту (необов’язково)",
+                "name": "et_trial_17_33",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Рівень з тесту (необов’язково)[:en]Test level (optional)[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_17_139",
+                "label": "Не знаю",
+                "name": "et_trial_17_139",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Не знаю[:en]Not sure[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_19_29",
+                "label": "Натискаючи кнопку, я приймаю",
+                "name": "et_trial_19_29",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Натискаючи кнопку, я приймаю[:en]By booking, I agree to the[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_19_173",
+                "label": "Положення про обробку і захист персональних даних",
+                "name": "et_trial_19_173",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Положення про обробку і захист персональних даних[:en]privacy policy[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_hub_et_trial_20_42",
+                "label": "Записатися на пробний урок",
+                "name": "et_trial_20_42",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Записатися на пробний урок[:en]Book a trial lesson[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "template-tests.php"
+                }
+            ]
+        ],
+        "menu_order": -20,
+        "position": "acf_after_title",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": [
+            "the_content"
+        ],
+        "active": true,
+        "description": "",
+        "show_in_rest": false
+    },
+    {
+        "key": "group_ed_test_test",
+        "title": "Тест на рівень мови",
+        "fields": [
+            {
+                "key": "field_et_test_tab_0",
+                "label": "Перший екран",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_test_et_heading",
+                "label": "Заголовок H1",
+                "name": "et_heading",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_intro",
+                "label": "Вступ",
+                "name": "et_intro",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_test_et_minutes",
+                "label": "Орієнтовний час у хвилинах",
+                "name": "et_minutes",
+                "type": "number",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": 15,
+                "min": 1,
+                "rows": 3,
+                "max": "",
+                "step": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_8_42",
+                "label": "Хлібні крихти",
+                "name": "et_test_8_42",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Хлібні крихти[:en]Breadcrumbs[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_8_125",
+                "label": "Головна",
+                "name": "et_test_8_125",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Головна[:en]Home[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_8_224",
+                "label": "Тести",
+                "name": "et_test_8_224",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Тести[:en]Tests[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_11_49",
+                "label": "Безкоштовно",
+                "name": "et_test_11_49",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Безкоштовно[:en]Free[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_11_104",
+                "label": "Без реєстрації",
+                "name": "et_test_11_104",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Без реєстрації[:en]No registration[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_11_177",
+                "label": "~{minutes} хвилин",
+                "name": "et_test_11_177",
+                "type": "text",
+                "instructions": "Збережіть позначки у фігурних дужках у кожній мовній версії.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]~{minutes} хвилин[:en]~{minutes} minutes[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_tab_card",
+                "label": "Картка тесту",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_test_et_scale_name",
+                "label": "Шкала оцінювання",
+                "name": "et_scale_name",
+                "type": "select",
+                "instructions": "Виберіть шкалу для цього тесту.",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "choices": {
+                    "CEFR": "CEFR (A1–C1)",
+                    "JLPT": "JLPT (N5–N1)",
+                    "HSK": "HSK (1–6)"
+                },
+                "rows": 3,
+                "multiple": 0,
+                "allow_null": 0,
+                "default_value": "",
+                "ui": 0,
+                "ajax": 0,
+                "placeholder": "",
+                "return_format": "value"
+            },
+            {
+                "key": "field_et_test_et_native",
+                "label": "Назва на картці мовою оригіналу",
+                "name": "et_native",
+                "type": "et_shared",
+                "instructions": "Наприклад, English або Deutsch.",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_hello",
+                "label": "Привітання Кадо",
+                "name": "et_hello",
+                "type": "et_shared",
+                "instructions": "Репліка персонажа на початку тесту, наприклад Hello!",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_name",
+                "label": "Назва мови",
+                "name": "et_name",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_card",
+                "label": "Заголовок картки",
+                "name": "et_card",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_city",
+                "label": "Куди їде Кадо",
+                "name": "et_city",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_gen",
+                "label": "Назва мови в родовому відмінку",
+                "name": "et_gen",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_ins",
+                "label": "Назва мови в орудному відмінку",
+                "name": "et_ins",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_course_label",
+                "label": "Текст посилання на курс",
+                "name": "et_course_label",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "rows": 3,
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_course_id",
+                "label": "Сторінка курсу",
+                "name": "et_course_id",
+                "type": "post_object",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "post_type": [
+                    "page"
+                ],
+                "return_format": "id",
+                "rows": 3,
+                "taxonomy": [],
+                "allow_null": 0,
+                "multiple": 0,
+                "ui": 1
+            },
+            {
+                "key": "field_et_test_tab_questions",
+                "label": "Запитання та відповіді",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_test_et_pass",
+                "label": "Прохідний відсоток для кожного рівня",
+                "name": "et_pass",
+                "type": "number",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": 60,
+                "min": 1,
+                "max": 100,
+                "rows": 3,
+                "step": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_blocks",
+                "label": "Розділи за рівнями",
+                "name": "et_blocks",
+                "type": "repeater",
+                "instructions": "Для кожного рівня додайте потрібну кількість завдань. Тексти завдань і відповіді спільні для обох мов сайту.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "min": 1,
+                "max": 5,
+                "collapsed": "field_et_block_level",
+                "button_label": "Додати рівень",
+                "layout": "block",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_block_chapter",
+                        "label": "Назва розділу",
+                        "name": "chapter",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_test_et_blocks"
+                    },
+                    {
+                        "key": "field_et_block_level",
+                        "label": "Позначення рівня",
+                        "name": "level",
+                        "type": "et_shared",
+                        "instructions": "Наприклад, A1, N5 або HSK 1. Розмістіть розділи від простого до складного.",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_test_et_blocks"
+                    },
+                    {
+                        "key": "field_et_block_advice",
+                        "label": "Порада після тесту",
+                        "name": "advice",
+                        "type": "textarea",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "new_lines": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "parent_repeater": "field_et_test_et_blocks"
+                    },
+                    {
+                        "key": "field_et_block_questions",
+                        "label": "Запитання",
+                        "name": "questions",
+                        "type": "repeater",
+                        "instructions": "",
+                        "required": false,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "min": 1,
+                        "collapsed": "field_et_q_prompt",
+                        "button_label": "Додати запитання",
+                        "layout": "block",
+                        "rows": 3,
+                        "sub_fields": [
+                            {
+                                "key": "field_et_q_category",
+                                "label": "Тип завдання",
+                                "name": "category",
+                                "type": "select",
+                                "instructions": "",
+                                "required": false,
+                                "conditional_logic": false,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "choices": {
+                                    "g": "Граматика",
+                                    "v": "Лексика",
+                                    "r": "Читання"
+                                },
+                                "rows": 3,
+                                "multiple": 0,
+                                "allow_null": 0,
+                                "default_value": "",
+                                "ui": 0,
+                                "ajax": 0,
+                                "placeholder": "",
+                                "return_format": "value",
+                                "parent_repeater": "field_et_block_questions"
+                            },
+                            {
+                                "key": "field_et_q_passage",
+                                "label": "Текст для читання",
+                                "name": "passage",
+                                "type": "et_passage",
+                                "instructions": "",
+                                "required": false,
+                                "conditional_logic": false,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "rows": 3,
+                                "default_value": "",
+                                "new_lines": "",
+                                "maxlength": "",
+                                "placeholder": "",
+                                "parent_repeater": "field_et_block_questions"
+                            },
+                            {
+                                "key": "field_et_q_prompt",
+                                "label": "Запитання",
+                                "name": "prompt",
+                                "type": "et_shared",
+                                "instructions": "Пропуск у реченні позначте трьома підкресленнями ___.",
+                                "required": 1,
+                                "conditional_logic": false,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "rows": 3,
+                                "default_value": "",
+                                "maxlength": "",
+                                "placeholder": "",
+                                "prepend": "",
+                                "append": "",
+                                "parent_repeater": "field_et_block_questions"
+                            },
+                            {
+                                "key": "field_et_q_answers",
+                                "label": "Відповіді",
+                                "name": "answers",
+                                "type": "repeater",
+                                "instructions": "Позначте одну правильну відповідь. Варіанти перемішуються під час тесту.",
+                                "required": false,
+                                "conditional_logic": false,
+                                "wrapper": {
+                                    "width": "",
+                                    "class": "",
+                                    "id": ""
+                                },
+                                "layout": "table",
+                                "min": 2,
+                                "button_label": "Додати відповідь",
+                                "rows": 3,
+                                "sub_fields": [
+                                    {
+                                        "key": "field_et_a_option",
+                                        "label": "Варіант",
+                                        "name": "option",
+                                        "type": "et_shared",
+                                        "instructions": "",
+                                        "required": 1,
+                                        "conditional_logic": false,
+                                        "wrapper": {
+                                            "width": "",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "rows": 3,
+                                        "default_value": "",
+                                        "maxlength": "",
+                                        "placeholder": "",
+                                        "prepend": "",
+                                        "append": "",
+                                        "parent_repeater": "field_et_q_answers"
+                                    },
+                                    {
+                                        "key": "field_et_a_correct",
+                                        "label": "Правильна",
+                                        "name": "correct",
+                                        "type": "true_false",
+                                        "instructions": "",
+                                        "required": false,
+                                        "conditional_logic": false,
+                                        "wrapper": {
+                                            "width": "20",
+                                            "class": "",
+                                            "id": ""
+                                        },
+                                        "ui": 1,
+                                        "rows": 3,
+                                        "default_value": 0,
+                                        "message": "",
+                                        "ui_on_text": "",
+                                        "ui_off_text": "",
+                                        "parent_repeater": "field_et_q_answers"
+                                    }
+                                ],
+                                "max": 0,
+                                "rows_per_page": 20,
+                                "collapsed": "",
+                                "parent_repeater": "field_et_block_questions"
+                            }
+                        ],
+                        "max": 0,
+                        "rows_per_page": 20,
+                        "parent_repeater": "field_et_test_et_blocks"
+                    }
+                ],
+                "rows_per_page": 20
+            },
+            {
+                "key": "field_et_test_tab_24",
+                "label": "Пробний урок",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_test_et_test_27_18",
+                "label": "Перевір свій рівень з викладачем безкоштовно",
+                "name": "et_test_27_18",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Перевір свій рівень з викладачем безкоштовно[:en]Check your level with a teacher for free[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_28_30",
+                "label": "Онлайн-тест показує рівень граматики і лексики. На проб…",
+                "name": "et_test_28_30",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Онлайн-тест показує рівень граматики і лексики. На пробному уроці викладач послухає, як ти говориш, і скаже, з якого рівня почати курс.[:en]The online test checks your grammar, vocabulary and reading. In a trial lesson, a teacher will listen to you speak and recommend a starting level.[:]",
+                "rows": 3,
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_et_test_et_test_29_36",
+                "label": "30 хвилин онлайн",
+                "name": "et_test_29_36",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]30 хвилин онлайн[:en]30 minutes online[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_29_96",
+                "label": "Викладачі з рівнем від C1",
+                "name": "et_test_29_96",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Викладачі з рівнем від C1[:en]Teachers at C1 or above[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_29_171",
+                "label": "Індивідуально або в міні-групі",
+                "name": "et_test_29_171",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a small group[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_30_140",
+                "label": "Приходь на урок, я познайомлю тебе з викладачем!",
+                "name": "et_test_30_140",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a trial lesson and I’ll introduce you to your teacher![:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_tab_31",
+                "label": "FAQ",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_test_et_faq",
+                "label": "Часті запитання",
+                "name": "et_faq",
+                "type": "repeater",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "collapsed": "field_et_test_faq_query",
+                "button_label": "Додати запитання",
+                "layout": "block",
+                "rows": 3,
+                "sub_fields": [
+                    {
+                        "key": "field_et_test_faq_query",
+                        "label": "Запитання",
+                        "name": "query",
+                        "type": "text",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": "",
+                        "parent_repeater": "field_et_test_et_faq"
+                    },
+                    {
+                        "key": "field_et_test_faq_reply",
+                        "label": "Відповідь",
+                        "name": "reply",
+                        "type": "textarea",
+                        "instructions": "",
+                        "required": 1,
+                        "conditional_logic": false,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "rows": 3,
+                        "default_value": "",
+                        "new_lines": "",
+                        "maxlength": "",
+                        "placeholder": "",
+                        "parent_repeater": "field_et_test_et_faq"
+                    }
+                ],
+                "min": 0,
+                "max": 0,
+                "rows_per_page": 20
+            },
+            {
+                "key": "field_et_test_et_test_39_78",
+                "label": "Часті запитання",
+                "name": "et_test_39_78",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Часті запитання[:en]Frequently asked questions[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_tab_34",
+                "label": "Посилання",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "placement": "top",
+                "rows": 3,
+                "endpoint": 0
+            },
+            {
+                "key": "field_et_test_et_test_47_68",
+                "label": "← Всі тести на рівень мови",
+                "name": "et_test_47_68",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]← Всі тести на рівень мови[:en]← All language tests[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_47_143",
+                "label": "Вибери іншу мову й перевір свої знання.",
+                "name": "et_test_47_143",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Вибери іншу мову й перевір свої знання.[:en]Choose another language to test your skills.[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_et_test_et_test_48_127",
+                "label": "Індивідуально або в міні-групах, онлайн",
+                "name": "et_test_48_127",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "[:uk]Індивідуально або в міні-групах, онлайн[:en]Online, one-to-one or in a small group[:]",
+                "rows": 3,
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "ed_test"
+                }
+            ]
+        ],
+        "menu_order": -20,
+        "position": "acf_after_title",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": [
+            "the_content"
+        ],
+        "active": true,
+        "description": "",
+        "show_in_rest": false
+    }
+]

@@ -1,7 +1,7 @@
 {
   "project": "D:\\OSPanel\\home\\educado-school.loc",
   "languages": {
-    "PHP": 7644,
+    "PHP": 7647,
     "HTML": 87,
     "Python": 4,
     "PowerShell": 1,
@@ -11,7 +11,7 @@
     "Shell": 4,
     "TypeScript": 1
   },
-  "files": 9470,
+  "files": 9473,
   "created": [],
   "inventory_truncated": false,
   "index": "passed",
