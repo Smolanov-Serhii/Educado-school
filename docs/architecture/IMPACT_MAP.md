@@ -132,3 +132,9 @@ Forms submit to `ed_callback`. Read the AJAX URL via `getAttribute('action')` be
 For rollback, check for later edits and export current field groups first. Restore only affected theme files and corresponding definitions from the matching release. Avoid duplicate PHP and database registrations. Preserve live records and unrelated changes. Recheck the hub status, both locales, variable answer counts, scoring, links, metadata and UTM attribution.
 
 Breadcrumb cleanup used backup D:/Educado-backups/ed-crumb-2412. Verified 22 local pages, 20 production pages and the draft preview. Remaining ACF group settings matched across sites.
+
+### Light theme and bilingual copy, 2026-12-24
+
+Light theme review on local WordPress covered the hub, cards, form controls, mobile questions and quiz results. The palette change needs only tests.css on deployment. Its version comes from filemtime.
+
+Production light palette and bilingual copy deployed. Backups in D:/Educado-backups/tests-light-20261224-174852 and D:/Educado-backups/ed-copy-2412. Purged LiteSpeed and verified all 22 URLs, original question banks and metadata. Chrome confirmed the hub, English test and six secondary CEFR names.

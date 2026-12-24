@@ -109,7 +109,7 @@ function kado({pose='stand',mood='smile',size=100,outfit='',say=''}={}){
 /* fun result persona per level; Kado wears the matching outfit */
 const confetti=()=>Array.from({length:16},(_,k)=>{const a=k/16*Math.PI*2,r=60+Math.random()*55;return `<i style="--x:${(Math.cos(a)*r).toFixed(0)}px;--y:${(Math.sin(a)*r).toFixed(0)}px;--r:${(Math.random()*360).toFixed(0)}deg;background:${['#d3d360','#ffffff','#ffd23f','#e9967a'][k%4]};animation-delay:${(Math.random()*.15).toFixed(2)}s"></i>`}).join('');
 root.querySelectorAll('[data-kado]').forEach(el=>el.innerHTML=kado({pose:el.dataset.kado,mood:el.dataset.mood||'smile',size:+el.dataset.size||100}));
-const CEFR=data.scale.map((row,i)=>({lv:esc(row.code),name:esc(row.heading),can:esc(row.detail),tier:'AABBCC'[i]}));
+const CEFR=data.scale.map((row,i)=>({lv:esc(row.code),name:esc(row.heading),english:row.english?esc(row.english):'',can:esc(row.detail),tier:'AABBCC'[i]}));
 const TEST_LV=data.blocks;
 root.style.setProperty('--level-count',TEST_LV.length||5);
 const blockAt=i=>TEST_LV.findIndex(block=>i>=block.start && i<block.start+block.count);
@@ -216,7 +216,7 @@ function renderQuiz(){
         </div>
         <div class="parts">
           <div><b>${n}</b><span>${label('ui_14')}</span></div>
-          <div><b>${TEST_LV.length}</b><span>${label('ui_15')}</span></div>
+          <div><b>${TEST_LV.length}</b><span>${label('ui_15',{first:esc(TEST_LV[0].level),last:esc(TEST_LV[TEST_LV.length-1].level)})}</span></div>
           <div><b class="tbc">~${lang.minutes}</b><span>${label('ui_16')}</span></div>
           <div><b>${TEST_LV.length}</b><span>${label('ui_17')}</span></div>
         </div>
@@ -338,7 +338,7 @@ function ladderTo(i,talk){
 ladBtns.forEach((b,i)=>{b.onmouseenter=b.onfocus=b.onclick=()=>ladderTo(i,true)});
 ladderTo(2,false);
 
-$('#cefr-body').innerHTML=CEFR.map(c=>`<tr><td><span class="lvl-chip t-${c.tier}">${c.lv}</span></td><td class="name">${c.name}</td><td class="can">${c.can}</td></tr>`).join('');
+$('#cefr-body').innerHTML=CEFR.map(c=>`<tr><td><span class="lvl-chip t-${c.tier}">${c.lv}</span></td><td class="name">${c.name}${c.english?'<small>'+c.english+'</small>':''}</td><td class="can">${c.can}</td></tr>`).join('');
 
 } else if (data.questions.length > 0) {
     state=newState();

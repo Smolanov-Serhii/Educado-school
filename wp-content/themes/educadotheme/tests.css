@@ -3,10 +3,30 @@
   --ui:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --r-lg:32px;--r-md:22px;--r-sm:14px;
   --wrap:1180px;
-  --bg:#121210;--surface:#1b1b18;--card:#20201c;--fg:#efefe7;--muted:#a6a698;--line:#2f2f29;
-  --olive:#73731f;--olive-deep:#5c5c18;--olive-text:#d3d360;--olive-fg:#f6f6ea;--lime:#d3d360;--lime-soft:rgba(211,211,96,.16);--plate:rgba(211,211,96,.3);
-  --ink:#24241f;--ink-fg:#f2f2ea;--ink-muted:#a6a698;--btn:#d3d360;--btn-fg:#161616;--bad:#e8866d;--blank:#e8c84a;--blank-soft:rgba(232,200,74,.14);--blank-fill:rgba(232,200,74,.26);--ok:#a3c25a;--ok-soft:rgba(163,194,90,.16);--bad-soft:rgba(232,134,109,.16);--note:#e2c34a;
-  --glass:rgba(18,18,16,.75);--shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px -12px rgba(0,0,0,.6);color-scheme:dark}
+  --bg:#ffffff;
+  --surface:#f3f3f3;
+  --card:#ffffff;
+  --fg:#161616;
+  --muted:#5c5c5c;
+  --line:#e2e2e2;
+  --olive:#8f8f2d;
+  --olive-deep:#4a4a24;
+  --olive-text:#8f8f2d;
+  --olive-fg:#ffffff;
+  --lime:#d3d360;
+  --lime-soft:rgba(211,211,96,.5);--plate:rgba(211,211,96,.5);
+  --peach:#d8b79f;
+  --ink:#161616;
+  --ink-fg:#ffffff;
+  --ink-muted:#b4b4b4;
+  --btn:#161616;
+  --btn-fg:#ffffff;
+  --bad:#c0472f;--blank:#efce4a;--blank-soft:rgba(239,206,74,.18);--blank-fill:rgba(239,206,74,.34);--ok:#4f7a28;--ok-soft:rgba(79,122,40,.13);--bad-soft:rgba(192,71,47,.11);
+  --note:#a88300;
+  --glass:rgba(255,255,255,.8);
+  --shadow:0 1px 2px rgba(22,22,22,.04),0 12px 32px -12px rgba(22,22,22,.12);
+  color-scheme:light;
+}
 .ed-tests{background:var(--bg);color:var(--fg);font:16px/1.6 var(--ui);padding-top:0}
 @scope (.ed-tests) {
 button,input,select{font:inherit;color:inherit}
@@ -412,7 +432,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 body:has(.ed-tests) .ed-header{background:#fff}
 body:has(.ed-tests) .ed-tests-menu>a{text-decoration:underline;text-underline-offset:4px}
 .ed-tests :is(#ed-test-trial,#choose){scroll-margin-top:var(--tests-offset,220px)}
-.ed-tests :focus-visible{outline:2px solid #d3d360;outline-offset:3px}
+.ed-tests :focus-visible{outline:2px solid var(--olive-deep);outline-offset:3px}
 .ed-tests .card .go-text{display:flex;align-items:center;gap:8px}
 .ed-tests .hero .quick-row{gap:8px}
 .ed-tests .test-form{margin:0}

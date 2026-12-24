@@ -65,10 +65,14 @@ Final store catalog state (2026-11-25): original per-language content restored (
 WordPress 7.2; qTranslate-XT release header 3.16.2 (the distributed runtime constant still says 3.16.1), with ACF/Yoast modules. `functions.php` loads `inc/multilingual.php` before setup; it supplies the static ACF options catalog, language switcher, media text adapters and raw Yoast metadata presenters. Root/parts/template consumers use `educado_text()`; custom SEO cleanup selects the language before stripping HTML. The release was deployed on 2026-12-12; EN remains authenticated preview. Source fields are translated, while text baked into some raster images and semantic SEO refinement remain separate work. See [multilingual architecture](MULTILINGUAL_ARCHITECTURE.md), [production release](../MULTILINGUAL-PRODUCTION-RELEASE-2026-12-12.md) and [employee instructions](../instructions/README.md).
 ## Language tests
 
-The production hub is a draft. Ten published tests have direct URLs under `/tests/{slug}/`. The hub uses `template-tests.php` and the `ed_test` post type uses `single-ed_test.php`. Both reuse the store header and footer. The shared menu reads the ordered selection through `ed_tests_list()`. Guests see no hub links while the hub is a draft. An editor can preview its cards.
+The production hub is published. Ten published tests have direct URLs under `/tests/{slug}/`. The hub uses `template-tests.php` and the `ed_test` post type uses `single-ed_test.php`. Both reuse the store header and footer. The shared menu reads the ordered selection through `ed_tests_list()`. Guests see no hub links while the hub is a draft. An editor can preview its cards.
 
 `functions.php` loads `inc/tests.php` and `inc/test-fields.php`. WordPress stores both editable ACF groups. The theme registers the shared question field types, validates answers and reads content. A scoped query filter keeps qTranslate-XT from translating serialized ACF settings before ACF reads them. The interface follows the page locale. The course slug determines the exercise language, with the test slug as fallback and `und` for unknown languages. Yoast owns the title and description.
 
 The templates share `parts/test-config.php`, `parts/test-trial.php` and `parts/test-faq.php`. The config combines ACF data with defaults from `inc/tests-copy.json` and `inc/tests-defaults.json`. The browser runs the quiz in `tests.js`. Styles live in `tests.css` and `tests-menu.css`. See the [editor guide](../LANGUAGE-TESTS.md) and [deployment checks](IMPACT_MAP.md#production-tests-2026-12-24).
 
 Both templates use the translated front page title and the shared accessibility label from educado_text (text_18cadfa9ef47).
+
+The deployed tests.css pins the light palette from the prototype to .ed-tests regardless of the system color scheme. The shared header and footer keep their own styles.
+
+The CEFR table reads the original bilingual heading values in one scoped query so Ukrainian pages can show English level names too.

@@ -5,10 +5,10 @@ require __DIR__.'/parts/test-config.php';
 <main class="ed-tests" id="view-test">
   <section class="test-hero">
     <div class="wrap">
-      <nav class="crumbs" aria-label="<?= esc_attr(educado_text('text_18cadfa9ef47')) ?>"><a href="<?= esc_url(home_url("/")) ?>"><?= esc_html($home_title) ?></a><span>/</span><?php if ($hub): ?><a href="<?= esc_url($hub) ?>" data-view-link="hub"><?= $copy('test_8_224') ?></a><span>/</span><?php endif; ?><span data-lang-crumb><?= esc_html($info[$en?"en":"name"]) ?></span></nav>
+      <nav class="crumbs" aria-label="<?= esc_attr(educado_text('text_18cadfa9ef47')) ?>"><a href="<?= esc_url(home_url("/")) ?>"><?= esc_html($home_title) ?></a><span>/</span><?php if ($hub): ?><a href="<?= esc_url($hub) ?>" data-view-link="hub"><?= $copy('test_8_224') ?></a><span>/</span><?php endif; ?><span data-lang-crumb><?= esc_html($info['card']) ?></span></nav>
 <h1><?= esc_html($heading) ?></h1>
 <p class="lead"><?= esc_html($intro) ?></p>
-      <ul class="pills"><li class="pill tbc"><?= $copy('test_11_49') ?></li><li class="pill"><?= $copy('test_11_104') ?></li><li class="pill tbc"><?= $copy('test_11_177') ?></li><li class="pill" data-lang-levels><?= esc_html($info["levels"]) ?></li></ul>
+      <ul class="pills"><li class="pill tbc"><?= $copy('test_11_49') ?></li><li class="pill"><?= $copy('test_11_104') ?></li><li class="pill tbc"><?= $copy('test_11_177') ?></li><li class="pill" data-lang-levels><?= $en ? 'Levels' : 'Рівні' ?> <?= esc_html($info['levels']) ?><?= strpos($info['levels'],$info['scale_name'])===false ? ' ('.esc_html($info['scale_name']).')' : '' ?></li></ul>
     </div>
   </section>
 

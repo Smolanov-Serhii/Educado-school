@@ -51,7 +51,7 @@ require __DIR__.'/parts/test-config.php';
 <a class="card" href="<?= esc_url($item['url']) ?>">
 <div class="top"><span class="code" dir="auto"><?= esc_html($item['native']) ?></span></div>
 <div class="body"><h3><?= esc_html($item["card"]) ?></h3>
-<p class="meta">~<?= (int)$item["minutes"] ?> <?= $copy('hub_57_50') ?> · <?= esc_html($item['levels']) ?> · <?= $copy('hub_57_137') ?> · <?= (int)$item["count"] ?></p></div>
+<p class="meta">~<?= (int)$item["minutes"] ?> <?= $copy('hub_57_50') ?> · <?= esc_html($item['levels']) ?> · <?= (int)$item["count"] ?> <?= $copy('hub_57_137') ?></p></div>
 <div class="cov" aria-hidden="true"><?= str_repeat('<i class="on"></i>',count($item['levelList'])) ?><i></i></div>
 <span class="go-text"><?= $copy('hub_59_26') ?> →</span></a>
 <?php endforeach; ?></div>
@@ -70,7 +70,7 @@ require __DIR__.'/parts/test-config.php';
         </div>
         <ol class="timeline">
 <?php foreach(ed_test_rows($id,'steps') as $n=>$step): ?>
-          <li><span class="num"><?= $n+1 ?></span><h3><?= esc_html($step['heading']) ?></h3><p><?= esc_html($step['detail']) ?></p></li>
+          <li><span class="num"><?= $n+1 ?></span><h3><?= esc_html($step['heading']) ?></h3><p><?= esc_html(strtr($step['detail'],$stats)) ?></p></li>
           <?php endforeach; ?>
 
 

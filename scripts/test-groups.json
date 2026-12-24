@@ -114,7 +114,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Тест займає близько {minutes} хвилин, а результат з'являється одразу: твій рівень, що він означає і з якого рівня почати навчання.[:en]Take a free test in about {minutes} minutes. You’ll get your result straight away, along with a description of your level and ideas for what to learn next.[:]",
+                "default_value": "[:uk]Онлайн-тести для десяти мов: від англійської та німецької до японської й арабської. Тест займає близько {minutes} хвилин, а результат з'являється одразу: твій рівень, що він означає і з якого рівня почати навчання.[:en]Online tests for ten languages, from English and German to Japanese and Arabic. The test takes about {minutes} minutes. You’ll see your result straight away, including your level, what it means and where to start learning.[:]",
                 "rows": 3,
                 "new_lines": "",
                 "maxlength": "",
@@ -153,7 +153,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Без реєстрації[:en]No registration[:]",
+                "default_value": "[:uk]Без реєстрації[:en]No sign-up[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -924,7 +924,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Курси англійської мови →[:en]Explore English courses →[:]",
+                "default_value": "[:uk]Детальніше про рівні англійської →[:en]Learn more about English levels →[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -1066,7 +1066,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]На пробному уроці викладач уточнить рівень, допоможе визначити мету і підбере програму під тебе.[:en]In your trial lesson, a teacher will check your level and help you choose a course that fits your goals.[:]",
+                "default_value": "[:uk]На пробному уроці викладач уточнить рівень, допоможе визначити мету і підбере програму під тебе.[:en]At the trial lesson, your teacher will confirm your level, help you set a goal and choose a programme that suits you.[:]",
                 "rows": 3,
                 "new_lines": "",
                 "maxlength": "",
@@ -1105,7 +1105,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Викладачі з рівнем від C1[:en]Teachers at C1 or above[:]",
+                "default_value": "[:uk]Викладачі з рівнем від C1[:en]Teachers with C1 level or higher[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -1125,7 +1125,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a small group[:]",
+                "default_value": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a mini-group[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -1145,7 +1145,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a trial lesson and I’ll introduce you to your teacher![:]",
+                "default_value": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a lesson and I’ll introduce you to your teacher![:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -1814,7 +1814,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]рівнів[:en]levels[:]",
+                "default_value": "[:uk]рівнів від {first} до {last}[:en]levels from {first} to {last}[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -2730,7 +2730,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Рівень з тесту (необов’язково)[:en]Test level (optional)[:]",
+                "default_value": "[:uk]Рівень з тесту (необов'язково)[:en]Level from the test (optional)[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -2750,7 +2750,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Не знаю[:en]Not sure[:]",
+                "default_value": "[:uk]Не знаю[:en]I don’t know[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -2770,7 +2770,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Натискаючи кнопку, я приймаю[:en]By booking, I agree to the[:]",
+                "default_value": "[:uk]Натискаючи кнопку “Записатися на пробний урок” я приймаю[:en]By clicking ‘Book a trial lesson’, I accept the[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -2790,7 +2790,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Положення про обробку і захист персональних даних[:en]privacy policy[:]",
+                "default_value": "[:uk]Положення про обробку і захист персональних даних[:en]Personal Data Processing and Protection Policy[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -2974,7 +2974,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Без реєстрації[:en]No registration[:]",
+                "default_value": "[:uk]Без реєстрації[:en]No sign-up[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -3561,7 +3561,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Онлайн-тест показує рівень граматики і лексики. На пробному уроці викладач послухає, як ти говориш, і скаже, з якого рівня почати курс.[:en]The online test checks your grammar, vocabulary and reading. In a trial lesson, a teacher will listen to you speak and recommend a starting level.[:]",
+                "default_value": "[:uk]Онлайн-тест показує рівень граматики і лексики. На пробному уроці викладач послухає, як ти говориш, і скаже, з якого рівня почати курс.[:en]The online test shows your level of grammar and vocabulary. At the trial lesson a teacher will listen to you speak and tell you which level to start from.[:]",
                 "rows": 3,
                 "new_lines": "",
                 "maxlength": "",
@@ -3600,7 +3600,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Викладачі з рівнем від C1[:en]Teachers at C1 or above[:]",
+                "default_value": "[:uk]Викладачі з рівнем від C1[:en]Teachers with C1 level or higher[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -3620,7 +3620,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a small group[:]",
+                "default_value": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a mini-group[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -3640,7 +3640,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a trial lesson and I’ll introduce you to your teacher![:]",
+                "default_value": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a lesson and I’ll introduce you to your teacher![:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -3778,7 +3778,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]← Всі тести на рівень мови[:en]← All language tests[:]",
+                "default_value": "[:uk]← Всі тести на рівень мови[:en]← All language level tests[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -3798,7 +3798,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Вибери іншу мову й перевір свої знання.[:en]Choose another language to test your skills.[:]",
+                "default_value": "[:uk]10 мов: від англійської та німецької до японської, китайської, арабської й української[:en]10 languages: from English and German to Japanese, Chinese, Arabic and Ukrainian[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",
@@ -3818,7 +3818,7 @@
                     "class": "",
                     "id": ""
                 },
-                "default_value": "[:uk]Індивідуально або в міні-групах, онлайн[:en]Online, one-to-one or in a small group[:]",
+                "default_value": "[:uk]Індивідуально або в міні-групах, онлайн[:en]One-to-one or in mini-groups, online[:]",
                 "rows": 3,
                 "maxlength": "",
                 "placeholder": "",

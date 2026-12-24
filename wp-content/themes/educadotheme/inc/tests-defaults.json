@@ -2,45 +2,45 @@
   "faq": [
     {
       "query": "[:uk]Чи безкоштовний тест?[:en]Is the test free?[:]",
-      "reply": "[:uk]Так. Ти проходиш тест онлайн і одразу бачиш результат.[:en]Yes. You can take the test online and see the result straight away.[:]"
+      "reply": "[:uk]Так, тест повністю безкоштовний. Ти проходиш його онлайн і одразу бачиш результат.[:en]Yes, the test is completely free. You take it online and see your result straight away.[:]"
     },
     {
-      "query": "[:uk]Скільки часу займає тест і скільки в ньому питань?[:en]How long does it take?[:]",
-      "reply": "[:uk]Таймера немає. Кількість запитань і приблизний час вказано на картці тесту.[:en]There is no timer. Each test card shows the question count and estimated time.[:]"
+      "query": "[:uk]Скільки часу займає тест і скільки в ньому питань?[:en]How long does the test take and how many questions are there?[:]",
+      "reply": "[:uk]Тест на рівень мови займає близько {minutes} хвилин і містить {count} питань з граматики, лексики та читання{distribution}.[:en]The language level test takes about {minutes} minutes and has {count} questions on grammar, vocabulary and reading{distribution}.[:]"
     },
     {
-      "query": "[:uk]Чи потрібна реєстрація?[:en]Do I need to register?[:]",
-      "reply": "[:uk]Ні. Контактні дані потрібні лише для запису на урок.[:en]No. You only need to leave contact details if you book a lesson.[:]"
+      "query": "[:uk]Чи потрібна реєстрація?[:en]Do I need to sign up?[:]",
+      "reply": "[:uk]Ні. Тест можна пройти без реєстрації та без імейлу, а результат з’являється одразу.[:en]No. You can take the test without signing up or leaving your email, and the result appears straight away.[:]"
     },
     {
-      "query": "[:uk]Чи отримаю я сертифікат після тесту?[:en]Will I get a certificate?[:]",
-      "reply": "[:uk]Ні. Результат орієнтовний і допоможе вибрати курс.[:en]No. Your result is an estimate to help you choose a course.[:]"
+      "query": "[:uk]Чи отримаю я сертифікат після тесту?[:en]Will I get a certificate after the test?[:]",
+      "reply": "[:uk]Онлайн-тест не дає офіційного сертифіката. Сертифікат за стандартами CEFR EDUCADO видає після завершення курсу.[:en]The online test does not give you an official certificate. EDUCADO issues a CEFR-based certificate when you complete a course.[:]"
     },
     {
-      "query": "[:uk]Наскільки точно онлайн-тест визначає рівень?[:en]How accurate is the result?[:]",
-      "reply": "[:uk]Завдання перевіряють граматику, лексику й читання. На пробному уроці викладач перевірить, як ти говориш і розумієш мову на слух.[:en]The questions cover grammar, vocabulary and reading. A teacher can check your speaking and listening in a trial lesson.[:]"
+      "query": "[:uk]Наскільки точно онлайн-тест визначає рівень?[:en]How accurate is the online test?[:]",
+      "reply": "[:uk]Тест добре показує рівень граматики, лексики та розуміння тексту. Розмовні навички онлайн-тест не перевіряє, тому точний рівень уточнює викладач на пробному уроці.[:en]The test gives a good picture of your grammar, vocabulary and reading. It does not check speaking, so a teacher will confirm your exact level at a trial lesson.[:]"
     },
     {
-      "query": "[:uk]Що робити, якщо я вчу мову з нуля?[:en]What if I am a complete beginner?[:]",
-      "reply": "[:uk]Можеш пропустити тест і записатися на пробний урок для початківців.[:en]You can skip the test and book a trial lesson for beginners.[:]"
+      "query": "[:uk]Що робити, якщо я вчу мову з нуля?[:en]What if I am learning a language from scratch?[:]",
+      "reply": "[:uk]Тоді тест проходити не обов’язково. Запишись на безкоштовний пробний урок: викладач познайомить тебе з мовою і запропонує програму для початківців.[:en]Then you don’t need to take the test. Book a free trial lesson: a teacher will introduce you to the language and suggest a programme for beginners.[:]"
     }
   ],
   "steps": [
     {
       "heading": "[:uk]Обери мову[:en]Choose a language[:]",
-      "detail": "[:uk]Почни з першого запитання. Знати свій рівень заздалегідь не потрібно.[:en]Start with the first question. You don’t need to know your level.[:]"
+      "detail": "[:uk]Десять мов, на кожну окремий тест від A1 до C1. Обирати свій рівень не треба: тест визначить його сам.[:en]Ten languages, each with its own test from A1 to C1. You don’t need to choose a level. The test will work it out for you.[:]"
     },
     {
       "heading": "[:uk]Дай відповіді на питання[:en]Answer the questions[:]",
-      "detail": "[:uk]На тебе чекають пригоди Кадо й завдання з граматики, лексики та читання.[:en]Follow Kado’s adventures through grammar, vocabulary and reading questions.[:]"
+      "detail": "[:uk]{count} питань про пригоди Кадо, від простих до складних: граматика, лексика та читання.[:en]{count} questions about Kado’s adventures, from easy to difficult, covering grammar, vocabulary and reading.[:]"
     },
     {
-      "heading": "[:uk]Дізнайся свій рівень[:en]Get your level[:]",
-      "detail": "[:uk]Після останнього питання ми порахуємо відповіді по кожному рівню, а Кадо вдягне костюм твого рівня.[:en]We count your answers in each section. Kado dresses up to match your level.[:]"
+      "heading": "[:uk]Отримай свій рівень A1–C1[:en]Get your level from A1 to C1[:]",
+      "detail": "[:uk]Після останнього питання ми порахуємо відповіді по кожному рівню, а Кадо вдягне костюм твого рівня.[:en]After the last question, we’ll count your answers at each level, and Kado will put on the costume for your level.[:]"
     },
     {
       "heading": "[:uk]Перевір рівень з викладачем[:en]Check your level with a teacher[:]",
-      "detail": "[:uk]На безкоштовному пробному уроці викладач уточнить рівень і підбере програму.[:en]A teacher will assess your speaking and suggest a course during a free trial lesson.[:]"
+      "detail": "[:uk]На безкоштовному пробному уроці викладач уточнить рівень і підбере програму.[:en]At a free trial lesson, your teacher will confirm your level and suggest a programme.[:]"
     }
   ],
   "scale": [

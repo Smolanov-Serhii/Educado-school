@@ -15,6 +15,19 @@ $list=ed_tests_list();
 $single=is_singular('ed_test');
 $info=$single ? ed_test_info($id) : null;
 $config=$single ? ed_test_bank($id) : ['questions'=>[],'blocks'=>[],'results'=>[]];
+// Keep explanatory copy in sync with editable question banks.
+$counts=$single ? [count($config['questions']??[])] : array_column($list,'count');
+$distribution='';
+if ($single && $info && !empty($config['blocks']) && count(array_unique(array_column($config['blocks'],'count')))===1) {
+    $each=$config['blocks'][0]['count'];
+    $levels=$info['levelList'];
+    $distribution=sprintf($en ? ': %d for each level from %s to %s' : ': по %d на кожен рівень від %s до %s', $each, $levels[0], end($levels));
+}
+$stats=[
+    '{minutes}'=>(int)ed_test_value($id,'minutes',15),
+    '{count}'=>$counts ? implode('–',array_unique([min($counts),max($counts)])) : '',
+    '{distribution}'=>$distribution
+];
 $defaults=[];
 foreach(ed_test_copy() as $tabs) foreach($tabs as $section) $defaults+=$section;
 $raw=static function($key) use($defaults,$id,$hub_id) {
@@ -35,6 +48,21 @@ $config['languages']=array_map(static function ($item) {
     return ['iso'=>$item['iso'],'hello'=>$item['hello'],'levels'=>$item['levelList']];
 },$list);
 foreach(['scale','cast'] as $name) $config[$name]=ed_test_rows($hub_id,$name);
+if (!$en && !$single) {
+    // qTranslate localizes get_post_meta before the second language can be read.
+    global $wpdb;
+    $scaleLabels=$wpdb->get_results($wpdb->prepare(
+        "SELECT meta_key,meta_value FROM {$wpdb->postmeta} WHERE post_id=%d AND meta_key REGEXP '^et_scale_[0-9]+_heading$'",
+        $hub_id
+    ),OBJECT_K);
+    foreach ($config['scale'] as $i=>$row) {
+        $rawLabel=$scaleLabels['et_scale_'.$i.'_heading']->meta_value??'';
+        if ($rawLabel && function_exists('qtranxf_use')) {
+            $english=qtranxf_use('en',$rawLabel,false);
+            if ($english!==$row['heading']) $config['scale'][$i]['english']=$english;
+        }
+    }
+}
 foreach(['cheers','tips'] as $name) $config[$name]=array_column(ed_test_rows($hub_id,$name),'phrase');
 foreach(['g','v','r'] as $category) $config['categories'][$category]=ed_test_value($hub_id,'category_'.$category);
 foreach(array_keys($defaults) as $key) if (strpos($key,'ui_')===0) $config['labels'][$key]=$raw($key);

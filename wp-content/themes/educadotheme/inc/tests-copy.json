@@ -2,9 +2,9 @@
   "hub": {
     "Перший екран": {
       "hub_11_180": "[:uk]Тести[:en]Tests[:]",
-      "hub_14_28": "[:uk]Тест займає близько {minutes} хвилин, а результат з'являється одразу: твій рівень, що він означає і з якого рівня почати навчання.[:en]Take a free test in about {minutes} minutes. You’ll get your result straight away, along with a description of your level and ideas for what to learn next.[:]",
+      "hub_14_28": "[:uk]Онлайн-тести для десяти мов: від англійської та німецької до японської й арабської. Тест займає близько {minutes} хвилин, а результат з'являється одразу: твій рівень, що він означає і з якого рівня почати навчання.[:en]Online tests for ten languages, from English and German to Japanese and Arabic. The test takes about {minutes} minutes. You’ll see your result straight away, including your level, what it means and where to start learning.[:]",
       "hub_16_35": "[:uk]Безкоштовно[:en]Free[:]",
-      "hub_16_90": "[:uk]Без реєстрації[:en]No registration[:]",
+      "hub_16_90": "[:uk]Без реєстрації[:en]No sign-up[:]",
       "hub_16_163": "[:uk]~{minutes} хвилин[:en]~{minutes} minutes[:]",
       "hub_16_224": "[:uk]За шкалою CEFR[:en]CEFR scale[:]",
       "hub_19_65": "[:uk]Обрати тест[:en]Choose a test[:]",
@@ -38,15 +38,15 @@
       "hub_94_29": "[:uk]Рівень[:en]Level[:]",
       "hub_94_67": "[:uk]Назва[:en]Name[:]",
       "hub_94_103": "[:uk]Що вмієш на цьому рівні[:en]What you can do[:]",
-      "hub_98_105": "[:uk]Курси англійської мови →[:en]Explore English courses →[:]"
+      "hub_98_105": "[:uk]Детальніше про рівні англійської →[:en]Learn more about English levels →[:]"
     },
     "Пробний урок": {
       "hub_106_18": "[:uk]Знаєш свій рівень? Перевір його з викладачем безкоштовно[:en]Check your level with a teacher for free[:]",
-      "hub_107_30": "[:uk]На пробному уроці викладач уточнить рівень, допоможе визначити мету і підбере програму під тебе.[:en]In your trial lesson, a teacher will check your level and help you choose a course that fits your goals.[:]",
+      "hub_107_30": "[:uk]На пробному уроці викладач уточнить рівень, допоможе визначити мету і підбере програму під тебе.[:en]At the trial lesson, your teacher will confirm your level, help you set a goal and choose a programme that suits you.[:]",
       "hub_108_36": "[:uk]30 хвилин онлайн[:en]30 minutes online[:]",
-      "hub_108_96": "[:uk]Викладачі з рівнем від C1[:en]Teachers at C1 or above[:]",
-      "hub_108_171": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a small group[:]",
-      "hub_109_140": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a trial lesson and I’ll introduce you to your teacher![:]"
+      "hub_108_96": "[:uk]Викладачі з рівнем від C1[:en]Teachers with C1 level or higher[:]",
+      "hub_108_171": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a mini-group[:]",
+      "hub_109_140": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a lesson and I’ll introduce you to your teacher![:]"
     },
     "FAQ": {
       "hub_119_16": "[:uk]Часті запитання про тести на рівень мови[:en]Language test FAQ[:]",
@@ -71,7 +71,7 @@
       "ui_12": "[:uk]Обирати рівень не треба. Просто відповідай на питання: вони йдуть від простих до складних, а рівень ми визначимо наприкінці. Якщо питання заскладне, обирай варіант, який здається найближчим.[:en]You don’t need to choose a level. Just answer the questions: they go from easy to hard, and we’ll work out your level at the end. If a question is too hard, choose the option that seems closest or skip it.[:]",
       "ui_13": "[:uk]Почати тест[:en]Start the test[:]",
       "ui_14": "[:uk]питань про пригоди Кадо[:en]questions about Kado’s adventures[:]",
-      "ui_15": "[:uk]рівнів[:en]levels[:]",
+      "ui_15": "[:uk]рівнів від {first} до {last}[:en]levels from {first} to {last}[:]",
       "ui_16": "[:uk]хвилин на весь тест[:en]minutes for the whole test[:]",
       "ui_17": "[:uk]костюмів Кадо, один із них твій[:en]Kado costumes, and one of them is yours[:]",
       "ui_18": "[:uk]Розділ[:en]Chapter[:]",
@@ -117,24 +117,24 @@
     "Перший екран": {
       "test_8_224": "[:uk]Тести[:en]Tests[:]",
       "test_11_49": "[:uk]Безкоштовно[:en]Free[:]",
-      "test_11_104": "[:uk]Без реєстрації[:en]No registration[:]",
+      "test_11_104": "[:uk]Без реєстрації[:en]No sign-up[:]",
       "test_11_177": "[:uk]~{minutes} хвилин[:en]~{minutes} minutes[:]"
     },
     "Пробний урок": {
       "test_27_18": "[:uk]Перевір свій рівень з викладачем безкоштовно[:en]Check your level with a teacher for free[:]",
-      "test_28_30": "[:uk]Онлайн-тест показує рівень граматики і лексики. На пробному уроці викладач послухає, як ти говориш, і скаже, з якого рівня почати курс.[:en]The online test checks your grammar, vocabulary and reading. In a trial lesson, a teacher will listen to you speak and recommend a starting level.[:]",
+      "test_28_30": "[:uk]Онлайн-тест показує рівень граматики і лексики. На пробному уроці викладач послухає, як ти говориш, і скаже, з якого рівня почати курс.[:en]The online test shows your level of grammar and vocabulary. At the trial lesson a teacher will listen to you speak and tell you which level to start from.[:]",
       "test_29_36": "[:uk]30 хвилин онлайн[:en]30 minutes online[:]",
-      "test_29_96": "[:uk]Викладачі з рівнем від C1[:en]Teachers at C1 or above[:]",
-      "test_29_171": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a small group[:]",
-      "test_30_140": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a trial lesson and I’ll introduce you to your teacher![:]"
+      "test_29_96": "[:uk]Викладачі з рівнем від C1[:en]Teachers with C1 level or higher[:]",
+      "test_29_171": "[:uk]Індивідуально або в міні-групі[:en]One-to-one or in a mini-group[:]",
+      "test_30_140": "[:uk]Приходь на урок, я познайомлю тебе з викладачем![:en]Come to a lesson and I’ll introduce you to your teacher![:]"
     },
     "FAQ": {
       "test_39_78": "[:uk]Часті запитання[:en]Frequently asked questions[:]"
     },
     "Посилання": {
-      "test_47_68": "[:uk]← Всі тести на рівень мови[:en]← All language tests[:]",
-      "test_47_143": "[:uk]Вибери іншу мову й перевір свої знання.[:en]Choose another language to test your skills.[:]",
-      "test_48_127": "[:uk]Індивідуально або в міні-групах, онлайн[:en]Online, one-to-one or in a small group[:]"
+      "test_47_68": "[:uk]← Всі тести на рівень мови[:en]← All language level tests[:]",
+      "test_47_143": "[:uk]10 мов: від англійської та німецької до японської, китайської, арабської й української[:en]10 languages: from English and German to Japanese, Chinese, Arabic and Ukrainian[:]",
+      "test_48_127": "[:uk]Індивідуально або в міні-групах, онлайн[:en]One-to-one or in mini-groups, online[:]"
     }
   },
   "trial": {
@@ -143,10 +143,10 @@
       "trial_8_33": "[:uk]Ім’я[:en]Name[:]",
       "trial_9_33": "[:uk]Телефон[:en]Phone[:]",
       "trial_12_33": "[:uk]Мова[:en]Language[:]",
-      "trial_17_33": "[:uk]Рівень з тесту (необов’язково)[:en]Test level (optional)[:]",
-      "trial_17_139": "[:uk]Не знаю[:en]Not sure[:]",
-      "trial_19_29": "[:uk]Натискаючи кнопку, я приймаю[:en]By booking, I agree to the[:]",
-      "trial_19_173": "[:uk]Положення про обробку і захист персональних даних[:en]privacy policy[:]",
+      "trial_17_33": "[:uk]Рівень з тесту (необов'язково)[:en]Level from the test (optional)[:]",
+      "trial_17_139": "[:uk]Не знаю[:en]I don’t know[:]",
+      "trial_19_29": "[:uk]Натискаючи кнопку “Записатися на пробний урок” я приймаю[:en]By clicking ‘Book a trial lesson’, I accept the[:]",
+      "trial_19_173": "[:uk]Положення про обробку і захист персональних даних[:en]Personal Data Processing and Protection Policy[:]",
       "trial_20_42": "[:uk]Записатися на пробний урок[:en]Book a trial lesson[:]"
     }
   }
